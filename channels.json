@@ -3161,6 +3161,12 @@
   "US2",
   "Galavision.Cable.Network.HD.(Pacific).us2"
  ],
+ "LAT |  Telemundo Atlanta HD": [
+  "IPTVORG",
+  "TelemundoWKTB.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
  "LAT |  Telemundo Dallas": [
   "IPTVORG",
   "TelemundoKXTX.us",
@@ -3184,6 +3190,24 @@
   "TelemundoKBLR.us",
   "US2",
   "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "LAT |  Telemundo Miami HD": [
+  "IPTVORG",
+  "TelemundoWSCV.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "LAT |  Telemundo New York - WNJU": [
+  "IPTVORG",
+  "TelemundoWNJU.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "LAT |  Telemundo Orlando Florida HD": [
+  "IPTVORG",
+  "TelemundoWTMO.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
  ],
  "LAT |  Telemundo San Antonio": [
   "IPTVORG",
@@ -3292,6 +3316,12 @@
  "LAT | Love Nature": [
   "CO1",
   "Love.Nature.co"
+ ],
+ "LAT | Telemundo Tampa - WRMD": [
+  "IPTVORG",
+  "TelemundoWRMD.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
  ],
  "LAT | Telemundo Tulsa - KUTU": [
   "US2",
@@ -4197,6 +4227,158 @@
   "SV1",
   "Canal.Space.(Panregional).sv"
  ],
+ "TEL |  TELEMUNDO 40 MCALLEN TX": [
+  "IPTVORG",
+  "TelemundoKTLM.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO  BOSTON": [
+  "IPTVORG",
+  "TelemundoWNEU.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO 39 TX": [
+  "IPTVORG",
+  "TelemundoKXTX.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO 44 WASHINGTON": [
+  "IPTVORG",
+  "TelemundoWZDC.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO 48 SAN FRNACISCO": [
+  "IPTVORG",
+  "TelemundoKSTS.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "TEL | TELEMUNDO 51 MIAMI OP2": [
+  "IPTVORG",
+  "TelemundoWSCV.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO 60 SAN ANTONIO": [
+  "IPTVORG",
+  "TelemundoKVDA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO CENTRAL": [
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO CHICAGO": [
+  "IPTVORG",
+  "TelemundoWSNS.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO CONNECTICUT": [
+  "IPTVORG",
+  "TelemundoWRDM.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO DALLAS": [
+  "IPTVORG",
+  "TelemundoKXTX.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO DENVER": [
+  "IPTVORG",
+  "TelemundoKDEN.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO GALVESTON": [
+  "IPTVORG",
+  "TelemundoKTMD.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO HOUSTON": [
+  "IPTVORG",
+  "TelemundoKTMD.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO INTERNACIONAL": [
+  "IPTVORG",
+  "TelemundoInternacional.LATAM"
+ ],
+ "TEL | TELEMUNDO LOS ANGELES": [
+  "IPTVORG",
+  "TelemundoKVEA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "TEL | TELEMUNDO LUBBOCK TX": [
+  "IPTVORG",
+  "TelemundoKXTQ.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO NEW ORLEANS": [
+  "IPTVORG",
+  "TelemundoKGLA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO OKLAHOMA": [
+  "IPTVORG",
+  "TelemundoKTUZ.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO PHOENIX ARIZONA": [
+  "IPTVORG",
+  "TelemundoKTAZ.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO PROVIDENCE": [
+  "IPTVORG",
+  "TelemundoWRIW.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO SACRAMENTO CALIFORNIA": [
+  "IPTVORG",
+  "TelemundoKCSO.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "TEL | TELEMUNDO SALK LAKE CITY": [
+  "IPTVORG",
+  "TelemundoKTMW.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | TELEMUNDO SAN FRANCISCO": [
+  "IPTVORG",
+  "TelemundoKSTS.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "TEL | TELEMUNDO WASHINGTON": [
+  "IPTVORG",
+  "TelemundoWZDC.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "TEL | Telemundo ORLANDO": [
+  "IPTVORG",
+  "TelemundoWTMO.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
  "TELEMUNDO BOSTON HD": [
   "IPTVORG",
   "TelemundoWNEU.us",
@@ -4208,6 +4390,12 @@
   "TelemundoKVEA.us",
   "US2",
   "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "TELEMUNDO PUERTO RICO": [
+  "IPTVORG",
+  "TelemundoWKAQ.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
  ],
  "TELEMUNDO SACRAMENTO HD": [
   "IPTVORG",

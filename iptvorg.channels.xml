@@ -57,4 +57,10 @@
   <channel site="tvpassport.com" site_id="telemundo-wzdc-washington-dc/3204" lang="es" xmltv_id="TelemundoWZDC.us">Telemundo WZDC</channel>
   <channel site="tvpassport.com" site_id="telemundo-wztd-richmond-va/15102" lang="es" xmltv_id="TelemundoWZTD.us">Telemundo WZTD</channel>
   <channel site="mi.tv" site_id="cl#az-cinema" lang="es" xmltv_id="AzCinema.MX">Az Cinema</channel>
+  <channel site="tvpassport.com" site_id="telemundo-ktuz-oklahoma-city-ok/3194" lang="es" xmltv_id="TelemundoKTUZ.us">Telemundo KTUZ</channel>
+  <channel site="tvpassport.com" site_id="telemundo-kgla-new-orleans-la/7882" lang="es" xmltv_id="TelemundoKGLA.us">Telemundo KGLA</channel>
+  <channel site="tvpassport.com" site_id="telemundo-kxtq-lubbock-tx/2376" lang="es" xmltv_id="TelemundoKXTQ.us">Telemundo KXTQ</channel>
+  <channel site="tvpassport.com" site_id="telemundo-wrdm-hartford-ct/7720" lang="es" xmltv_id="TelemundoWRDM.us">Telemundo WRDM</channel>
+  <channel site="tvpassport.com" site_id="telemundo-wkaq-san-juan-pr/6172" lang="es" xmltv_id="TelemundoWKAQ.us">Telemundo WKAQ</channel>
+  <channel site="tvpassport.com" site_id="telemundo-internacional--latam/34317" lang="es" xmltv_id="TelemundoInternacional.LATAM">Telemundo Internacional</channel>
 </channels>
