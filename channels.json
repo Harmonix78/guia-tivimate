@@ -1292,8 +1292,8 @@
   "Cinemax.HD.us2"
  ],
  "CLARO TV | COMEDY HD": [
-  "US2",
-  "Comedy.TV.HD.us2"
+  "UY1",
+  "[UNICIMH].Universal.Cinema.uy"
  ],
  "CLARO TV | CRIME ESTE HD": [
   "MX1",
@@ -1308,8 +1308,8 @@
   "The.Family.Channel.us2"
  ],
  "CLARO TV | HBO HD": [
-  "MX1",
-  "Canal.HBO.(México).mx"
+  "SV1",
+  "Canal.HBO.2.Latinoamérica.sv"
  ],
  "CLARO TV | HBO PLUS HD": [
   "MX1",
@@ -1388,24 +1388,24 @@
   "WTIC-DT.us_locals1"
  ],
  "CULTURA HD | AE": [
-  "MX1",
-  "Canal.A&E.(México).mx"
+  "SV1",
+  "Canal.A&E.(Panregional).sv"
  ],
  "CULTURA HD | ANIMALPLANET": [
   "MX1",
   "Canal.Animal.Planet.(México).mx"
  ],
  "CULTURA HD | DISCOVERY CHANNEL": [
-  "MX1",
-  "Canal.Discovery.Channel.(México).mx"
+  "SV1",
+  "Canal.Discovery.Channel.(Chile).sv"
  ],
  "CULTURA HD | DISCOVERY SCI": [
   "MX1",
   "Canal.Discovery.Science.(Latinoamérica).mx"
  ],
  "CULTURA HD | DISCOVERY THEATHER": [
-  "MX1",
-  "Canal.Discovery.Theater.(Latinoamérica).mx"
+  "UY1",
+  "DISCOVERY.THEATER.HD.uy"
  ],
  "CULTURA HD | DISCOVERY TURBO": [
   "MX1",
@@ -1416,8 +1416,8 @@
   "Canal.Discovery.World.Latinoamérica.mx"
  ],
  "CULTURA HD | DISNEY CHANNEL": [
-  "MX1",
-  "Canal.Disney.Channel.(México).mx"
+  "SV1",
+  "Canal.Disney.Channel.(Sur).sv"
  ],
  "CULTURA HD | ENTERTAINMENT": [
   "MX1",
@@ -1452,20 +1452,20 @@
   "Canal.¡HOLA!.TV.mx"
  ],
  "CULTURA HD | HOMEANDHEALTH": [
-  "MX1",
-  "Canal.Discovery.Home.&.Health.(México).mx"
+  "UY1",
+  "DISCOVERY.H.and.H.HD.uy"
  ],
  "CULTURA HD | HTV": [
   "MX1",
   "Canal.HTV.mx"
  ],
  "CULTURA HD | INVESTIGATIONDISCOVERY": [
-  "MX1",
-  "Canal.Investigation.Discovery.(México).mx"
+  "PA1",
+  "Canal.Investigation.Discovery.(Panregional).pa"
  ],
  "CULTURA HD | LIFETIME": [
-  "MX1",
-  "Canal.Lifetime.(México).mx"
+  "AR1",
+  "Canal.Lifetime.(Argentina).ar"
  ],
  "CULTURA HD | MILENIO": [
   "MX1",
@@ -1512,16 +1512,16 @@
   "Canal.Discovery.Familia.sv"
  ],
  "CULTURA | DISCOVERY H&H": [
-  "CO1",
-  "Discovery.H&H.co"
+  "UY1",
+  "DISCOVERY.H.and.H.HD.uy"
  ],
  "CULTURA | DISCOVERY H&H ® FHD": [
-  "CO1",
-  "Discovery.H&H.co"
+  "UY1",
+  "DISCOVERY.H.and.H.HD.uy"
  ],
  "CULTURA | DISCOVERY LIFE FHD": [
-  "US2",
-  "Discovery.Life.Channel.us2"
+  "SV1",
+  "Canal.Discovery.Familia.sv"
  ],
  "CULTURA | DISCOVERY SCIENCE FHD": [
   "MX1",
@@ -1544,8 +1544,8 @@
   "Canal.Film.and.Arts.mx"
  ],
  "CULTURA | FOOD NETWORK FHD": [
-  "CO1",
-  "Food.Network.co"
+  "MX1",
+  "Canal.AMC.Series.(México).mx"
  ],
  "CULTURA | GARAGE TV FHD": [
   "ES1",
@@ -1564,20 +1564,20 @@
   "Canal.History.2.(México).mx"
  ],
  "CULTURA | HISTORY CHANNEL FHD": [
-  "CO1",
-  "History.Channel.co"
+  "MX1",
+  "Canal.History.(México).mx"
  ],
  "CULTURA | HOLA TV FHD": [
   "MX1",
   "Canal.¡HOLA!.TV.mx"
  ],
  "CULTURA | INVESTIGATION DISCOVERY FHD": [
-  "MX1",
-  "Canal.Investigation.Discovery.(México).mx"
+  "CL1",
+  "Canal.Investigation.Discovery.(Chile).cl"
  ],
  "CULTURA | LIFETIME FHD": [
-  "MX1",
-  "Canal.Lifetime.(México).mx"
+  "SV1",
+  "Canal.Lifetime.(Panregional).sv"
  ],
  "CULTURA | NASA 1 FHD": [
   "US2",
@@ -1608,8 +1608,8 @@
   "The.Weather.Channel.HD.us2"
  ],
  "CULTURA | TLC  FHD": [
-  "MX1",
-  "Canal.TLC.(México).mx"
+  "SV1",
+  "Canal.TLC.(Panregional).sv"
  ],
  "CULTURA | WOBI FHD": [
   "MX1",
@@ -1632,12 +1632,12 @@
   "Canal.Cartoonito.(México).mx"
  ],
  "Cinecanal": [
-  "MX1",
-  "Canal.Cinecanal.(México).mx"
+  "CO1",
+  "Cinecanal.co"
  ],
  "Cinemax HD": [
-  "MX1",
-  "Canal.Cinemax.(México).mx"
+  "CL1",
+  "Canal.Cinemax.(Chile).cl"
  ],
  "Claro Sports": [
   "MX1",
@@ -2204,8 +2204,8 @@
   "WWE.Network.us2"
  ],
  "Discovery Home And Health Channel": [
-  "MX1",
-  "Canal.Discovery.Home.&.Health.(México).mx"
+  "UY1",
+  "DISCOVERY.H.and.H.HD.uy"
  ],
  "Discovery ID": [
   "US2",
@@ -2224,8 +2224,8 @@
   "Canal.Discovery.Turbo.(Latinoamérica).mx"
  ],
  "Disney Channel": [
-  "MX1",
-  "Canal.Disney.Channel.(México).mx"
+  "SV1",
+  "Canal.Discovery.Channel.(Chile).sv"
  ],
  "Disney Junior": [
   "MX1",
@@ -2862,12 +2862,12 @@
   "ESPN.2.mx"
  ],
  "Espn 3": [
-  "MX1",
-  "ESPN.3.mx"
+  "CO1",
+  "ESPN.3.co"
  ],
  "Espn Extra": [
-  "IPTVORG",
-  "ESPNExtra.LATAM"
+  "SV1",
+  "Canal.ESPN.4.(México).sv"
  ],
  "Espn Premium": [
   "SV1",
@@ -2998,8 +2998,8 @@
   "History.HD.us2"
  ],
  "Hbo 2 HD": [
-  "CO1",
-  "HBO.2.co"
+  "SV1",
+  "Canal.HBO.2.Latinoamérica.sv"
  ],
  "IA | CEDAR RAPIDS-WATERLOO-IOWA CITY-DUBUQUE | FOX - KFXA": [
   "US_LOCALS1",
@@ -3606,8 +3606,8 @@
   "WAGM-DT.us_locals1"
  ],
  "MEX: A&E": [
-  "MX1",
-  "Canal.A&E.(México).mx"
+  "SV1",
+  "Canal.A&E.(Panregional).sv"
  ],
  "MEX: CNN EN ESPANOL": [
   "MX1",
@@ -4194,8 +4194,8 @@
   "Syfy.HD.us2"
  ],
  "Space": [
-  "MX1",
-  "Canal.Space.(México).mx"
+  "SV1",
+  "Canal.Space.(Panregional).sv"
  ],
  "TELEMUNDO BOSTON HD": [
   "IPTVORG",
