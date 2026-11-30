@@ -976,8 +976,8 @@
   "Canal.FX.(México).mx"
  ],
  "CINE Y SERIES HD | HBO": [
-  "MX1",
-  "Canal.HBO.(México).mx"
+  "SV1",
+  "Canal.HBO.2.Latinoamérica.sv"
  ],
  "CINE Y SERIES HD | HBO 2": [
   "MX1",
@@ -992,8 +992,8 @@
   "Canal.HBO.Mundi.mx"
  ],
  "CINE Y SERIES HD | HBO PLUS": [
-  "MX1",
-  "Canal.HBO.Plus.mx"
+  "SV1",
+  "Canal.HBO.Plus.sv"
  ],
  "CINE Y SERIES HD | HBO POP": [
   "MX1",
@@ -1020,16 +1020,16 @@
   "Canal.Space.(México).mx"
  ],
  "CINE Y SERIES HD | STAR CHANNEL": [
-  "MX1",
-  "Canal.Star.Channel.(México).mx"
+  "CO1",
+  "STAR.CHANNEL.co"
  ],
  "CINE Y SERIES HD | STUDIO UNIVERSAL": [
   "MX1",
   "Canal.Studio.Universal.(México).mx"
  ],
  "CINE Y SERIES HD | TNT": [
-  "MX1",
-  "Canal.TNT.(México).mx"
+  "AR1",
+  "Canal.TNT.(Argentina).ar"
  ],
  "CINE Y SERIES HD | TNT NOVELAS": [
   "MX1",
@@ -1092,8 +1092,8 @@
   "Canal.HBO.2.Latinoamérica.mx"
  ],
  "CINE Y SERIES | AMC FHD": [
-  "MX1",
-  "Canal.AMC.(México).mx"
+  "CO1",
+  "AMC.HD.co"
  ],
  "CINE Y SERIES | AXN FHD": [
   "MX1",
@@ -1148,12 +1148,12 @@
   "Canal.FX.(México).mx"
  ],
  "CINE Y SERIES | GOLDEN EDGE FHD": [
-  "MX1",
-  "Canal.Golden.Edge.mx"
+  "UY1",
+  "GOLDEN.EDGE.HD.uy"
  ],
  "CINE Y SERIES | GOLDEN FHD": [
-  "MX1",
-  "Canal.Golden.(México).mx"
+  "AR1",
+  "Canal.Golden.(Argentina).ar"
  ],
  "CINE Y SERIES | GOLDEN PLUS FHD": [
   "MX1",
@@ -1180,8 +1180,8 @@
   "Canal.HBO.Family.Latinoamérica.mx"
  ],
  "CINE Y SERIES | HBO FHD": [
-  "MX1",
-  "Canal.HBO.(México).mx"
+  "SV1",
+  "Canal.HBO.2.Latinoamérica.sv"
  ],
  "CINE Y SERIES | HBO MUNDI FHD": [
   "MX1",
@@ -1492,8 +1492,8 @@
   "Canal.Discovery.Turbo.(Latinoamérica).mx"
  ],
  "CULTURA | A&E HD": [
-  "MX1",
-  "Canal.A&E.(México).mx"
+  "CO1",
+  "A&E.co"
  ],
  "CULTURA | ANIMAL PLANET FHD": [
   "MX1",
@@ -4328,8 +4328,8 @@
   "Canal.A&E.(México).mx"
  ],
  "UHD | AMC ®": [
-  "MX1",
-  "Canal.AMC.(México).mx"
+  "CO1",
+  "AMC.HD.co"
  ],
  "UHD | ANIMAL PLANET": [
   "MX1",
@@ -4384,28 +4384,28 @@
   "DHE.HD.co"
  ],
  "UHD | DISCOVERY CHANNEL®": [
-  "MX1",
-  "Canal.Discovery.Channel.(México).mx"
+  "SV1",
+  "Canal.Discovery.Channel.(Chile).sv"
  ],
  "UHD | DISCOVERY HOME&HEALT ®": [
   "MX1",
   "Canal.Discovery.Home.&.Health.(México).mx"
  ],
  "UHD | DISCOVERY ID ®": [
-  "MX1",
-  "Canal.Discovery.Kids.(México).mx"
+  "SV1",
+  "Canal.Investigation.Discovery.(Panregional).sv"
  ],
  "UHD | DISCOVERY KIDS ®": [
-  "MX1",
-  "Canal.Discovery.Kids.(México).mx"
+  "CO1",
+  "Discovery.Kids.co"
  ],
  "UHD | DISCOVERY SCIENCE ®": [
   "MX1",
   "Canal.Discovery.Science.(Latinoamérica).mx"
  ],
  "UHD | DISCOVERY THEATER ®": [
-  "MX1",
-  "Canal.Discovery.Theater.(Latinoamérica).mx"
+  "CO1",
+  "Discovery.Theater.co"
  ],
  "UHD | DISCOVERY TLC ®": [
   "MX1",
@@ -4436,8 +4436,8 @@
   "Canal.ESPN.2.(Sur).sv"
  ],
  "UHD | ESPN 2 ®": [
-  "MX1",
-  "ESPN.2.mx"
+  "EC1",
+  "Canal.ESPN.2.(Ecuador).ec"
  ],
  "UHD | ESPN 3": [
   "MX1",
@@ -4493,7 +4493,7 @@
  ],
  "UHD | FOX SPORTS 2": [
   "IPTVORG",
-  "FoxSports2.LATAM"
+  "FoxSports2.AR"
  ],
  "UHD | FOX SPORTS 3": [
   "IPTVORG",
@@ -4520,8 +4520,8 @@
   "Canal.Golden.Premier.mx"
  ],
  "UHD | GOLDEN UHD®": [
-  "MX1",
-  "Canal.Golden.(México).mx"
+  "CL1",
+  "Canal.Golden.Edge.cl"
  ],
  "UHD | GOLF CHANNEL ®": [
   "MX1",
@@ -4540,12 +4540,12 @@
   "Canal.HBO.Mundi.mx"
  ],
  "UHD | HBO PLUS": [
-  "MX1",
-  "Canal.HBO.Plus.mx"
+  "SV1",
+  "Canal.HBO.Plus.sv"
  ],
  "UHD | HBO PLUS 2": [
-  "MX1",
-  "Canal.HBO.Plus.mx"
+  "SV1",
+  "Canal.HBO.Plus.sv"
  ],
  "UHD | HBO POP": [
   "MX1",
@@ -4568,20 +4568,20 @@
   "Canal.History.(México).mx"
  ],
  "UHD | HISTORY 2 ®": [
-  "MX1",
-  "Canal.History.2.(México).mx"
+  "CO1",
+  "History.2.co"
  ],
  "UHD | HOLA TV": [
   "MX1",
   "Canal.¡HOLA!.TV.mx"
  ],
  "UHD | LAS ESTRELLAS": [
-  "AR1",
-  "Canal.Las.Estrellas.(Argentina).ar"
+  "UY1",
+  "LAS.ESTRELLAS.HD.uy"
  ],
  "UHD | MTV LIVE": [
-  "SV1",
-  "Canal.Discovery.Kids.(Latinoamérica).sv"
+  "CO1",
+  "Discovery.Kids.co"
  ],
  "UHD | MTV®": [
   "MX1",
@@ -4620,8 +4620,8 @@
   "Canal.Sony.(México).mx"
  ],
  "UHD | SPACE ®": [
-  "MX1",
-  "Canal.Space.(México).mx"
+  "CO1",
+  "Space.co"
  ],
  "UHD | STAR CHANNEL UHD": [
   "MX1",
@@ -4648,8 +4648,8 @@
   "CGTN.Español.es"
  ],
  "UHD | TELEMUNDO ®": [
-  "MX1",
-  "Canal.Telemundo.(México).mx"
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
  ],
  "UHD | TNT": [
   "MX1",
@@ -4696,8 +4696,8 @@
   "Canal.VH1.HD.(Latinoamérica).mx"
  ],
  "UHD | WARNER ®": [
-  "MX1",
-  "Canal.Warner.TV.(México).mx"
+  "CO1",
+  "Warner.Channel.co"
  ],
  "UHD | WIN SPORTS ®": [
   "CO1",
