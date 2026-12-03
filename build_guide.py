@@ -22,6 +22,14 @@ def keep(el):
     except (TypeError, ValueError):
         return True
 channels = json.load(open("channels.json", encoding="utf-8"))
+# Channels that had no signal in every attempt of a stream check (sin_senal.json): no guide for them.
+try:
+    dead = set(json.load(open("sin_senal.json", encoding="utf-8"))["canales"])
+except FileNotFoundError:
+    dead = set()
+skipped = sum(1 for n in channels if n in dead)
+channels = {n: v for n, v in channels.items() if n not in dead}
+if skipped: print(f"sin señal (sin_senal.json): {skipped} canales sin guía")
 by_source = defaultdict(lambda: defaultdict(list))          # file -> source id -> [playlist names]
 FALLBACK = "\x00fallback"     # the same playlist name, from its fallback source
 for name, v in channels.items():
