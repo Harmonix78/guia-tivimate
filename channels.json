@@ -991,6 +991,10 @@
   "US_LOCALS1",
   "KERO-DT.us_locals1"
  ],
+ "CA | CNBC": [
+  "US2",
+  "CNBC.HD.us2"
+ ],
  "CA | Chico | NBC KNVN": [
   "US_LOCALS1",
   "KNVN-DT.us_locals1"
@@ -1222,6 +1226,14 @@
  "CA| SANTA BARBARA| UNIVISION 38 KPMR": [
   "US_LOCALS1",
   "KPMR-DT.us_locals1"
+ ],
+ "CA| STARZ 1 HD": [
+  "CA2",
+  "STARZ.1.HD.ca2"
+ ],
+ "CA| STARZ 2 HD": [
+  "CA2",
+  "STARZ.2.ca2"
  ],
  "CA| STOCKTON-SACRAMENTO| UNIMÁS 64 KTFK-DT": [
   "US_LOCALS1",
@@ -2123,6 +2135,10 @@
   "ES1",
   "DAZN.LaLiga.es"
  ],
+ "DAZN FORMULA HD": [
+  "ES1",
+  "DAZN.F1.es"
+ ],
  "DC | WASHINGTON-HAGERSTOWN | CBS - WUSA": [
   "US_LOCALS1",
   "WUSA-DT.us_locals1"
@@ -2821,6 +2837,10 @@
   "ES1",
   "TRECE.es"
  ],
+ "ES | ANDALUCIA TV HD": [
+  "ES1",
+  "Andalucía.Televisión.es"
+ ],
  "ES | ANTENA 3 HD": [
   "ES1",
   "Antena.3.es"
@@ -2845,6 +2865,14 @@
   "ES1",
   "Eurosport.1.es"
  ],
+ "ES | FDF HD": [
+  "ES1",
+  "FDF.Telecinco.es"
+ ],
+ "ES | GOL ESPAÑA  HD": [
+  "ES1",
+  "GOL.PLAY.es"
+ ],
  "ES | LA 1 FHD": [
   "ES1",
   "La.1.es"
@@ -2861,6 +2889,10 @@
   "ES1",
   "laSexta.es"
  ],
+ "ES | LIGA DE CAMPEONES 1 HD": [
+  "ES1",
+  "Movistar.Liga.de.Campeones.es"
+ ],
  "ES | LIGA DE CAMPEONES 2 HD": [
   "ES1",
   "Movistar.Liga.de.Campeones.2.es"
@@ -2869,9 +2901,17 @@
   "ES1",
   "Mega.es"
  ],
+ "ES | MOVISTAR DRAMA": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
  "ES | MOVISTAR GOLF FHD": [
   "ES1",
   "Movistar.Golf.es"
+ ],
+ "ES | Mundotoro HD": [
+  "ES1",
+  "OneToro.TV.es"
  ],
  "ES | Odisea HD": [
   "ES1",
@@ -2920,6 +2960,18 @@
  "ES| 24 HORAS FHD RAW": [
   "ES1",
   "Canal.24.horas.es"
+ ],
+ "ES| 7 ANDALUCIA HD": [
+  "ES1",
+  "7TV.Andalucía.es"
+ ],
+ "ES| 7 TV REGIóN MURCIA RAW": [
+  "ES1",
+  "7.Región.de.Murcia.es"
+ ],
+ "ES| 7RM HD": [
+  "ES1",
+  "7.Región.de.Murcia.es"
  ],
  "ES| A PUNT HD": [
   "ES1",
@@ -2985,6 +3037,18 @@
   "ES1",
   "Atreseries.es"
  ],
+ "ES| ATRESSERIES FHD": [
+  "ES1",
+  "Atreseries.es"
+ ],
+ "ES| ATRESSERIES HD": [
+  "ES1",
+  "Atreseries.es"
+ ],
+ "ES| ATRESSERIES SD": [
+  "ES1",
+  "Atreseries.es"
+ ],
  "ES| AXN FHD RAW": [
   "ES1",
   "AXN.es"
@@ -3042,6 +3106,10 @@
   "Be.Mad.es"
  ],
  "ES| BETIS FHD": [
+  "ES1",
+  "BetisTV.es"
+ ],
+ "ES| BETIS TV HD RAW": [
   "ES1",
   "BetisTV.es"
  ],
@@ -3437,6 +3505,10 @@
   "ES1",
   "DAZN.LaLiga.es"
  ],
+ "ES| DAZN LA LIGA 1 HD RAW": [
+  "ES1",
+  "DAZN.LaLiga.es"
+ ],
  "ES| DAZN LA LIGA 1 HEVC": [
   "ES1",
   "DAZN.LaLiga.es"
@@ -3589,6 +3661,10 @@
   "ES1",
   "El.Toro.TV.es"
  ],
+ "ES| ELCHE HD": [
+  "ES1",
+  "Elche.7.TV.es"
+ ],
  "ES| ENERGY FHD": [
   "ES1",
   "Energy.es"
@@ -3672,6 +3748,18 @@
  "ES| Esport3 HD": [
   "ES1",
   "Esport.3.es"
+ ],
+ "ES| FACTORIA DE FICCION FHD": [
+  "ES1",
+  "FDF.Telecinco.es"
+ ],
+ "ES| FACTORIA DE FICCION HD": [
+  "ES1",
+  "FDF.Telecinco.es"
+ ],
+ "ES| FACTORIA DE FICCION SD": [
+  "ES1",
+  "FDF.Telecinco.es"
  ],
  "ES| FEDERACION FHD (LaLiga+)": [
   "ES1",
@@ -3881,6 +3969,90 @@
   "ES1",
   "La.Otra.es"
  ],
+ "ES| M+ #VAMOS FHD": [
+  "ES1",
+  "#Vamos.es"
+ ],
+ "ES| M+ #VAMOS HD": [
+  "ES1",
+  "#Vamos.es"
+ ],
+ "ES| M+ #VAMOS HEVC": [
+  "ES1",
+  "#Vamos.es"
+ ],
+ "ES| M+ #VAMOS SD": [
+  "ES1",
+  "#Vamos.es"
+ ],
+ "ES| M+ ACCION FHD": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M+ ACCION HD": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M+ ACCION HEVC": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M+ ACCION SD": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M+ ACCIóN FHD RAW": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M+ CINE ESPANOL FHD": [
+  "ES1",
+  "Cine.Español.por.M+.es"
+ ],
+ "ES| M+ CINE ESPANOL RAW": [
+  "ES1",
+  "Cine.Español.por.M+.es"
+ ],
+ "ES| M+ CLASICOS RAW": [
+  "ES1",
+  "Clásicos.por.M+.es"
+ ],
+ "ES| M+ CLÁSICOS HD": [
+  "ES1",
+  "Clásicos.por.M+.es"
+ ],
+ "ES| M+ CLÁSICOS HEVC": [
+  "ES1",
+  "Clásicos.por.M+.es"
+ ],
+ "ES| M+ CLÁSICOS SD": [
+  "ES1",
+  "Clásicos.por.M+.es"
+ ],
+ "ES| M+ CLáSICOS FHD": [
+  "ES1",
+  "Clásicos.por.M+.es"
+ ],
+ "ES| M+ COMEDIA FHD": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "ES| M+ COMEDIA HD": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "ES| M+ COMEDIA HEVC": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "ES| M+ COMEDIA RAW": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "ES| M+ COMEDIA SD": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
  "ES| M+ COPA DEL REY FHD": [
   "ES1",
   "M+.Copa.del.Rey.es"
@@ -3888,6 +4060,14 @@
  "ES| M+ COPA DEL REY HD": [
   "ES1",
   "M+.Copa.del.Rey.es"
+ ],
+ "ES| M+ COPA DEL REY RAW": [
+  "ES1",
+  "M+.Copa.del.Rey.es"
+ ],
+ "ES| M+ Cine Español SD": [
+  "ES1",
+  "Cine.Español.por.M+.es"
  ],
  "ES| M+ DEPORTES 1 FHD": [
   "ES1",
@@ -3949,6 +4129,54 @@
   "ES1",
   "Movistar.Deportes.3.es"
  ],
+ "ES| M+ DOCUMENTALES FHD": [
+  "ES1",
+  "Documentales.por.M+.es"
+ ],
+ "ES| M+ DOCUMENTALES HD": [
+  "ES1",
+  "Documentales.por.M+.es"
+ ],
+ "ES| M+ DOCUMENTALES RAW": [
+  "ES1",
+  "Documentales.por.M+.es"
+ ],
+ "ES| M+ DOCUMENTALES SD": [
+  "ES1",
+  "Documentales.por.M+.es"
+ ],
+ "ES| M+ DRAMA FHD": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
+ "ES| M+ DRAMA FHD RAW": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
+ "ES| M+ DRAMA HD": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
+ "ES| M+ DRAMA SD": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
+ "ES| M+ ESTRENOS FHD": [
+  "ES1",
+  "Estrenos.por.M+.es"
+ ],
+ "ES| M+ ESTRENOS HD": [
+  "ES1",
+  "Estrenos.por.M+.es"
+ ],
+ "ES| M+ ESTRENOS HEVC": [
+  "ES1",
+  "Estrenos.por.M+.es"
+ ],
+ "ES| M+ ESTRENOS SD": [
+  "ES1",
+  "Estrenos.por.M+.es"
+ ],
  "ES| M+ GOLF 2 FHD": [
   "ES1",
   "Movistar.Golf.2.es"
@@ -3976,6 +4204,26 @@
  "ES| M+ GOLF SD": [
   "ES1",
   "Movistar.Golf.es"
+ ],
+ "ES| M+ HITS RAW": [
+  "ES1",
+  "Hits.Por.M+.es"
+ ],
+ "ES| M+ INDIE FHD": [
+  "ES1",
+  "Indie.por.M+.es"
+ ],
+ "ES| M+ INDIE FHD RAW": [
+  "ES1",
+  "Indie.por.M+.es"
+ ],
+ "ES| M+ INDIE HD": [
+  "ES1",
+  "Indie.por.M+.es"
+ ],
+ "ES| M+ INDIE SD": [
+  "ES1",
+  "Indie.por.M+.es"
  ],
  "ES| M+ LALIGA 2 FHD": [
   "ES1",
@@ -4149,7 +4397,51 @@
   "ES1",
   "Movistar.Liga.de.Campeones.4.es"
  ],
+ "ES| M+ ORIGINALES FHD": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
+ "ES| M+ ORIGINALES HD": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
+ "ES| M+ ORIGINALES HEVC": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
+ "ES| M+ ORIGINALES RAW": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
+ "ES| M+ ORIGINALES SD": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
+ "ES| M+ PLUS FHD": [
+  "ES1",
+  "Movistar.Plus+.es"
+ ],
+ "ES| M+ PLUS FHD [BK]": [
+  "ES1",
+  "Movistar.Plus+.es"
+ ],
+ "ES| M+ PLUS HD": [
+  "ES1",
+  "Movistar.Plus+.es"
+ ],
  "ES| M+ PLUS HD  [BK]": [
+  "ES1",
+  "Movistar.Plus+.es"
+ ],
+ "ES| M+ PLUS HD [BK]": [
+  "ES1",
+  "Movistar.Plus+.es"
+ ],
+ "ES| M+ PLUS HEVC": [
+  "ES1",
+  "Movistar.Plus+.es"
+ ],
+ "ES| M+ PLUS SD": [
   "ES1",
   "Movistar.Plus+.es"
  ],
@@ -4196,6 +4488,10 @@
  "ES| MTV RAW": [
   "ES1",
   "MTV.España.es"
+ ],
+ "ES| MUNDOTORO TV HD": [
+  "ES1",
+  "OneToro.TV.es"
  ],
  "ES| NAT GEO WILD FHD": [
   "ES1",
@@ -4445,6 +4741,10 @@
   "ES1",
   "TEN.es"
  ],
+ "ES| TOROS HD": [
+  "ES1",
+  "OneToro.TV.es"
+ ],
  "ES| TRECE FHD": [
   "ES1",
   "TRECE.es"
@@ -4452,6 +4752,10 @@
  "ES| TRECE FHD RAW": [
   "ES1",
   "TRECE.es"
+ ],
+ "ES| TV ANDALUCÍA HD": [
+  "ES1",
+  "Andalucía.Televisión.es"
  ],
  "ES| TV3 CAT FHD RAW": [
   "ES1",
@@ -5642,6 +5946,10 @@
  "LAT| STARZ HD": [
   "US2",
   "Starz.HD.us2"
+ ],
+ "LAT| STARZ WEST HD": [
+  "US2",
+  "Starz.HD.(Pacific).us2"
  ],
  "LIFETIME HD": [
   "US2",
@@ -7899,6 +8207,10 @@
   "US2",
   "Starz.Encore.Suspense.us2"
  ],
+ "TV| STARZ ENCORE WEST RAW": [
+  "US2",
+  "Starz.Encore.(Pacific).us2"
+ ],
  "TV| STARZ ENCORE WESTERNS RAW": [
   "US2",
   "Starz.Encore.Westerns.SD.us2"
@@ -7906,6 +8218,10 @@
  "TV| STARZ IN BLACK RAW": [
   "US2",
   "Starz.in.Black.HD.us2"
+ ],
+ "TV| STARZ WEST RAW": [
+  "US2",
+  "Starz.HD.(Pacific).us2"
  ],
  "TX | ABILENE-SWEETWATER | FOX - KXVA": [
   "US_LOCALS1",
@@ -9729,9 +10045,21 @@
   "US2",
   "Spectrum.Bay.News.9.Tampa.us2"
  ],
+ "US NEWS | Spectrum News 1 New York": [
+  "US2",
+  "Spectrum.News.-.NY1.-.STVA.us2"
+ ],
+ "US NEWS | Spectrum News 1 ROTX": [
+  "US2",
+  "Spectrum.News.1.-.San.Antonio.us2"
+ ],
  "US NEWS | Spectrum News 1 SO CAL (SHD)": [
   "US2",
   "Spectrum.News.1.-.SO.CAL.-.STVA.us2"
+ ],
+ "US NEWS | Spectrum News 1 Wisconsin": [
+  "US2",
+  "Spectrum.News.1.-.Milwaukee.-.STVA.us2"
  ],
  "US NEWS | TX |  San Antonio | Spectrum News (SHD)": [
   "US2",
@@ -10357,6 +10685,10 @@
   "US2",
   "Animal.Planet.HD.us2"
  ],
+ "USA Animal Planet West": [
+  "US2",
+  "Animal.Planet.HD.(Pacific).us2"
+ ],
  "USA BET HER": [
   "US2",
   "BET.Her.us2"
@@ -10605,6 +10937,10 @@
   "FANDUEL1",
   "FanDuel.Sports.Network.San.Diego.us"
  ],
+ "USA Bally Sports SoCal": [
+  "FANDUEL1",
+  "FanDuel.Sports.Network.SoCal.us"
+ ],
  "USA Bally Sports Socal": [
   "FANDUEL1",
   "FanDuel.Sports.Network.SoCal.us"
@@ -10829,6 +11165,10 @@
   "US2",
   "Cartoon.Network.HD.us2"
  ],
+ "USA Cartoon Network West": [
+  "US2",
+  "Cartoon.Network.(Pacific).us2"
+ ],
  "USA Crime & Investigation Network": [
   "US2",
   "Crime.and.Investigation.Network.HD.us2"
@@ -10836,6 +11176,10 @@
  "USA DABL": [
   "US2",
   "Dabl.us2"
+ ],
+ "USA DIY": [
+  "US2",
+  "Magnolia.Network.HD.us2"
  ],
  "USA DIY Network": [
   "US2",
@@ -10857,13 +11201,29 @@
   "US2",
   "Discovery.Life.Channel.us2"
  ],
+ "USA Discovery Science": [
+  "US2",
+  "Science.Channel.HD.us2"
+ ],
+ "USA Discovery West": [
+  "US2",
+  "The.Discovery.Channel.HD.(Pacific).us2"
+ ],
  "USA Disney Channel East": [
   "US2",
   "Disney.Channel.HD.us2"
  ],
+ "USA Disney Channel West": [
+  "US2",
+  "Disney.Channel.(Pacific).us2"
+ ],
  "USA Disney Junior East": [
   "US2",
   "Disney.Junior.HD.us2"
+ ],
+ "USA Disney Junior West": [
+  "US2",
+  "Disney.Junior.HD.(Pacific).us2"
  ],
  "USA Disney XD": [
   "US2",
@@ -10876,6 +11236,10 @@
  "USA Disney XD West": [
   "US2",
   "Disney.XD.HD.(Pacific).us2"
+ ],
+ "USA E! East": [
+  "US2",
+  "E!.Entertainment.Television.HD.us2"
  ],
  "USA E! East (SHD)": [
   "US2",
@@ -11061,6 +11425,10 @@
   "US2",
   "Hallmark.Family.us2"
  ],
+ "USA HGTV West": [
+  "US2",
+  "Home.and.Garden.Television.HD.(Pacific).us2"
+ ],
  "USA Hallmark Channel East": [
   "US2",
   "Hallmark.Channel.HD.us2"
@@ -11068,6 +11436,10 @@
  "USA Hallmark East": [
   "US2",
   "Hallmark.Channel.HD.us2"
+ ],
+ "USA Heroes & Icons": [
+  "US2",
+  "Heroes.and.Icons.Network.SD.us2"
  ],
  "USA History East": [
   "US2",
@@ -11141,6 +11513,10 @@
   "US2",
   "MSG.Plus.(Zone.2).us2"
  ],
+ "USA Magnolia": [
+  "US2",
+  "Magnolia.Network.HD.us2"
+ ],
  "USA Marquee Sports Network": [
   "US2",
   "Marquee.Sports.Network.HD.us2"
@@ -11180,6 +11556,10 @@
  "USA NBC Sports Bay Area Plus": [
   "US2",
   "NBC.Sports.Bay.Area.Plus.us2"
+ ],
+ "USA NBC Sports Boston": [
+  "US2",
+  "NBC.Sports.Boston.HD.us2"
  ],
  "USA NBC Sports Boston LHD": [
   "US2",
@@ -11225,6 +11605,10 @@
   "US2",
   "NESN+.New.England.Sports.Network.Plus.us2"
  ],
+ "USA NESN UHD": [
+  "US2",
+  "New.England.Sports.Network.HD.us2"
+ ],
  "USA NFL Network (SHD)": [
   "US2",
   "NFL.Network.HD.us2"
@@ -11244,6 +11628,10 @@
  "USA Nat Geo East": [
   "US2",
   "National.Geographic.HD.us2"
+ ],
+ "USA Nat Geo West": [
+  "US2",
+  "National.Geographic.HD.(Pacific).us2"
  ],
  "USA Nat Geo Wild": [
   "US2",
@@ -11265,6 +11653,10 @@
   "US2",
   "Nickelodeon.HD.us2"
  ],
+ "USA Nickelodeon West": [
+  "US2",
+  "Nickelodeon.(Pacific).us2"
+ ],
  "USA Nicktoons": [
   "US2",
   "Nicktoons.us2"
@@ -11273,17 +11665,33 @@
   "US2",
   "Oprah.Winfrey.Network.HD.us2"
  ],
+ "USA OWN East": [
+  "US2",
+  "Oprah.Winfrey.Network.HD.us2"
+ ],
  "USA Outdoor Channel": [
   "US2",
   "Outdoor.Channel.HD.us2"
+ ],
+ "USA Outside TV": [
+  "US2",
+  "Outside.Television.HD.us2"
  ],
  "USA Ovation": [
   "US2",
   "Ovation.HD.us2"
  ],
+ "USA Oxygen East": [
+  "US2",
+  "Oxygen.True.Crime.HD.us2"
+ ],
  "USA POP East": [
   "US2",
   "POP.HD.us2"
+ ],
+ "USA Paramount East": [
+  "US2",
+  "Paramount.Network.HD.us2"
  ],
  "USA Pursuit": [
   "US2",
@@ -11341,6 +11749,10 @@
   "US2",
   "Space.City.Home.Network.HD.us2"
  ],
+ "USA Spectrum OC16 (SHD)": [
+  "US_LOCALS1",
+  "Spectrum.OC16.us_locals1"
+ ],
  "USA Spectrum SportsNet LA Dodgers": [
   "US2",
   "Spectrum.SportsNet.LA.Dodgers.HD.us2"
@@ -11392,6 +11804,10 @@
  "USA TCM (SHD)": [
   "US2",
   "Turner.Classic.Movies.HD.us2"
+ ],
+ "USA TLC West": [
+  "US2",
+  "TLC.HD.(Pacific).us2"
  ],
  "USA TNT East": [
   "US2",
@@ -11481,6 +11897,10 @@
   "US2",
   "The.Travel.Channel.HD.us2"
  ],
+ "USA Travel Channel West": [
+  "US2",
+  "The.Travel.Channel.HD.(Pacific).us2"
+ ],
  "USA Travel East": [
   "US2",
   "The.Travel.Channel.HD.us2"
@@ -11508,6 +11928,14 @@
  "USA Victory Channel": [
   "US2",
   "Victory.Channel.us2"
+ ],
+ "USA WGN 9 Chicago": [
+  "US_LOCALS1",
+  "WGN-DT.us_locals1"
+ ],
+ "USA WGN America": [
+  "US_LOCALS1",
+  "WGN-DT.us_locals1"
  ],
  "USA WWE UHD": [
   "US2",
@@ -11556,6 +11984,10 @@
  "USA truTV East": [
   "US2",
   "truTV.HD.us2"
+ ],
+ "USA truTV West": [
+  "US2",
+  "truTV.HD.(Pacific).us2"
  ],
  "USA | 5 STAR MAX HD": [
   "US2",
@@ -11909,6 +12341,10 @@
   "US2",
   "Cinemax.HD.us2"
  ],
+ "USA| CINEMAX WEST": [
+  "US2",
+  "Cinemax.HD.(Pacific).us2"
+ ],
  "USA| CINEMAX WEST HD": [
   "US2",
   "Cinemax.HD.(Pacific).us2"
@@ -11957,7 +12393,15 @@
   "US2",
   "Discovery.Family.Channel.HD.us2"
  ],
+ "USA| DISCOVERY INVESTIGACTION": [
+  "US2",
+  "Investigation.Discovery.HD.us2"
+ ],
  "USA| DISCOVERY INVESTIGACTION HD": [
+  "US2",
+  "Investigation.Discovery.HD.us2"
+ ],
+ "USA| DISCOVERY INVESTIGATION": [
   "US2",
   "Investigation.Discovery.HD.us2"
  ],
@@ -11984,6 +12428,10 @@
  "USA| DISNEY CHANNEL": [
   "US2",
   "Disney.Channel.HD.us2"
+ ],
+ "USA| DISNEY XD PACIFICO": [
+  "US2",
+  "Disney.XD.HD.(Pacific).us2"
  ],
  "USA| E! ENTERTAINMENT HD": [
   "US2",
@@ -12061,6 +12509,10 @@
   "US2",
   "FX.HD.us2"
  ],
+ "USA| FXM": [
+  "US2",
+  "FX.Movie.Channel.HD.us2"
+ ],
  "USA| FXM HD": [
   "US2",
   "FX.Movie.Channel.HD.us2"
@@ -12072,6 +12524,10 @@
  "USA| FYI HD": [
   "US2",
   "FYI.Channel.HD.us2"
+ ],
+ "USA| GAME SHOW NETWORT": [
+  "US2",
+  "Game.Show.Network.HD.us2"
  ],
  "USA| GAME SHOW NETWORT HD": [
   "US2",
@@ -12085,17 +12541,33 @@
   "US2",
   "Hallmark.Family.us2"
  ],
+ "USA| HALMARK DRAMA": [
+  "US2",
+  "Hallmark.Family.us2"
+ ],
  "USA| HALMARK DRAMA HD": [
   "US2",
   "Hallmark.Family.us2"
+ ],
+ "USA| HALMARK MOVIE": [
+  "US2",
+  "Hallmark.Mystery.HD.us2"
  ],
  "USA| HALMARK MOVIE HD": [
   "US2",
   "Hallmark.Mystery.HD.us2"
  ],
+ "USA| HALMMAR": [
+  "US2",
+  "Hallmark.Channel.HD.us2"
+ ],
  "USA| HALMMAR  HD": [
   "US2",
   "Hallmark.Channel.HD.us2"
+ ],
+ "USA| HALMMARK MOVIES & MYSTERY": [
+  "US2",
+  "Hallmark.Mystery.HD.us2"
  ],
  "USA| HALMMARK MOVIES & MYSTERY HD": [
   "US2",
@@ -12109,6 +12581,14 @@
   "US2",
   "HBO.East.us2"
  ],
+ "USA| HGTV": [
+  "US2",
+  "Home.and.Garden.Television.HD.us2"
+ ],
+ "USA| HGTV PACIFICO": [
+  "US2",
+  "Home.and.Garden.Television.HD.(Pacific).us2"
+ ],
  "USA| HGTV PACIFICO HD": [
   "US2",
   "Home.and.Garden.Television.HD.(Pacific).us2"
@@ -12120,6 +12600,10 @@
  "USA| HISTORY HD": [
   "US2",
   "History.HD.us2"
+ ],
+ "USA| HLN TV NETWORK": [
+  "US2",
+  "HLN.HD.us2"
  ],
  "USA| ION TELEVISION": [
   "US2",
@@ -12273,9 +12757,17 @@
   "US2",
   "Outdoor.Channel.HD.us2"
  ],
+ "USA| OWN CHANNEL": [
+  "US2",
+  "Oprah.Winfrey.Network.HD.us2"
+ ],
  "USA| OWN CHANNEL HD": [
   "US2",
   "Oprah.Winfrey.Network.HD.us2"
+ ],
+ "USA| OXIGEN": [
+  "US2",
+  "Oxygen.True.Crime.HD.us2"
  ],
  "USA| OXIGEN HD**": [
   "US2",
@@ -12293,9 +12785,17 @@
   "US2",
   "Showtime.2.HD.us2"
  ],
+ "USA| SHOTIME KIDS & FAMILY": [
+  "US2",
+  "Showtime.Familyzone.HD.us2"
+ ],
  "USA| SHOTIME KIDS & FAMILY HD": [
   "US2",
   "Showtime.Familyzone.HD.us2"
+ ],
+ "USA| SHOTIME NEXT": [
+  "US2",
+  "Showtime.Next.HD.us2"
  ],
  "USA| SHOTIME NEXT HD": [
   "US2",
@@ -12309,6 +12809,10 @@
   "US2",
   "Showtime.Women.HD.us2"
  ],
+ "USA| SHOWTIME": [
+  "US2",
+  "Paramount+.with.Showtime.HD.us2"
+ ],
  "USA| SHOWTIME 2": [
   "US2",
   "Showtime.2.HD.us2"
@@ -12316,6 +12820,10 @@
  "USA| SHOWTIME 2 HD": [
   "US2",
   "Showtime.2.HD.us2"
+ ],
+ "USA| SHOWTIME EAST": [
+  "US2",
+  "Paramount+.with.Showtime.HD.us2"
  ],
  "USA| SHOWTIME EAST HD": [
   "US2",
@@ -12333,6 +12841,10 @@
   "US2",
   "Showtime.Next.HD.us2"
  ],
+ "USA| SHOWTIME PACIFICO": [
+  "US2",
+  "Paramount+.with.Showtime.HD.(Pacific).us2"
+ ],
  "USA| SHOWTIME PACIFICO HD": [
   "US2",
   "Paramount+.with.Showtime.HD.(Pacific).us2"
@@ -12345,9 +12857,17 @@
   "US2",
   "Showtime.Showcase.HD.us2"
  ],
+ "USA| SHOWTIME WOMAN": [
+  "US2",
+  "Showtime.Women.HD.us2"
+ ],
  "USA| SHOWTIME WOMAN HD": [
   "US2",
   "Showtime.Women.HD.us2"
+ ],
+ "USA| SHOWTIME XTREME": [
+  "US2",
+  "Showtime.Extreme.HD.us2"
  ],
  "USA| SHOWTIME XTREME HD": [
   "US2",
@@ -12397,6 +12917,10 @@
   "US2",
   "TBS.HD.us2"
  ],
+ "USA| TBS PACIFICO": [
+  "US2",
+  "TBS.HD.(Pacific).us2"
+ ],
  "USA| TBS PACIFICO HD": [
   "US2",
   "TBS.HD.(Pacific).us2"
@@ -12425,6 +12949,10 @@
   "US2",
   "TLC.HD.(US).us2"
  ],
+ "USA| TLC PACIFICO": [
+  "US2",
+  "TLC.HD.(Pacific).us2"
+ ],
  "USA| TLC PACIFICO HD": [
   "US2",
   "TLC.HD.(Pacific).us2"
@@ -12436,6 +12964,10 @@
  "USA| TNT HD *": [
   "US2",
   "TNT.HD.us2"
+ ],
+ "USA| TNT PACIFICO": [
+  "US2",
+  "TNT.HD.(Pacific).us2"
  ],
  "USA| TNT PACIFICO HD": [
   "US2",
@@ -12453,6 +12985,10 @@
   "US2",
   "The.Travel.Channel.HD.us2"
  ],
+ "USA| TRUE TV": [
+  "US2",
+  "truTV.HD.us2"
+ ],
  "USA| TRUE TV HD": [
   "US2",
   "truTV.HD.us2"
@@ -12465,6 +13001,10 @@
   "US2",
   "TV.Land.HD.us2"
  ],
+ "USA| TYT NETWORK": [
+  "US2",
+  "TYT.The.Young.Turks.us2"
+ ],
  "USA| TYT NETWORK HD": [
   "US2",
   "TYT.The.Young.Turks.us2"
@@ -12472,6 +13012,10 @@
  "USA| UP TV HD": [
   "US2",
   "UPtv.us2"
+ ],
+ "USA| USA NETWORK PACIFICO": [
+  "US2",
+  "USA.Network.HD.(Pacific).us2"
  ],
  "USA| USA NETWORK PACIFICO HD": [
   "US2",
@@ -12485,21 +13029,45 @@
   "US2",
   "Vice.HD.us2"
  ],
+ "USA| VIP MOVIE 5 STARMAX": [
+  "US2",
+  "5.StarMAX.HD.East.us2"
+ ],
  "USA| VIP MOVIE 5 STARMAX HD": [
   "US2",
   "5.StarMAX.HD.East.us2"
+ ],
+ "USA| VIP MOVIE CINEMAX EAST": [
+  "US2",
+  "Cinemax.HD.us2"
  ],
  "USA| VIP MOVIE CINEMAX EAST HD": [
   "US2",
   "Cinemax.HD.us2"
  ],
+ "USA| VIP MOVIE HBO": [
+  "US2",
+  "HBO.East.us2"
+ ],
+ "USA| VIP MOVIE HBO 2": [
+  "US2",
+  "HBO2.HD.us2"
+ ],
  "USA| VIP MOVIE HBO 2 HD": [
   "US2",
   "HBO2.HD.us2"
  ],
+ "USA| VIP MOVIE HBO 2 WEST": [
+  "US2",
+  "HBO2.HD.(Pacific).us2"
+ ],
  "USA| VIP MOVIE HBO 2 WEST HD": [
   "US2",
   "HBO2.HD.(Pacific).us2"
+ ],
+ "USA| VIP MOVIE HBO COMEDY": [
+  "US2",
+  "HBO.Comedy.HD.us2"
  ],
  "USA| VIP MOVIE HBO COMEDY HD": [
   "US2",
@@ -12509,13 +13077,25 @@
   "US2",
   "HBO.East.us2"
  ],
+ "USA| VIP MOVIE HBO SIGNATURE": [
+  "US2",
+  "HBO.Signature.HD.us2"
+ ],
  "USA| VIP MOVIE HBO SIGNATURE HD": [
   "US2",
   "HBO.Signature.HD.us2"
  ],
+ "USA| VIP MOVIE HBO ZONE": [
+  "US2",
+  "HBO.Zone.HD.us2"
+ ],
  "USA| VIP MOVIE HBO ZONE HD": [
   "US2",
   "HBO.Zone.HD.us2"
+ ],
+ "USA| VIP MOVIE INDIEPLEX": [
+  "US2",
+  "IndiePlex.HD.us2"
  ],
  "USA| VIP MOVIE INDIEPLEX HD": [
   "US2",
@@ -12525,7 +13105,15 @@
   "US2",
   "Paramount+.with.Showtime.HD.(Pacific).us2"
  ],
+ "USA| VIP MOVIE STARZ CINEMA": [
+  "US2",
+  "Starz.Cinema.HD.us2"
+ ],
  "USA| VIP MOVIE STARZ CINEMA HD": [
+  "US2",
+  "Starz.Cinema.HD.us2"
+ ],
+ "USA| VIP MOVIE STARZ CINEMA WEST": [
   "US2",
   "Starz.Cinema.HD.us2"
  ],
@@ -12533,29 +13121,57 @@
   "US2",
   "Starz.Cinema.HD.us2"
  ],
+ "USA| VIP MOVIE STARZ COMEDY": [
+  "US2",
+  "Starz.Comedy.HD.us2"
+ ],
  "USA| VIP MOVIE STARZ COMEDY HD": [
   "US2",
   "Starz.Comedy.HD.us2"
+ ],
+ "USA| VIP MOVIE STARZ EDGE": [
+  "US2",
+  "Starz.Edge.HD.us2"
  ],
  "USA| VIP MOVIE STARZ EDGE HD": [
   "US2",
   "Starz.Edge.HD.us2"
  ],
+ "USA| VIP MOVIE STARZ ENCORE BLACK": [
+  "US2",
+  "Starz.Encore.Black.us2"
+ ],
  "USA| VIP MOVIE STARZ ENCORE BLACK HD": [
   "US2",
   "Starz.Encore.Black.us2"
+ ],
+ "USA| VIP MOVIE STARZ ENCORE FAMILY": [
+  "US2",
+  "Starz.Encore.Family.SD.us2"
  ],
  "USA| VIP MOVIE STARZ ENCORE FAMILY HD": [
   "US2",
   "Starz.Encore.Family.SD.us2"
  ],
+ "USA| VIP MOVIE STARZ ENCORE SUSPENSE": [
+  "US2",
+  "Starz.Encore.Suspense.us2"
+ ],
  "USA| VIP MOVIE STARZ ENCORE SUSPENSE HD": [
   "US2",
   "Starz.Encore.Suspense.us2"
  ],
+ "USA| VIP MOVIE STARZ ENCORE WEST": [
+  "US2",
+  "Starz.Encore.(Pacific).us2"
+ ],
  "USA| VIP MOVIE STARZ ENCORE WEST HD": [
   "US2",
   "Starz.Encore.(Pacific).us2"
+ ],
+ "USA| VIP MOVIE STARZ KIDS & FAMILY": [
+  "US2",
+  "Starz.Kids.HD.us2"
  ],
  "USA| VIP MOVIE STARZ KIDS & FAMILY HD": [
   "US2",
@@ -12601,6 +13217,54 @@
   "US2",
   "Univision.Network.HD.us2"
  ],
+ "US| SPECTRUM Bay NEWS 9": [
+  "US2",
+  "Spectrum.Bay.News.9.Tampa.us2"
+ ],
+ "US| SPECTRUM NEWS - (NEW YORK) ROCHESTER": [
+  "US2",
+  "Spectrum.News.-.(New.York).Rochester.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS - ALBANY CAPITAL REGION": [
+  "US2",
+  "Spectrum.News.-.Albany.Capital.Region.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS - AUSTIN": [
+  "US2",
+  "Spectrum.News.1.-.Austin.us2"
+ ],
+ "US| SPECTRUM NEWS - BUFFALO": [
+  "US2",
+  "Spectrum.News.-.Buffalo.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS - CENTRAL NY": [
+  "US2",
+  "Spectrum.News.-.Central.NY.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS - NY1": [
+  "US2",
+  "Spectrum.News.-.NY1.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 (CAROLINAS) - CHARLOTTE": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Charlotte.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 (CAROLINAS) - COASTAL": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Coastal.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 (CAROLINAS) - GREENSBORO": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Greensboro.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 (CAROLINAS) - MOUNTAIN": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Mountain.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 (CAROLINAS) - RALEIGH": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Raleigh.STVA.us2"
+ ],
  "US| SPECTRUM NEWS 1 - (KENTUCKY) - COVINGTON": [
   "US2",
   "Spectrum.News.1.(Kentucky).Covington.us2"
@@ -12616,6 +13280,106 @@
  "US| SPECTRUM NEWS 1 - (KENTUCKY) LOUISVILLE": [
   "US2",
   "Spectrum.News.1.-.(Kentucky).Louisville.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - (MA) WORCESTER": [
+  "US2",
+  "Spectrum.News.1.-.(MA).Worcester.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - CINCINNATI": [
+  "US2",
+  "Spectrum.News.1.-.Cincinnati.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - CLEVELAND/AKRON": [
+  "US2",
+  "Spectrum.News.1.-.Cleveland/Akron.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - COLUMBUS": [
+  "US2",
+  "Spectrum.News.1.-.Columbus.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - DALLAS -FT WORTH": [
+  "US2",
+  "Spectrum.News.1.-.Dallas.-.Ft.Worth.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - DAYTON": [
+  "US2",
+  "Spectrum.News.1.-.Dayton.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - SO CAL": [
+  "US2",
+  "Spectrum.News.1.-.SO.CAL.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 ALBANY": [
+  "US2",
+  "Spectrum.News.-.Albany.Capital.Region.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 BUFFALO": [
+  "US2",
+  "Spectrum.News.-.Buffalo.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 CAROLINAS MOUNTAIN": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Mountain.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 CENTRAL NY": [
+  "US2",
+  "Spectrum.News.-.Central.NY.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 CHARLOTTE": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Charlotte.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 DALLAS": [
+  "US2",
+  "Spectrum.News.1.-.Dallas.-.Ft.Worth.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 GREENSBORO": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Greensboro.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 HUDSON VALLEY": [
+  "US2",
+  "Spectrum.News.-.Hudson.Valley.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 KENTUCKY": [
+  "US2",
+  "Spectrum.News.1.-.(Kentucky).Louisville.us2"
+ ],
+ "US| SPECTRUM NEWS 1 OHIO": [
+  "US2",
+  "Spectrum.News.1.-.Columbus.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 RALEIGH": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Raleigh.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 ROCHESTER": [
+  "US2",
+  "Spectrum.News.-.(New.York).Rochester.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 ROTX": [
+  "US2",
+  "Spectrum.News.1.-.San.Antonio.us2"
+ ],
+ "US| SPECTRUM NEWS 1 WILMINGTON": [
+  "US2",
+  "Spectrum.News.1.(Carolinas).-.Coastal.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 WISCONSIN": [
+  "US2",
+  "Spectrum.News.1.-.Milwaukee.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS 1 WORCESTER": [
+  "US2",
+  "Spectrum.News.1.-.(MA).Worcester.-.STVA.us2"
+ ],
+ "US| SPECTRUM NEWS AUSTIN": [
+  "US2",
+  "Spectrum.News.1.-.Austin.us2"
+ ],
+ "US| SPECTRUM NEWS SAN ANTONIO": [
+  "US2",
+  "Spectrum.News.1.-.San.Antonio.us2"
  ],
  "US| SPECTRUM OC16": [
   "US_LOCALS1",
@@ -12669,6 +13433,10 @@
   "US2",
   "Starz.Encore.Suspense.us2"
  ],
+ "US| STARZ ENCORE WEST HD": [
+  "US2",
+  "Starz.Encore.(Pacific).us2"
+ ],
  "US| STARZ ENCORE WESTERNS HD": [
   "US2",
   "Starz.Encore.Westerns.SD.us2"
@@ -12676,6 +13444,10 @@
  "US| STARZ HD": [
   "US2",
   "Starz.HD.us2"
+ ],
+ "US| STARZ WEST HD": [
+  "US2",
+  "Starz.HD.(Pacific).us2"
  ],
  "UT | SALT LAKE CITY | CBS - KUTV": [
   "US_LOCALS1",
@@ -12988,5 +13760,185 @@
  "YES NETWORK": [
   "US2",
   "Yes.Network.us2"
+ ],
+ "|ES| AVATEL A punt": [
+  "ES1",
+  "À.Punt.es"
+ ],
+ "|ES| AVATEL ANTENA 3": [
+  "ES1",
+  "Antena.3.es"
+ ],
+ "|ES| AVATEL BE MAD": [
+  "ES1",
+  "Be.Mad.es"
+ ],
+ "|ES| AVATEL BOM CINE": [
+  "ES1",
+  "BOM.Cine.es"
+ ],
+ "|ES| AVATEL Boing": [
+  "ES1",
+  "Boing.es"
+ ],
+ "|ES| AVATEL CALLE 13": [
+  "ES1",
+  "Calle.13.es"
+ ],
+ "|ES| AVATEL CANAL SUR": [
+  "ES1",
+  "Canal.Sur.es"
+ ],
+ "|ES| AVATEL CLAN TVE": [
+  "ES1",
+  "Clan.TVE.es"
+ ],
+ "|ES| AVATEL Canal Cocina": [
+  "ES1",
+  "Canal.Cocina.es"
+ ],
+ "|ES| AVATEL Canal Decasa": [
+  "ES1",
+  "Decasa.es"
+ ],
+ "|ES| AVATEL Canal Extremadura Sat": [
+  "ES1",
+  "Canal.Extremadura.SAT.es"
+ ],
+ "|ES| AVATEL Canal SUR Andalucia": [
+  "ES1",
+  "Canal.Sur.Andalucía.es"
+ ],
+ "|ES| AVATEL DARK": [
+  "ES1",
+  "Dark.es"
+ ],
+ "|ES| AVATEL DIVINITY": [
+  "ES1",
+  "Divinity.es"
+ ],
+ "|ES| AVATEL DKISS": [
+  "ES1",
+  "DKISS.es"
+ ],
+ "|ES| AVATEL DMAX": [
+  "ES1",
+  "DMAX.es"
+ ],
+ "|ES| AVATEL EL TORO": [
+  "ES1",
+  "El.Toro.TV.es"
+ ],
+ "|ES| AVATEL ETB 1": [
+  "ES1",
+  "ETB.1.es"
+ ],
+ "|ES| AVATEL ETB 2": [
+  "ES1",
+  "ETB.2.es"
+ ],
+ "|ES| AVATEL EUROSPORT 1": [
+  "ES1",
+  "Eurosport.1.es"
+ ],
+ "|ES| AVATEL EUROSPORT 2": [
+  "ES1",
+  "Eurosport.2.es"
+ ],
+ "|ES| AVATEL Energy": [
+  "ES1",
+  "Energy.es"
+ ],
+ "|ES| AVATEL FDF": [
+  "ES1",
+  "FDF.Telecinco.es"
+ ],
+ "|ES| AVATEL GOL PLAY": [
+  "ES1",
+  "GOL.PLAY.es"
+ ],
+ "|ES| AVATEL HISTORIA": [
+  "ES1",
+  "Canal.HISTORIA.es"
+ ],
+ "|ES| AVATEL IBERALIA CAZA": [
+  "ES1",
+  "Iberalia.Caza.es"
+ ],
+ "|ES| AVATEL IBERALIA PESCA": [
+  "ES1",
+  "Iberalia.Pesca.es"
+ ],
+ "|ES| AVATEL LA OTRA": [
+  "ES1",
+  "La.Otra.es"
+ ],
+ "|ES| AVATEL LA SEXTA": [
+  "ES1",
+  "laSexta.es"
+ ],
+ "|ES| AVATEL La 2": [
+  "ES1",
+  "La.2.es"
+ ],
+ "|ES| AVATEL MEGA": [
+  "ES1",
+  "Mega.es"
+ ],
+ "|ES| AVATEL MTV": [
+  "ES1",
+  "MTV.España.es"
+ ],
+ "|ES| AVATEL NOVA": [
+  "ES1",
+  "Nova.es"
+ ],
+ "|ES| AVATEL Neox": [
+  "ES1",
+  "Neox.es"
+ ],
+ "|ES| AVATEL ODISEA": [
+  "ES1",
+  "Odisea.es"
+ ],
+ "|ES| AVATEL REAL MADRID TV": [
+  "ES1",
+  "Real.Madrid.TV.es"
+ ],
+ "|ES| AVATEL SOMOS": [
+  "ES1",
+  "Somos.es"
+ ],
+ "|ES| AVATEL Sundance": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
+ "|ES| AVATEL TCM": [
+  "ES1",
+  "TCM.es"
+ ],
+ "|ES| AVATEL TELECINCO": [
+  "ES1",
+  "Telecinco.es"
+ ],
+ "|ES| AVATEL TEN": [
+  "ES1",
+  "TEN.es"
+ ],
+ "|ES| AVATEL TRECE": [
+  "ES1",
+  "TRECE.es"
+ ],
+ "|ES| AVATEL TV3 CAT": [
+  "ES1",
+  "TV3CAT.es"
+ ],
+ "|ES| AVATEL Warner Tv": [
+  "ES1",
+  "Warner.TV.es"
+ ],
+ "|ES| AVATEL XTRM": [
+  "ES1",
+  "XTRM.es"
  ]
 }
