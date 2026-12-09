@@ -78,4 +78,15 @@
   <channel site="movistarplus.es" site_id="CHAP10" lang="es" xmltv_id="MovistarLigaDeCampeones11.es">MovistarLigaDeCampeones11</channel>
   <channel site="movistarplus.es" site_id="CHAP11" lang="es" xmltv_id="MovistarLigaDeCampeones12.es">MovistarLigaDeCampeones12</channel>
   <channel site="movistarplus.es" site_id="CHAP12" lang="es" xmltv_id="MovistarLigaDeCampeones13.es">MovistarLigaDeCampeones13</channel>
+  <channel site="tvpassport.com" site_id="true-crime-network-w23bz-d2-columbus-oh/15689" lang="es" xmltv_id="TelemundoWQMC.us">Telemundo WQMC</channel>
+  <channel site="tvpassport.com" site_id="telemundo-wwdt-cd-fort-myers-fl-hd/10304" lang="es" xmltv_id="TelemundoWWDT.us">Telemundo WWDT</channel>
+  <channel site="tvpassport.com" site_id="telemundo-wytu-milwaukee-wi-hd/16274" lang="es" xmltv_id="TelemundoWYTU.us">Telemundo WYTU</channel>
+  <channel site="tvpassport.com" site_id="telemundo-kffx-tv2-tri-cities-wa/6447" lang="es" xmltv_id="TelemundoKFFX.us">Telemundo KFFX</channel>
+  <channel site="tvpassport.com" site_id="telemundo-kqre-ld-bend-or/29811" lang="es" xmltv_id="TelemundoKQRE.us">Telemundo KQRE</channel>
+  <channel site="tvpassport.com" site_id="telemundo-kkyk-little-rock-ar/12466" lang="es" xmltv_id="TelemundoKKYK.us">Telemundo KKYK</channel>
+  <channel site="tvpassport.com" site_id="telemundo-knpg-ld3-st-joseph-mo-hd/32321" lang="es" xmltv_id="TelemundoKNPG.us">Telemundo KNPG</channel>
+  <channel site="tvpassport.com" site_id="telemundo-knvn2-chico-ca/11527" lang="es" xmltv_id="TelemundoKNVN.us">Telemundo KNVN</channel>
+  <channel site="tvpassport.com" site_id="daystar-koha-ld-omaha-ne/27026" lang="es" xmltv_id="TelemundoKOHA.us">Telemundo KOHA</channel>
+  <channel site="tvpassport.com" site_id="telemundo-kese-lp-yuma-az/5705" lang="es" xmltv_id="TelemundoKESE.us">Telemundo KESE</channel>
+  <channel site="tvpassport.com" site_id="telemundo-wtcl-lp-cleveland-oh/25891" lang="es" xmltv_id="TelemundoWTCL.us">Telemundo WTCL</channel>
 </channels>

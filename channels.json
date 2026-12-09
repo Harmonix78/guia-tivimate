@@ -2989,6 +2989,18 @@
   "ES1",
   "À.Punt.es"
  ],
+ "ES| A3 SERIES FHD": [
+  "ES1",
+  "Atreseries.es"
+ ],
+ "ES| A3 SERIES HD": [
+  "ES1",
+  "Atreseries.es"
+ ],
+ "ES| A3 SERIES SD": [
+  "ES1",
+  "Atreseries.es"
+ ],
  "ES| AMC BREAK FHD": [
   "ES1",
   "AMC.Break.es"
@@ -3061,7 +3073,19 @@
   "ES1",
   "Atreseries.es"
  ],
+ "ES| AXN FHD": [
+  "ES1",
+  "AXN.es"
+ ],
  "ES| AXN FHD RAW": [
+  "ES1",
+  "AXN.es"
+ ],
+ "ES| AXN HD": [
+  "ES1",
+  "AXN.es"
+ ],
+ "ES| AXN HEVC": [
   "ES1",
   "AXN.es"
  ],
@@ -3070,6 +3094,10 @@
   "AXN.Movies.es"
  ],
  "ES| AXN MOVIES FHD RAW": [
+  "ES1",
+  "AXN.Movies.es"
+ ],
+ "ES| AXN MOVIES FHD VOS": [
   "ES1",
   "AXN.Movies.es"
  ],
@@ -3084,6 +3112,14 @@
  "ES| AXN MOVIES SD": [
   "ES1",
   "AXN.Movies.es"
+ ],
+ "ES| AXN SD": [
+  "ES1",
+  "AXN.es"
+ ],
+ "ES| AXN VOS FHD": [
+  "ES1",
+  "AXN.es"
  ],
  "ES| BABY TV HD": [
   "ES1",
@@ -3114,6 +3150,18 @@
   "Be.Mad.es"
  ],
  "ES| BE MAD SD": [
+  "ES1",
+  "Be.Mad.es"
+ ],
+ "ES| BEMAD FHD": [
+  "ES1",
+  "Be.Mad.es"
+ ],
+ "ES| BEMAD HD": [
+  "ES1",
+  "Be.Mad.es"
+ ],
+ "ES| BEMAD SD": [
   "ES1",
   "Be.Mad.es"
  ],
@@ -3170,6 +3218,10 @@
   "Calle.13.es"
  ],
  "ES| CALLE 13 HD": [
+  "ES1",
+  "Calle.13.es"
+ ],
+ "ES| CALLE 13 HD VOS": [
   "ES1",
   "Calle.13.es"
  ],
@@ -3337,6 +3389,10 @@
   "ES1",
   "Comedy.Central.HD.es"
  ],
+ "ES| COMEDY CENTRAL HEVC": [
+  "ES1",
+  "Comedy.Central.HD.es"
+ ],
  "ES| COMEDY CENTRAL RAW": [
   "ES1",
   "Comedy.Central.HD.es"
@@ -3354,6 +3410,10 @@
   "COSMO.es"
  ],
  "ES| COSMO HD": [
+  "ES1",
+  "COSMO.es"
+ ],
+ "ES| COSMO HEVC": [
   "ES1",
   "COSMO.es"
  ],
@@ -3770,6 +3830,18 @@
   "FDF.Telecinco.es"
  ],
  "ES| FACTORIA DE FICCION SD": [
+  "ES1",
+  "FDF.Telecinco.es"
+ ],
+ "ES| FDF FHD": [
+  "ES1",
+  "FDF.Telecinco.es"
+ ],
+ "ES| FDF HD": [
+  "ES1",
+  "FDF.Telecinco.es"
+ ],
+ "ES| FDF SD": [
   "ES1",
   "FDF.Telecinco.es"
  ],
@@ -4589,6 +4661,126 @@
   "ES1",
   "Primera.Federación.es"
  ],
+ "ES| M.ACCION FHD": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M.ACCION HD": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M.ACCION HEVC": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M.ACCION SD": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "ES| M.CINE Ñ FHD": [
+  "ES1",
+  "Cine.Español.por.M+.es"
+ ],
+ "ES| M.CINE Ñ HD": [
+  "ES1",
+  "Cine.Español.por.M+.es"
+ ],
+ "ES| M.CINE Ñ SD": [
+  "ES1",
+  "Cine.Español.por.M+.es"
+ ],
+ "ES| M.CLASICOS FHD": [
+  "ES1",
+  "Clásicos.por.M+.es"
+ ],
+ "ES| M.CLASICOS HD": [
+  "ES1",
+  "Clásicos.por.M+.es"
+ ],
+ "ES| M.CLASICOS SD": [
+  "ES1",
+  "Clásicos.por.M+.es"
+ ],
+ "ES| M.COMEDIA FHD": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "ES| M.COMEDIA HD": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "ES| M.COMEDIA HEVC": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "ES| M.COMEDIA SD": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "ES| M.DRAMA FHD": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
+ "ES| M.DRAMA HD": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
+ "ES| M.DRAMA HEVC": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
+ "ES| M.DRAMA SD": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
+ "ES| M.Estrenos FHD": [
+  "ES1",
+  "Estrenos.por.M+.es"
+ ],
+ "ES| M.Estrenos HD": [
+  "ES1",
+  "Estrenos.por.M+.es"
+ ],
+ "ES| M.Estrenos HEVC": [
+  "ES1",
+  "Estrenos.por.M+.es"
+ ],
+ "ES| M.Estrenos SD": [
+  "ES1",
+  "Estrenos.por.M+.es"
+ ],
+ "ES| M.INDIE FHD": [
+  "ES1",
+  "Indie.por.M+.es"
+ ],
+ "ES| M.INDIE HD": [
+  "ES1",
+  "Indie.por.M+.es"
+ ],
+ "ES| M.INDIE HEVC": [
+  "ES1",
+  "Indie.por.M+.es"
+ ],
+ "ES| M.INDIE SD": [
+  "ES1",
+  "Indie.por.M+.es"
+ ],
+ "ES| M.ORIGINALES FHD": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
+ "ES| M.ORIGINALES HD": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
+ "ES| M.ORIGINALES HEVC": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
+ "ES| M.ORIGINALES SD": [
+  "ES1",
+  "Originales.por.M+.es"
+ ],
  "ES| MEGA FHD": [
   "ES1",
   "Mega.es"
@@ -4681,6 +4873,18 @@
   "ES1",
   "Neox.es"
  ],
+ "ES| NICK JUNIOR FHD": [
+  "ES1",
+  "Nick.Junior.es"
+ ],
+ "ES| NICK JUNIOR HD": [
+  "ES1",
+  "Nick.Junior.es"
+ ],
+ "ES| NICK JUNIOR SD": [
+  "ES1",
+  "Nick.Junior.es"
+ ],
  "ES| NICKELODEON FHD": [
   "ES1",
   "Nickelodeon.es"
@@ -4769,6 +4973,14 @@
   "ES1",
   "Somos.es"
  ],
+ "ES| SQUIRREL DOS TV FHD": [
+  "ES1",
+  "Squirrel.2.es"
+ ],
+ "ES| SQUIRREL DOS TV SD": [
+  "ES1",
+  "Squirrel.2.es"
+ ],
  "ES| SQUIRREL HD RAW": [
   "ES1",
   "Squirrel.es"
@@ -4785,11 +4997,27 @@
   "ES1",
   "Sundance.TV.es"
  ],
+ "ES| SUNDANCE TV FHD": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
+ "ES| SUNDANCE TV HD": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
  "ES| SUNDANCE TV HD RAW": [
   "ES1",
   "Sundance.TV.es"
  ],
+ "ES| SUNDANCE TV SD": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
  "ES| TCM FHD": [
+  "ES1",
+  "TCM.es"
+ ],
+ "ES| TCM FHD VOS": [
   "ES1",
   "TCM.es"
  ],
@@ -4798,6 +5026,10 @@
   "TCM.es"
  ],
  "ES| TCM HD RAW": [
+  "ES1",
+  "TCM.es"
+ ],
+ "ES| TCM HEVC": [
   "ES1",
   "TCM.es"
  ],
@@ -4957,7 +5189,27 @@
   "ES1",
   "Warner.TV.es"
  ],
+ "ES| WARNER TV FHD": [
+  "ES1",
+  "Warner.TV.es"
+ ],
+ "ES| WARNER TV FHD VOS": [
+  "ES1",
+  "Warner.TV.es"
+ ],
+ "ES| WARNER TV HD": [
+  "ES1",
+  "Warner.TV.es"
+ ],
+ "ES| WARNER TV HEVC": [
+  "ES1",
+  "Warner.TV.es"
+ ],
  "ES| WARNER TV RAW": [
+  "ES1",
+  "Warner.TV.es"
+ ],
+ "ES| WARNER TV SD": [
   "ES1",
   "Warner.TV.es"
  ],
@@ -13584,6 +13836,408 @@
  "US| STARZ WEST HD": [
   "US2",
   "Starz.HD.(Pacific).us2"
+ ],
+ "US| TELEMUNDO": [
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (EAST)": [
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KBLR) NORTH LAS VEGAS": [
+  "IPTVORG",
+  "TelemundoKBLR.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KBLR) PARADISE": [
+  "IPTVORG",
+  "TelemundoKBLR.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KCSO) CERES": [
+  "IPTVORG",
+  "TelemundoKCSO.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KDEN) DENVER": [
+  "IPTVORG",
+  "TelemundoKDEN.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KDEN) PARKER": [
+  "IPTVORG",
+  "TelemundoKDEN.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KHRR-DT) MARANA": [
+  "IPTVORG",
+  "TelemundoKHRR.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KNSO) FRESNO": [
+  "IPTVORG",
+  "TelemundoKNSO.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KSTS) SAN JOSE": [
+  "IPTVORG",
+  "TelemundoKSTS.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KSTS-DT) CONCORD": [
+  "IPTVORG",
+  "TelemundoKSTS.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KTAZ) PHOENIX": [
+  "IPTVORG",
+  "TelemundoKTAZ.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KTDO) LAS CRUCES": [
+  "IPTVORG",
+  "TelemundoKTDO.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KTLM) MISSION": [
+  "IPTVORG",
+  "TelemundoKTLM.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KTLM) RIO GRANDE CITY": [
+  "IPTVORG",
+  "TelemundoKTLM.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KTMD) HOUSTON": [
+  "IPTVORG",
+  "TelemundoKTMD.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KTMD) PEARLAND": [
+  "IPTVORG",
+  "TelemundoKTMD.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KUAN) CHULA VISTA": [
+  "IPTVORG",
+  "TelemundoKUAN.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KUAN) POWAY, ETC.": [
+  "IPTVORG",
+  "TelemundoKUAN.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KUAN-LD) CHULA VISTA": [
+  "IPTVORG",
+  "TelemundoKUAN.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KVDA) SAN ANTONIO": [
+  "IPTVORG",
+  "TelemundoKVDA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KVEA) LOS ANGELES": [
+  "IPTVORG",
+  "TelemundoKVEA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO (KXTX) THE COLONY": [
+  "IPTVORG",
+  "TelemundoKXTX.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (KXTX-DT) THE COLONY": [
+  "IPTVORG",
+  "TelemundoKXTX.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WKTB) ATLANTA": [
+  "IPTVORG",
+  "TelemundoWKTB.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WNEU) BOSTON": [
+  "IPTVORG",
+  "TelemundoWNEU.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WNEU) WORCESTER": [
+  "IPTVORG",
+  "TelemundoWNEU.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WNJU) LINDEN": [
+  "IPTVORG",
+  "TelemundoWNJU.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WNJU) NORWALK": [
+  "IPTVORG",
+  "TelemundoWNJU.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WQMC-DT3) BAY CITY": [
+  "IPTVORG",
+  "TelemundoWQMC.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WRDM) HARTFORD": [
+  "IPTVORG",
+  "TelemundoWRDM.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WRMD) PINELLAS PARK": [
+  "IPTVORG",
+  "TelemundoWRMD.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WSNS) AURORA": [
+  "IPTVORG",
+  "TelemundoWSNS.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WSNS) CHICAGO": [
+  "IPTVORG",
+  "TelemundoWSNS.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WWDT) FORT MYERS": [
+  "IPTVORG",
+  "TelemundoWWDT.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WWSI) TRENTON": [
+  "IPTVORG",
+  "TelemundoWWSI.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WYTU) MILWAUKEE": [
+  "IPTVORG",
+  "TelemundoWYTU.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO (WZDC) WASHINGTON": [
+  "IPTVORG",
+  "TelemundoWZDC.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 10 (KXNV) INCLINE": [
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO 11 (KFFX) PENDLETON": [
+  "IPTVORG",
+  "TelemundoKFFX.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO 11 (KFFX-DT2) KENNEWICK": [
+  "IPTVORG",
+  "TelemundoKFFX.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO 13 (KRDO-DT2) PUEBLO": [
+  "IPTVORG",
+  "TelemundoKRDO2.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 14 (KBWF) SIOUX CITY": [
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 19 (KFBI) MEDFORD": [
+  "IPTVORG",
+  "TelemundoKFBI.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO 2 (KASA) ALBUQUERQUE-SANTA FE": [
+  "IPTVORG",
+  "TelemundoKASA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 20 (KQRE) BEND": [
+  "IPTVORG",
+  "TelemundoKQRE.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO 20 (KTMW) SALT LAKE CITY": [
+  "IPTVORG",
+  "TelemundoKTMW.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 20 (KTMW-DT) SALT LAKE CITY": [
+  "IPTVORG",
+  "TelemundoKTMW.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 21 (KKYK) LITTLE_ROCK": [
+  "IPTVORG",
+  "TelemundoKKYK.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 21 (KNPG) ST. JOSEPH": [
+  "IPTVORG",
+  "TelemundoKNPG.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 24 (KNVN) CHICO-REDDING": [
+  "IPTVORG",
+  "TelemundoKNVN.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO 24 (KXTQ-CD) LUBBOCK/TEXAS": [
+  "IPTVORG",
+  "TelemundoKXTQ.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 24 (WTBM) BIRMINGHAM": [
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 25 (KUTU) TULSA": [
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 27 (KFDY) LINCOLN": [
+  "IPTVORG",
+  "TelemundoKFDY.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 27 (KOHA) OMAHA": [
+  "IPTVORG",
+  "TelemundoKOHA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 29 (WTNX) NASHVILLE": [
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 3 (KESE) YUMA": [
+  "IPTVORG",
+  "TelemundoKESE.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 30 (KTUZ) OKLAHOMA CITY": [
+  "IPTVORG",
+  "TelemundoKTUZ.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 31 (WTMO) ORLANDO": [
+  "IPTVORG",
+  "TelemundoWTMO.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 31 (WTMO-CD) DAYTONA BEACH": [
+  "IPTVORG",
+  "TelemundoWTMO.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 39 (KGKC) KANSAS CITY": [
+  "IPTVORG",
+  "TelemundoKGKC.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 39 (KXTX) DALLAS": [
+  "IPTVORG",
+  "TelemundoKXTX.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 4 (KAJA) CORPUS CHRISTI": [
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 42 (KGLA-DT) NEW ORLEANS": [
+  "IPTVORG",
+  "TelemundoKGLA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 46 (KXTQ) LUBBOCK/TEXAS": [
+  "IPTVORG",
+  "TelemundoKXTQ.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 51 (WSCV) MIAMI": [
+  "IPTVORG",
+  "TelemundoWSCV.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO 52 (KVEA) LOS ANGELES": [
+  "IPTVORG",
+  "TelemundoKVEA.us",
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
+ ],
+ "US| TELEMUNDO 6 (WTCL) CLEVELAND": [
+  "IPTVORG",
+  "TelemundoWTCL.us",
+  "US2",
+  "Telemundo.Satellite.Feed.us2"
+ ],
+ "US| TELEMUNDO TELEVISION NETWORK (WEST)": [
+  "US2",
+  "Telemundo.Satellite.Feed.Pacific.us2"
  ],
  "UT | SALT LAKE CITY | CBS - KUTV": [
   "US_LOCALS1",
