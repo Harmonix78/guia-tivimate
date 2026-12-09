@@ -35,25 +35,105 @@
   "US_LOCALS1",
   "KTUU-DT.us_locals1"
  ],
+ "AK | ANCHORAGE | USA ABC13 KYUR": [
+  "US_LOCALS1",
+  "KYUR-DT.us_locals1"
+ ],
+ "AK | Anchorage | CBS 22 KTVA": [
+  "US_LOCALS1",
+  "KTVA-DT.us_locals1"
+ ],
+ "AK | FAIRBANKS | NBC - KTVF": [
+  "US_LOCALS1",
+  "KTVF-DT.us_locals1"
+ ],
+ "AK | Fort Smith | NBC 51 KNWA": [
+  "US_LOCALS1",
+  "KNWA-DT.us_locals1"
+ ],
+ "AK | JUNEAU | NBC - KATH": [
+  "US_LOCALS1",
+  "KATH-LD.us_locals1"
+ ],
+ "AK | Juneau | ABC 8 KJUD": [
+  "US_LOCALS1",
+  "KJUD-DT.us_locals1"
+ ],
+ "AK | Juneau | CBS 26 KYEX": [
+  "US_LOCALS1",
+  "KYEX-LD.us_locals1"
+ ],
+ "AK | Juneau | Fox KJUD": [
+  "US_LOCALS1",
+  "KJUD-DT.us_locals1"
+ ],
+ "AL | BIRMINGHAM-ANNISTON-TUSCALOOSA | CBS - WIAT": [
+  "US_LOCALS1",
+  "WIAT-DT.us_locals1"
+ ],
  "AL | BIRMINGHAM-ANNISTON-TUSCALOOSA | FOX - WBRC": [
   "US_LOCALS1",
   "WBRC-DT.us_locals1"
+ ],
+ "AL | BIRMINGHAM-ANNISTON-TUSCALOOSA | NBC - WVTM": [
+  "US_LOCALS1",
+  "WVTM-DT.us_locals1"
+ ],
+ "AL | Birmingham | ABC 68 WABM": [
+  "US_LOCALS1",
+  "WABM-DT.us_locals1"
  ],
  "AL | DOTHAN | FOX - WDFX": [
   "US_LOCALS1",
   "WDFX-DT.us_locals1"
  ],
+ "AL | Dothan | NBC WRGX": [
+  "US_LOCALS1",
+  "WRGX-LD.us_locals1"
+ ],
+ "AL | HUNTSVILLE-DECATUR-FLORENCE | CBS - WHNT": [
+  "US_LOCALS1",
+  "WHNT-DT.us_locals1"
+ ],
  "AL | HUNTSVILLE-DECATUR-FLORENCE | FOX - WZDX": [
   "US_LOCALS1",
   "WZDX-DT.us_locals1"
+ ],
+ "AL | HUNTSVILLE-DECATUR-FLORENCE | NBC - WAFF": [
+  "US_LOCALS1",
+  "WAFF-DT.us_locals1"
+ ],
+ "AL | Huntsville | ABC 31 WAAY": [
+  "US_LOCALS1",
+  "WAAY-DT.us_locals1"
+ ],
+ "AL | MOBILE-PENSACOLA | CBS - WKRG": [
+  "US_LOCALS1",
+  "WKRG-DT.us_locals1"
  ],
  "AL | MOBILE-PENSACOLA | FOX - WALA": [
   "US_LOCALS1",
   "WALA-DT.us_locals1"
  ],
+ "AL | MOBILE-PENSACOLA | NBC - WPMI": [
+  "US_LOCALS1",
+  "WPMI-DT.us_locals1"
+ ],
+ "AL | MONTGOMERY-SELMA | CBS - WAKA": [
+  "US_LOCALS1",
+  "WAKA-DT.us_locals1"
+ ],
  "AL | MONTGOMERY-SELMA | FOX - WCOV": [
   "US_LOCALS1",
   "WCOV-DT.us_locals1"
+ ],
+ "AL | MONTGOMERY-SELMA | NBC - WSFA": [
+  "US_LOCALS1",
+  "WSFA-DT.us_locals1"
+ ],
+ "AL | Montgomery | ABC 32 WNCF": [
+  "US_LOCALS1",
+  "WNCF-DT.us_locals1"
  ],
  "AMC HD": [
   "US2",
@@ -63,9 +143,37 @@
   "US2",
   "Animal.Planet.HD.us2"
  ],
+ "AR | Fayetteville | FOX KFTA": [
+  "US_LOCALS1",
+  "KFTA-DT.us_locals1"
+ ],
+ "AR | Fort Smith | ABC40/29 KHOG": [
+  "US_LOCALS1",
+  "KHOG-DT.us_locals1"
+ ],
+ "AR | Jonesboro | NBC KAIT": [
+  "US_LOCALS1",
+  "KAIT-DT2.us_locals1"
+ ],
+ "AR | LITTLE ROCK-PINE BLUFF | CBS - KTHV": [
+  "US_LOCALS1",
+  "KTHV-DT.us_locals1"
+ ],
  "AR | LITTLE ROCK-PINE BLUFF | FOX - KLRT": [
   "US_LOCALS1",
   "KLRT-DT.us_locals1"
+ ],
+ "AR | LITTLE ROCK-PINE BLUFF | NBC - KARK": [
+  "US_LOCALS1",
+  "KARK-DT.us_locals1"
+ ],
+ "AR | Little Rock | ABC 7 KATV": [
+  "US_LOCALS1",
+  "KATV-DT.us_locals1"
+ ],
+ "AR | Monroe-El Dorado | NBC KTVE": [
+  "US_LOCALS1",
+  "KTVE-DT.us_locals1"
  ],
  "ARG |  Canal 26 Noticias HD": [
   "IPTVORG",
@@ -83,13 +191,69 @@
   "IPTVORG",
   "CronicaTV.AR"
  ],
+ "AR| FAYETTEVILLE| UNIVISION 14 KWNL-CD": [
+  "US_LOCALS1",
+  "KWNL-CD.us_locals1"
+ ],
+ "AR| LITTLE ROCK| UNIVISION 20 KLRA-CD": [
+  "US_LOCALS1",
+  "KLRA-CD.us_locals1"
+ ],
+ "AZ | PHOENIX-PRESCOTT | CBS - KPHO": [
+  "US_LOCALS1",
+  "KPHO-DT.us_locals1"
+ ],
  "AZ | PHOENIX-PRESCOTT | FOX - KSAZ": [
   "US_LOCALS1",
   "KSAZ-DT.us_locals1"
  ],
+ "AZ | PHOENIX-PRESCOTT | NBC - KPNX": [
+  "US_LOCALS1",
+  "KPNX-DT.us_locals1"
+ ],
+ "AZ | Phoenix | ABC KNXV": [
+  "US_LOCALS1",
+  "KNXV-DT.us_locals1"
+ ],
+ "AZ | Phoenix | FOX 10 Xtra KUTP": [
+  "US_LOCALS1",
+  "KUTP-DT.us_locals1"
+ ],
+ "AZ | TUCSON-SIERRA VISTA | CBS - KOLD": [
+  "US_LOCALS1",
+  "KOLD-DT.us_locals1"
+ ],
  "AZ | TUCSON-SIERRA VISTA | FOX - KMSB": [
   "US_LOCALS1",
   "KMSB-DT.us_locals1"
+ ],
+ "AZ | TUCSON-SIERRA VISTA | NBC - KVOA": [
+  "US_LOCALS1",
+  "KVOA-DT.us_locals1"
+ ],
+ "AZ| PHOENIX-FLAGSTAFF| UNIMÁS 13 KFPH-DT": [
+  "US_LOCALS1",
+  "KFPH-DT.us_locals1"
+ ],
+ "AZ| PHOENIX| UNIVISION 33 KTVW-DT": [
+  "US_LOCALS1",
+  "KTVW-DT.us_locals1"
+ ],
+ "AZ| TUCSON-DOUGLAS| UNIMÁS 3 KFTU-DT": [
+  "US_LOCALS1",
+  "KFTU-DT.us_locals1"
+ ],
+ "AZ| TUCSON| UNIVISION 46 KUVE-DT": [
+  "US_LOCALS1",
+  "KUVE-DT.us_locals1"
+ ],
+ "AZ| YUMA-EL CENTRO| UNIMÁS 54 KAJB": [
+  "US_LOCALS1",
+  "KAJB-DT.us_locals1"
+ ],
+ "AZ| YUMA| UNIVISION 7 KVYE": [
+  "US_LOCALS1",
+  "KVYE-DT.us_locals1"
  ],
  "Amc HD": [
   "MX1",
@@ -811,41 +975,169 @@
   "CA2",
   "YTV.ca2"
  ],
+ "CA | BAKERSFIELD | CBS - KBAK": [
+  "US_LOCALS1",
+  "KBAK-DT.us_locals1"
+ ],
  "CA | BAKERSFIELD | FOX - KBFX": [
   "US_LOCALS1",
   "KBFX-CD.us_locals1"
+ ],
+ "CA | BAKERSFIELD | NBC - KGET": [
+  "US_LOCALS1",
+  "KGET-DT.us_locals1"
+ ],
+ "CA | Bakersfield | ABC 23 KERO": [
+  "US_LOCALS1",
+  "KERO-DT.us_locals1"
+ ],
+ "CA | Chico | NBC KNVN": [
+  "US_LOCALS1",
+  "KNVN-DT.us_locals1"
  ],
  "CA | Crime Investigation": [
   "US2",
   "Crime.and.Investigation.Network.HD.us2"
  ],
+ "CA | El Centro | ABC 5 KECY": [
+  "US_LOCALS1",
+  "KECY-DT.us_locals1"
+ ],
+ "CA | El Centro | FOX 9 KECY": [
+  "US_LOCALS1",
+  "KECY-DT.us_locals1"
+ ],
+ "CA | Eureka | NBC KIEM": [
+  "US_LOCALS1",
+  "KIEM-DT.us_locals1"
+ ],
+ "CA | FRESNO-VISALIA | CBS - KGPE": [
+  "US_LOCALS1",
+  "KGPE-DT.us_locals1"
+ ],
  "CA | FRESNO-VISALIA | FOX - KMPH": [
   "US_LOCALS1",
   "KMPH-DT.us_locals1"
+ ],
+ "CA | FRESNO-VISALIA | NBC - KSEE": [
+  "US_LOCALS1",
+  "KSEE-DT.us_locals1"
+ ],
+ "CA | Fresno | ABC 30 KFSN": [
+  "US_LOCALS1",
+  "KFSN-DT.us_locals1"
+ ],
+ "CA | LOS ANGELES | CBS - KCAL-9": [
+  "US_LOCALS1",
+  "KCAL-DT.us_locals1"
+ ],
+ "CA | LOS ANGELES | CBS - KCBS": [
+  "US_LOCALS1",
+  "KCBS-DT.us_locals1"
  ],
  "CA | LOS ANGELES | FOX - KTTV": [
   "US_LOCALS1",
   "KTTV-DT.us_locals1"
  ],
+ "CA | LOS ANGELES | NBC - KNBC": [
+  "US_LOCALS1",
+  "KNBC-DT.us_locals1"
+ ],
+ "CA | Los Angeles | ABC KABC": [
+  "US_LOCALS1",
+  "KABC-DT.us_locals1"
+ ],
+ "CA | MONTEREY-SALINAS | CBS - KION": [
+  "US_LOCALS1",
+  "KION-DT.us_locals1"
+ ],
  "CA | MONTEREY-SALINAS | FOX - KCBA": [
   "US_LOCALS1",
   "KCBA-DT.us_locals1"
+ ],
+ "CA | MONTEREY-SALINAS | NBC - KSBW": [
+  "US_LOCALS1",
+  "KSBW-DT.us_locals1"
+ ],
+ "CA | Palm Springs | Fox KDFX": [
+  "US_LOCALS1",
+  "KDFX-CD.us_locals1"
+ ],
+ "CA | Palm Springs | NBC KMIR": [
+  "US_LOCALS1",
+  "KMIR-DT.us_locals1"
+ ],
+ "CA | SACRAMENTO-STOCKTON-MODESTO | CBS - KOVR": [
+  "US_LOCALS1",
+  "KOVR-DT.us_locals1"
  ],
  "CA | SACRAMENTO-STOCKTON-MODESTO | FOX - KTXL": [
   "US_LOCALS1",
   "KTXL-DT.us_locals1"
  ],
+ "CA | SACRAMENTO-STOCKTON-MODESTO | NBC - KCRA": [
+  "US_LOCALS1",
+  "KCRA-DT.us_locals1"
+ ],
+ "CA | SAN DIEGO | CBS - KFMB": [
+  "US_LOCALS1",
+  "KFMB-DT.us_locals1"
+ ],
  "CA | SAN DIEGO | FOX - KSWB": [
   "US_LOCALS1",
   "KSWB-DT.us_locals1"
+ ],
+ "CA | SAN DIEGO | NBC - KNSD": [
+  "US_LOCALS1",
+  "KNSD-DT.us_locals1"
+ ],
+ "CA | SAN FRANCISCO-OAKLAND-SAN JOSE | CBS - KPIX": [
+  "US_LOCALS1",
+  "KPIX-DT.us_locals1"
  ],
  "CA | SAN FRANCISCO-OAKLAND-SAN JOSE | FOX - KTVU": [
   "US_LOCALS1",
   "KTVU-DT.us_locals1"
  ],
+ "CA | SAN FRANCISCO-OAKLAND-SAN JOSE | NBC - KNTV": [
+  "US_LOCALS1",
+  "KNTV-DT.us_locals1"
+ ],
+ "CA | SANTA BARBARA-SAN MARCOS-SAN LUIS OBISPO | CBS - KCOY": [
+  "US_LOCALS1",
+  "KCOY-DT.us_locals1"
+ ],
  "CA | SANTA BARBARA-SAN MARCOS-SAN LUIS OBISPO | FOX - KKFX": [
   "US_LOCALS1",
   "KKFX-CD.us_locals1"
+ ],
+ "CA | SANTA BARBARA-SAN MARCOS-SAN LUIS OBISPO | NBC - KSBY": [
+  "US_LOCALS1",
+  "KSBY-DT.us_locals1"
+ ],
+ "CA | Sacramento | ABC KXTV": [
+  "US_LOCALS1",
+  "KXTV-DT.us_locals1"
+ ],
+ "CA | San Diego | ABC  KGTV": [
+  "US_LOCALS1",
+  "KGTV-DT.us_locals1"
+ ],
+ "CA | San Francisco | ABC KGO": [
+  "US_LOCALS1",
+  "KGO-DT.us_locals1"
+ ],
+ "CA | San Francisco| USA ABC 20 KOFY": [
+  "US_LOCALS1",
+  "KOFY-DT.us_locals1"
+ ],
+ "CA | San Jose | FOX KICU": [
+  "US_LOCALS1",
+  "KICU-DT.us_locals1"
+ ],
+ "CA | Santa Barbara | ABC 3 KEYT": [
+  "US_LOCALS1",
+  "KEYT-DT.us_locals1"
  ],
  "CA | Sportsnet One": [
   "CA2",
@@ -858,6 +1150,82 @@
  "CA: NBA TV": [
   "US2",
   "NBA.TV.HD.us2"
+ ],
+ "CA| BAKERSFIELD| UNIMÁS 31 KBTF-CD": [
+  "US_LOCALS1",
+  "KBTF-CD.us_locals1"
+ ],
+ "CA| BAKERSFIELD| UNIVISION 39 KABE-CD": [
+  "US_LOCALS1",
+  "KABE-LD.us_locals1"
+ ],
+ "CA| CHICO-REDDING| UNIMÁS 30 KKTF-LD": [
+  "US_LOCALS1",
+  "KKTF-LD.us_locals1"
+ ],
+ "CA| EUREKA| UNIVISION 35 KEUV-LD": [
+  "US_LOCALS1",
+  "KEUV-LD.us_locals1"
+ ],
+ "CA| FRESNO-VISALIA| UNIVISION 21 KFTV": [
+  "US_LOCALS1",
+  "KFTV-DT.us_locals1"
+ ],
+ "CA| FRESNO| UNIMÁS 61 KTFF-DT": [
+  "US_LOCALS1",
+  "KTFF-DT.us_locals1"
+ ],
+ "CA| LOS ANGELES| UNIMÁS 46 KFTR-DT": [
+  "US_LOCALS1",
+  "KFTR-DT.us_locals1"
+ ],
+ "CA| LOS ANGELES| UNIVISION 34 KMEX": [
+  "US_LOCALS1",
+  "KMEX-DT.us_locals1"
+ ],
+ "CA| MONTEREY-SALINAS| UNIVISION 67 KSMS": [
+  "US_LOCALS1",
+  "KSMS-DT.us_locals1"
+ ],
+ "CA| PALM SPRINGS| UNIVISION 41 KVER-CD": [
+  "US_LOCALS1",
+  "KVER-CD.us_locals1"
+ ],
+ "CA| SACRAMENTO| UNIVISION 19 KUVS": [
+  "US_LOCALS1",
+  "KUVS-DT.us_locals1"
+ ],
+ "CA| SALINAS-MONTEREY| UNIMÁS 33 KDJT-CD": [
+  "US_LOCALS1",
+  "KDJT-CD.us_locals1"
+ ],
+ "CA| SAN DIEGO| UNIMÁS 36 KDTF-LD": [
+  "US_LOCALS1",
+  "KDTF-LD.us_locals1"
+ ],
+ "CA| SAN DIEGO| UNIVISION 17 KBNT-CD": [
+  "US_LOCALS1",
+  "KBNT-CD.us_locals1"
+ ],
+ "CA| SAN FRANCISCO-OAKLAND-SAN JOSE| UNIMÁS 66 KFSF-DT": [
+  "US_LOCALS1",
+  "KFSF-DT.us_locals1"
+ ],
+ "CA| SAN FRANCISCO| UNIVISION 14 KDTV-DT": [
+  "US_LOCALS1",
+  "KDTV-DT.us_locals1"
+ ],
+ "CA| SANTA BARBARA| UNIMÁS 35 KTSB-CD": [
+  "US_LOCALS1",
+  "KTSB-CD.us_locals1"
+ ],
+ "CA| SANTA BARBARA| UNIVISION 38 KPMR": [
+  "US_LOCALS1",
+  "KPMR-DT.us_locals1"
+ ],
+ "CA| STOCKTON-SACRAMENTO| UNIMÁS 64 KTFK-DT": [
+  "US_LOCALS1",
+  "KTFK-DT.us_locals1"
  ],
  "CBS NEW YORK HD": [
   "US_LOCALS1",
@@ -1363,17 +1731,53 @@
   "CO1",
   "RCN.Novelas.co"
  ],
+ "CO | COLORADO SPRINGS-PUEBLO | CBS - KKTV": [
+  "US_LOCALS1",
+  "KKTV-DT.us_locals1"
+ ],
  "CO | COLORADO SPRINGS-PUEBLO | FOX - KXRM": [
   "US_LOCALS1",
   "KXRM-DT.us_locals1"
+ ],
+ "CO | COLORADO SPRINGS-PUEBLO | NBC - KOAA": [
+  "US_LOCALS1",
+  "KOAA-DT.us_locals1"
+ ],
+ "CO | DENVER | CBS - KCNC": [
+  "US_LOCALS1",
+  "KCNC-DT.us_locals1"
  ],
  "CO | DENVER | FOX - KDVR": [
   "US_LOCALS1",
   "KDVR-DT.us_locals1"
  ],
+ "CO | DENVER | NBC - KUSA": [
+  "US_LOCALS1",
+  "KUSA-DT.us_locals1"
+ ],
+ "CO | Denver | ABC 7 KMGH": [
+  "US_LOCALS1",
+  "KMGH-DT.us_locals1"
+ ],
+ "CO | GRAND JUNCTION-MONTROSE | CBS - KREX": [
+  "US_LOCALS1",
+  "KREX-DT.us_locals1"
+ ],
  "CO | GRAND JUNCTION-MONTROSE | FOX - KFQX": [
   "US_LOCALS1",
   "KFQX-DT.us_locals1"
+ ],
+ "CO | GRAND JUNCTION-MONTROSE | NBC - KKCO": [
+  "US_LOCALS1",
+  "KKCO-DT.us_locals1"
+ ],
+ "CO | Grand Junction | ABC 8 KJCT": [
+  "US_LOCALS1",
+  "KJCT-LD.us_locals1"
+ ],
+ "CO | Hartford | ABC 8 WTNH": [
+  "US_LOCALS1",
+  "WTNH-DT.us_locals1"
  ],
  "COL| FOX SPORTS 3 FHD": [
   "IPTVORG",
@@ -1383,9 +1787,37 @@
   "US2",
   "Comedy.Central.HD.us2"
  ],
+ "CO| COLORADO SPRINGS| UNIVISION 48 KVSN-DT": [
+  "US_LOCALS1",
+  "KVSN-DT.us_locals1"
+ ],
+ "CO| DENVER| UNIVISION 14 KCEC": [
+  "US_LOCALS1",
+  "KCEC-DT.us_locals1"
+ ],
+ "CO| PUEBLO-COLORADO SPRINGS| UNIMÁS 27 KGHB-CD": [
+  "US_LOCALS1",
+  "KGHB-CD.us_locals1"
+ ],
+ "CT | HARTFORD-NEW HAVEN | CBS - WFSB": [
+  "US_LOCALS1",
+  "WFSB-DT.us_locals1"
+ ],
  "CT | HARTFORD-NEW HAVEN | FOX - WTIC": [
   "US_LOCALS1",
   "WTIC-DT.us_locals1"
+ ],
+ "CT | HARTFORD-NEW HAVEN | NBC - WVIT": [
+  "US_LOCALS1",
+  "WVIT-DT.us_locals1"
+ ],
+ "CT| HARTFORD-NEW HAVEN| UNIMÁS 47 WUTH-CD": [
+  "US_LOCALS1",
+  "WUTH-CD.us_locals1"
+ ],
+ "CT| HARTFORD-NEW HAVEN| UNIVISION 18 WUVN": [
+  "US_LOCALS1",
+  "WUVN-DT.us_locals1"
  ],
  "CULTURA HD | AE": [
   "SV1",
@@ -1647,6 +2079,22 @@
   "IPTVORG",
   "CronicaTV.AR"
  ],
+ "DAZN 1 HD": [
+  "ES1",
+  "DAZN.1.es"
+ ],
+ "DAZN 2 HD": [
+  "ES1",
+  "DAZN.2.es"
+ ],
+ "DAZN 3 HD": [
+  "ES1",
+  "DAZN.3.es"
+ ],
+ "DAZN 4 HD": [
+  "ES1",
+  "DAZN.4.es"
+ ],
  "DAZN ES | DAZN 1 HD": [
   "ES1",
   "DAZN.1.es"
@@ -1675,9 +2123,25 @@
   "ES1",
   "DAZN.LaLiga.es"
  ],
+ "DC | WASHINGTON-HAGERSTOWN | CBS - WUSA": [
+  "US_LOCALS1",
+  "WUSA-DT.us_locals1"
+ ],
  "DC | WASHINGTON-HAGERSTOWN | FOX - WTTG": [
   "US_LOCALS1",
   "WTTG-DT.us_locals1"
+ ],
+ "DC | WASHINGTON-HAGERSTOWN | NBC - WRC": [
+  "US_LOCALS1",
+  "WRC-DT.us_locals1"
+ ],
+ "DC| WASHINGTON| UNIMÁS 14.4 WFDC-DT": [
+  "US_LOCALS1",
+  "WFDC-DT.us_locals1"
+ ],
+ "DC| WASHINGTON| UNIVISION 14 WFDC-DT": [
+  "US_LOCALS1",
+  "WFDC-DT.us_locals1"
  ],
  "DHD |  ESPN 2 MX": [
   "MX1",
@@ -2309,6 +2773,130 @@
   "US2",
   "Univision.Network.HD.us2"
  ],
+ "ES |  A3 SERIES FHD": [
+  "ES1",
+  "Atreseries.es"
+ ],
+ "ES |  AMC FHD": [
+  "ES1",
+  "AMC.es"
+ ],
+ "ES |  Baby tv": [
+  "ES1",
+  "BabyTV.es"
+ ],
+ "ES |  ENERGY FHD": [
+  "ES1",
+  "Energy.es"
+ ],
+ "ES |  GARAGE TV FHD": [
+  "ES1",
+  "El.Garage.TV.es"
+ ],
+ "ES |  La 2 FHD": [
+  "ES1",
+  "La.2.es"
+ ],
+ "ES |  MEGA OPC1": [
+  "ES1",
+  "Mega.es"
+ ],
+ "ES |  NAT GEO WILD FHD": [
+  "ES1",
+  "National.Geographic.Wild.HD.es"
+ ],
+ "ES |  NATIONAL GEOGRAPHIC FHD": [
+  "ES1",
+  "National.Geographic.es"
+ ],
+ "ES |  TELECINCO FHD": [
+  "ES1",
+  "Telecinco.es"
+ ],
+ "ES |  TELEMADRID FHD": [
+  "ES1",
+  "Telemadrid.Internacional.es"
+ ],
+ "ES | 13 TV HD": [
+  "ES1",
+  "TRECE.es"
+ ],
+ "ES | ANTENA 3 HD": [
+  "ES1",
+  "Antena.3.es"
+ ],
+ "ES | Antena 3 International HD": [
+  "ES1",
+  "Antena.3.es"
+ ],
+ "ES | CANAL 24 HORAS HD": [
+  "ES1",
+  "Canal.24.horas.es"
+ ],
+ "ES | Comedy Central FHD": [
+  "ES1",
+  "Comedy.Central.HD.es"
+ ],
+ "ES | Dkiss HD": [
+  "ES1",
+  "DKISS.es"
+ ],
+ "ES | EUROSPORTS 1 HD": [
+  "ES1",
+  "Eurosport.1.es"
+ ],
+ "ES | LA 1 FHD": [
+  "ES1",
+  "La.1.es"
+ ],
+ "ES | LA 1 UHD": [
+  "ES1",
+  "La.1.es"
+ ],
+ "ES | LA 2 FHD": [
+  "ES1",
+  "La.2.es"
+ ],
+ "ES | LA SEXTA HD": [
+  "ES1",
+  "laSexta.es"
+ ],
+ "ES | LIGA DE CAMPEONES 2 HD": [
+  "ES1",
+  "Movistar.Liga.de.Campeones.2.es"
+ ],
+ "ES | MEGA OPC2": [
+  "ES1",
+  "Mega.es"
+ ],
+ "ES | MOVISTAR GOLF FHD": [
+  "ES1",
+  "Movistar.Golf.es"
+ ],
+ "ES | Odisea HD": [
+  "ES1",
+  "Odisea.es"
+ ],
+ "ES | REAL MADRID TV": [
+  "ES1",
+  "Real.Madrid.TV.es"
+ ],
+ "ES | Sundance TV": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
+ "ES | TCM HD": [
+  "ES1",
+  "TCM.es"
+ ],
+ "ES | TELEDEPORTE  HD": [
+  "ES1",
+  "Teledeporte.es"
+ ],
+ "ES | VAMOS FHD": [
+  "ES1",
+  "#Vamos.es"
+ ],
  "ESPN 1 USA HD": [
   "US2",
   "ESPN.HD.us2"
@@ -2329,9 +2917,405 @@
   "US2",
   "ESPNU.HD.us2"
  ],
+ "ES| 24 HORAS FHD RAW": [
+  "ES1",
+  "Canal.24.horas.es"
+ ],
+ "ES| A PUNT HD": [
+  "ES1",
+  "À.Punt.es"
+ ],
+ "ES| AMC BREAK FHD": [
+  "ES1",
+  "AMC.Break.es"
+ ],
+ "ES| AMC BREAK HD": [
+  "ES1",
+  "AMC.Break.es"
+ ],
+ "ES| AMC BREAK SD": [
+  "ES1",
+  "AMC.Break.es"
+ ],
+ "ES| AMC FHD": [
+  "ES1",
+  "AMC.es"
+ ],
+ "ES| AMC HD": [
+  "ES1",
+  "AMC.es"
+ ],
+ "ES| AMC HD RAW": [
+  "ES1",
+  "AMC.es"
+ ],
+ "ES| AMC SD": [
+  "ES1",
+  "AMC.es"
+ ],
+ "ES| AMC SELEKT TV HD": [
+  "ES1",
+  "Amc.Selekt.es"
+ ],
+ "ES| ANTENA 3 FHD": [
+  "ES1",
+  "Antena.3.es"
+ ],
+ "ES| ANTENA 3 FHD RAW": [
+  "ES1",
+  "Antena.3.es"
+ ],
+ "ES| ANTENA 3 HD": [
+  "ES1",
+  "Antena.3.es"
+ ],
+ "ES| ANTENA 3 HEVC": [
+  "ES1",
+  "Antena.3.es"
+ ],
+ "ES| ANTENA 3 SD": [
+  "ES1",
+  "Antena.3.es"
+ ],
+ "ES| ARAGóN TV INT FHD RAW": [
+  "ES1",
+  "Aragón.TV.INT..es"
+ ],
+ "ES| ATRESERIES FHD RAW": [
+  "ES1",
+  "Atreseries.es"
+ ],
+ "ES| AXN FHD RAW": [
+  "ES1",
+  "AXN.es"
+ ],
+ "ES| AXN MOVIES FHD": [
+  "ES1",
+  "AXN.Movies.es"
+ ],
+ "ES| AXN MOVIES FHD RAW": [
+  "ES1",
+  "AXN.Movies.es"
+ ],
+ "ES| AXN MOVIES HD": [
+  "ES1",
+  "AXN.Movies.es"
+ ],
+ "ES| AXN MOVIES HEVC": [
+  "ES1",
+  "AXN.Movies.es"
+ ],
+ "ES| AXN MOVIES SD": [
+  "ES1",
+  "AXN.Movies.es"
+ ],
+ "ES| BABY TV HD": [
+  "ES1",
+  "BabyTV.es"
+ ],
+ "ES| BABY TV RAW": [
+  "ES1",
+  "BabyTV.es"
+ ],
+ "ES| BABY TV SD": [
+  "ES1",
+  "BabyTV.es"
+ ],
+ "ES| BBC WORLD FHD RAW": [
+  "ES1",
+  "BBC.World.es"
+ ],
+ "ES| BE MAD FHD": [
+  "ES1",
+  "Be.Mad.es"
+ ],
+ "ES| BE MAD FHD RAW": [
+  "ES1",
+  "Be.Mad.es"
+ ],
+ "ES| BE MAD HD": [
+  "ES1",
+  "Be.Mad.es"
+ ],
+ "ES| BE MAD SD": [
+  "ES1",
+  "Be.Mad.es"
+ ],
  "ES| BETIS FHD": [
   "ES1",
   "BetisTV.es"
+ ],
+ "ES| BLOOMBERG RAW": [
+  "ES1",
+  "Bloomberg.es"
+ ],
+ "ES| BOING FHD": [
+  "ES1",
+  "Boing.es"
+ ],
+ "ES| BOING FHD RAW": [
+  "ES1",
+  "Boing.es"
+ ],
+ "ES| BOING HD": [
+  "ES1",
+  "Boing.es"
+ ],
+ "ES| BOING SD": [
+  "ES1",
+  "Boing.es"
+ ],
+ "ES| BOM CINE FHD": [
+  "ES1",
+  "BOM.Cine.es"
+ ],
+ "ES| BOM CINE HD": [
+  "ES1",
+  "BOM.Cine.es"
+ ],
+ "ES| BOM CINE SD": [
+  "ES1",
+  "BOM.Cine.es"
+ ],
+ "ES| BOMCINE HD RAW": [
+  "ES1",
+  "BOM.Cine.es"
+ ],
+ "ES| CALLE 13 FHD": [
+  "ES1",
+  "Calle.13.es"
+ ],
+ "ES| CALLE 13 FHD RAW": [
+  "ES1",
+  "Calle.13.es"
+ ],
+ "ES| CALLE 13 HD": [
+  "ES1",
+  "Calle.13.es"
+ ],
+ "ES| CALLE 13 HEVC": [
+  "ES1",
+  "Calle.13.es"
+ ],
+ "ES| CALLE 13 SD": [
+  "ES1",
+  "Calle.13.es"
+ ],
+ "ES| CANAL 24 HORAS FHD": [
+  "ES1",
+  "Canal.24.horas.es"
+ ],
+ "ES| CANAL 24 HORAS HD": [
+  "ES1",
+  "Canal.24.horas.es"
+ ],
+ "ES| CANAL 24 HORAS SD": [
+  "ES1",
+  "Canal.24.horas.es"
+ ],
+ "ES| CANAL COCINA 4K": [
+  "ES1",
+  "Canal.Cocina.es"
+ ],
+ "ES| CANAL COCINA FHD": [
+  "ES1",
+  "Canal.Cocina.es"
+ ],
+ "ES| CANAL COCINA HD": [
+  "ES1",
+  "Canal.Cocina.es"
+ ],
+ "ES| CANAL COCINA HD RAW": [
+  "ES1",
+  "Canal.Cocina.es"
+ ],
+ "ES| CANAL COCINA SD": [
+  "ES1",
+  "Canal.Cocina.es"
+ ],
+ "ES| CANAL DECASA FHD": [
+  "ES1",
+  "Decasa.es"
+ ],
+ "ES| CANAL DECASA HD": [
+  "ES1",
+  "Decasa.es"
+ ],
+ "ES| CANAL DECASA SD": [
+  "ES1",
+  "Decasa.es"
+ ],
+ "ES| CANAL EXTREMADURA HD RAW": [
+  "ES1",
+  "Canal.Extremadura.TV.es"
+ ],
+ "ES| CANAL EXTREMADURA RAW": [
+  "ES1",
+  "Canal.Extremadura.TV.es"
+ ],
+ "ES| CANAL EXTREMADURA SAT HD": [
+  "ES1",
+  "Canal.Extremadura.SAT.es"
+ ],
+ "ES| CANAL EXTREMADURA SAT RAW": [
+  "ES1",
+  "Canal.Extremadura.SAT.es"
+ ],
+ "ES| CANAL HISTORIA HD RAW": [
+  "ES1",
+  "Canal.HISTORIA.es"
+ ],
+ "ES| CANAL HOLLYWOOD HD RAW": [
+  "ES1",
+  "Hollywood.es"
+ ],
+ "ES| CANAL ODISEA 4K": [
+  "ES1",
+  "Odisea.es"
+ ],
+ "ES| CANAL ODISEA FHD": [
+  "ES1",
+  "Odisea.es"
+ ],
+ "ES| CANAL ODISEA HD": [
+  "ES1",
+  "Odisea.es"
+ ],
+ "ES| CANAL ODISEA SD": [
+  "ES1",
+  "Odisea.es"
+ ],
+ "ES| CANAL SUR ANDALUCIA RAW": [
+  "ES1",
+  "Canal.Sur.Andalucía.es"
+ ],
+ "ES| CANAL SUR FHD": [
+  "ES1",
+  "Canal.Sur.es"
+ ],
+ "ES| CANAL SUR FHD RAW": [
+  "ES1",
+  "Canal.Sur.es"
+ ],
+ "ES| CANAL SUR HD": [
+  "ES1",
+  "Canal.Sur.es"
+ ],
+ "ES| CANAL SUR HD RAW": [
+  "ES1",
+  "Canal.Sur.es"
+ ],
+ "ES| CAZA Y PESCA RAW": [
+  "ES1",
+  "Caza.y.Pesca.es"
+ ],
+ "ES| CAZA Y PESCA SD": [
+  "ES1",
+  "Caza.y.Pesca.es"
+ ],
+ "ES| CAZAVISION FHD": [
+  "ES1",
+  "Cazavisión.es"
+ ],
+ "ES| CAZAVISION HD": [
+  "ES1",
+  "Cazavisión.es"
+ ],
+ "ES| CGTN ESPAñOL RAW": [
+  "ES1",
+  "CGTN.Español.es"
+ ],
+ "ES| CLAN TVE FHD": [
+  "ES1",
+  "Clan.TVE.es"
+ ],
+ "ES| CLAN TVE HD": [
+  "ES1",
+  "Clan.TVE.es"
+ ],
+ "ES| CLAN TVE HEVC": [
+  "ES1",
+  "Clan.TVE.es"
+ ],
+ "ES| CLAN TVE RAW": [
+  "ES1",
+  "Clan.TVE.es"
+ ],
+ "ES| CLAN TVE SD": [
+  "ES1",
+  "Clan.TVE.es"
+ ],
+ "ES| COCINA HD RAW": [
+  "ES1",
+  "Canal.Cocina.es"
+ ],
+ "ES| COMEDY CENTRAL FHD": [
+  "ES1",
+  "Comedy.Central.HD.es"
+ ],
+ "ES| COMEDY CENTRAL HD": [
+  "ES1",
+  "Comedy.Central.HD.es"
+ ],
+ "ES| COMEDY CENTRAL RAW": [
+  "ES1",
+  "Comedy.Central.HD.es"
+ ],
+ "ES| COMEDY CENTRAL SD": [
+  "ES1",
+  "Comedy.Central.HD.es"
+ ],
+ "ES| COSMO FHD": [
+  "ES1",
+  "COSMO.es"
+ ],
+ "ES| COSMO FHD RAW": [
+  "ES1",
+  "COSMO.es"
+ ],
+ "ES| COSMO HD": [
+  "ES1",
+  "COSMO.es"
+ ],
+ "ES| COSMO SD": [
+  "ES1",
+  "COSMO.es"
+ ],
+ "ES| CUATRO FHD": [
+  "ES1",
+  "Cuatro.es"
+ ],
+ "ES| CUATRO FHD RAW": [
+  "ES1",
+  "Cuatro.es"
+ ],
+ "ES| CUATRO HD": [
+  "ES1",
+  "Cuatro.es"
+ ],
+ "ES| CUATRO HEVC": [
+  "ES1",
+  "Cuatro.es"
+ ],
+ "ES| CUATRO SD": [
+  "ES1",
+  "Cuatro.es"
+ ],
+ "ES| DARK FHD": [
+  "ES1",
+  "Dark.es"
+ ],
+ "ES| DARK HD": [
+  "ES1",
+  "Dark.es"
+ ],
+ "ES| DARK HD RAW": [
+  "ES1",
+  "Dark.es"
+ ],
+ "ES| DARK SD": [
+  "ES1",
+  "Dark.es"
  ],
  "ES| DAZN 01": [
   "ES1",
@@ -2365,6 +3349,10 @@
   "ES1",
   "DAZN.1.es"
  ],
+ "ES| DAZN 1 FHD RAW": [
+  "ES1",
+  "DAZN.1.es"
+ ],
  "ES| DAZN 2 ESPAÑA FHD": [
   "ES1",
   "DAZN.2.es"
@@ -2378,6 +3366,10 @@
   "DAZN.2.es"
  ],
  "ES| DAZN 2 ESPAÑA SD": [
+  "ES1",
+  "DAZN.2.es"
+ ],
+ "ES| DAZN 2 FHD RAW": [
   "ES1",
   "DAZN.2.es"
  ],
@@ -2397,6 +3389,10 @@
   "ES1",
   "DAZN.3.es"
  ],
+ "ES| DAZN 3 FHD RAW": [
+  "ES1",
+  "DAZN.3.es"
+ ],
  "ES| DAZN 4 ESPAÑA FHD": [
   "ES1",
   "DAZN.4.es"
@@ -2410,6 +3406,10 @@
   "DAZN.4.es"
  ],
  "ES| DAZN 4 ESPAÑA SD": [
+  "ES1",
+  "DAZN.4.es"
+ ],
+ "ES| DAZN 4 HD RAW": [
   "ES1",
   "DAZN.4.es"
  ],
@@ -2453,6 +3453,10 @@
   "ES1",
   "DAZN.LaLiga.2.es"
  ],
+ "ES| DAZN LA LIGA 2 HD RAW": [
+  "ES1",
+  "DAZN.LaLiga.2.es"
+ ],
  "ES| DAZN LA LIGA 2 HEVC": [
   "ES1",
   "DAZN.LaLiga.2.es"
@@ -2473,6 +3477,106 @@
   "ES1",
   "DBike.es"
  ],
+ "ES| DECASA HD RAW": [
+  "ES1",
+  "Decasa.es"
+ ],
+ "ES| DISCOVERY CHANNEL FHD": [
+  "ES1",
+  "Discovery.Channel.es"
+ ],
+ "ES| DISCOVERY CHANNEL HD": [
+  "ES1",
+  "Discovery.Channel.es"
+ ],
+ "ES| DISCOVERY CHANNEL SD": [
+  "ES1",
+  "Discovery.Channel.es"
+ ],
+ "ES| DISCOVERY FHD RAW": [
+  "ES1",
+  "Discovery.Channel.es"
+ ],
+ "ES| DISNEY CHANNEL FHD": [
+  "ES1",
+  "Disney.Channel.es"
+ ],
+ "ES| DISNEY CHANNEL HD": [
+  "ES1",
+  "Disney.Channel.es"
+ ],
+ "ES| DISNEY CHANNEL SD": [
+  "ES1",
+  "Disney.Channel.es"
+ ],
+ "ES| DIVINITY FHD": [
+  "ES1",
+  "Divinity.es"
+ ],
+ "ES| DIVINITY HD": [
+  "ES1",
+  "Divinity.es"
+ ],
+ "ES| DIVINITY RAW": [
+  "ES1",
+  "Divinity.es"
+ ],
+ "ES| DIVINITY SD": [
+  "ES1",
+  "Divinity.es"
+ ],
+ "ES| DKISS FHD": [
+  "ES1",
+  "DKISS.es"
+ ],
+ "ES| DKISS FHD RAW": [
+  "ES1",
+  "DKISS.es"
+ ],
+ "ES| DKISS HD": [
+  "ES1",
+  "DKISS.es"
+ ],
+ "ES| DKISS SD": [
+  "ES1",
+  "DKISS.es"
+ ],
+ "ES| DMAX FHD": [
+  "ES1",
+  "DMAX.es"
+ ],
+ "ES| DMAX FHD RAW": [
+  "ES1",
+  "DMAX.es"
+ ],
+ "ES| DMAX HD": [
+  "ES1",
+  "DMAX.es"
+ ],
+ "ES| DMAX HEVC": [
+  "ES1",
+  "DMAX.es"
+ ],
+ "ES| DMAX SD": [
+  "ES1",
+  "DMAX.es"
+ ],
+ "ES| DREAMWORKS FHD": [
+  "ES1",
+  "DreamWorks.es"
+ ],
+ "ES| DREAMWORKS HD": [
+  "ES1",
+  "DreamWorks.es"
+ ],
+ "ES| DREAMWORKS HEVC": [
+  "ES1",
+  "DreamWorks.es"
+ ],
+ "ES| DREAMWORKS SD": [
+  "ES1",
+  "DreamWorks.es"
+ ],
  "ES| EL TORO TV FHD": [
   "ES1",
   "El.Toro.TV.es"
@@ -2481,11 +3585,63 @@
   "ES1",
   "El.Toro.TV.es"
  ],
+ "ES| EL TORO TV RAW": [
+  "ES1",
+  "El.Toro.TV.es"
+ ],
+ "ES| ENERGY FHD": [
+  "ES1",
+  "Energy.es"
+ ],
+ "ES| ENERGY HD": [
+  "ES1",
+  "Energy.es"
+ ],
+ "ES| ENERGY HEVC": [
+  "ES1",
+  "Energy.es"
+ ],
+ "ES| ENERGY RAW": [
+  "ES1",
+  "Energy.es"
+ ],
+ "ES| ENERGY SD": [
+  "ES1",
+  "Energy.es"
+ ],
+ "ES| ESCAPA TV FHD": [
+  "ES1",
+  "Escapa.TV.es"
+ ],
+ "ES| ETB 1 FHD RAW": [
+  "ES1",
+  "ETB.1.es"
+ ],
+ "ES| ETB 1 HD": [
+  "ES1",
+  "ETB.1.es"
+ ],
+ "ES| ETB 2 HD": [
+  "ES1",
+  "ETB.2.es"
+ ],
+ "ES| ETB 2 HD RAW": [
+  "ES1",
+  "ETB.2.es"
+ ],
+ "ES| EURONEWS RAW": [
+  "ES1",
+  "Euronews.es"
+ ],
  "ES| EUROSPORT 1 FHD": [
   "ES1",
   "Eurosport.1.es"
  ],
  "ES| EUROSPORT 1 HD": [
+  "ES1",
+  "Eurosport.1.es"
+ ],
+ "ES| EUROSPORT 1 RAW": [
   "ES1",
   "Eurosport.1.es"
  ],
@@ -2501,9 +3657,17 @@
   "ES1",
   "Eurosport.2.es"
  ],
+ "ES| EUROSPORT 2 RAW": [
+  "ES1",
+  "Eurosport.2.es"
+ ],
  "ES| EUROSPORT 2 SD": [
   "ES1",
   "Eurosport.2.es"
+ ],
+ "ES| EWTN FHD": [
+  "ES1",
+  "EWTN.es"
  ],
  "ES| Esport3 HD": [
   "ES1",
@@ -2525,6 +3689,10 @@
   "ES1",
   "Primera.Federación.es"
  ],
+ "ES| FRANCE 24 FHD": [
+  "ES1",
+  "France.24.es"
+ ],
  "ES| GOL FHD": [
   "ES1",
   "GOL.PLAY.es"
@@ -2537,13 +3705,181 @@
   "ES1",
   "GOL.PLAY.es"
  ],
+ "ES| HISTORIA FHD": [
+  "ES1",
+  "Canal.HISTORIA.es"
+ ],
+ "ES| HISTORIA HD": [
+  "ES1",
+  "Canal.HISTORIA.es"
+ ],
+ "ES| HISTORIA HD RAW": [
+  "ES1",
+  "Canal.HISTORIA.es"
+ ],
+ "ES| HISTORIA HEVC": [
+  "ES1",
+  "Canal.HISTORIA.es"
+ ],
+ "ES| HISTORIA SD": [
+  "ES1",
+  "Canal.HISTORIA.es"
+ ],
+ "ES| HOLLYWOOD FHD": [
+  "ES1",
+  "Hollywood.es"
+ ],
+ "ES| HOLLYWOOD HD": [
+  "ES1",
+  "Hollywood.es"
+ ],
+ "ES| HOLLYWOOD HD RAW": [
+  "ES1",
+  "Hollywood.es"
+ ],
+ "ES| HOLLYWOOD HEVC": [
+  "ES1",
+  "Hollywood.es"
+ ],
+ "ES| HOLLYWOOD SD": [
+  "ES1",
+  "Hollywood.es"
+ ],
+ "ES| IB 3 FHD RAW": [
+  "ES1",
+  "IB3.es"
+ ],
+ "ES| IBERALIA CAZA FHD": [
+  "ES1",
+  "Iberalia.Caza.es"
+ ],
+ "ES| IBERALIA CAZA HD": [
+  "ES1",
+  "Iberalia.Caza.es"
+ ],
+ "ES| IBERALIA CAZA HD RAW": [
+  "ES1",
+  "Iberalia.Caza.es"
+ ],
+ "ES| IBERALIA CAZA SD": [
+  "ES1",
+  "Iberalia.Caza.es"
+ ],
+ "ES| IBERALIA HD RAW": [
+  "ES1",
+  "Iberalia.es"
+ ],
+ "ES| IBERALIA PESCA FHD": [
+  "ES1",
+  "Iberalia.Pesca.es"
+ ],
+ "ES| IBERALIA PESCA HD": [
+  "ES1",
+  "Iberalia.Pesca.es"
+ ],
+ "ES| IBERALIA PESCA HD RAW": [
+  "ES1",
+  "Iberalia.Pesca.es"
+ ],
+ "ES| IBERALIA PESCA SD": [
+  "ES1",
+  "Iberalia.Pesca.es"
+ ],
+ "ES| IBERALIA TV FHD": [
+  "ES1",
+  "Iberalia.es"
+ ],
+ "ES| IBERALIA TV HD": [
+  "ES1",
+  "Iberalia.es"
+ ],
+ "ES| IBERALIA TV SD": [
+  "ES1",
+  "Iberalia.es"
+ ],
+ "ES| LA 1 FHD": [
+  "ES1",
+  "La.1.es"
+ ],
+ "ES| LA 1 FHD RAW": [
+  "ES1",
+  "La.1.es"
+ ],
  "ES| LA 1 FHD [BK]": [
+  "ES1",
+  "La.1.es"
+ ],
+ "ES| LA 1 HD": [
   "ES1",
   "La.1.es"
  ],
  "ES| LA 1 HD [BK]": [
   "ES1",
   "La.1.es"
+ ],
+ "ES| LA 1 HEVC": [
+  "ES1",
+  "La.1.es"
+ ],
+ "ES| LA 1 SD": [
+  "ES1",
+  "La.1.es"
+ ],
+ "ES| LA 2 FHD": [
+  "ES1",
+  "La.2.es"
+ ],
+ "ES| LA 2 FHD RAW": [
+  "ES1",
+  "La.2.es"
+ ],
+ "ES| LA 2 HD": [
+  "ES1",
+  "La.2.es"
+ ],
+ "ES| LA 2 HEVC": [
+  "ES1",
+  "La.2.es"
+ ],
+ "ES| LA 2 SD": [
+  "ES1",
+  "La.2.es"
+ ],
+ "ES| LA OTRA FHD": [
+  "ES1",
+  "La.Otra.es"
+ ],
+ "ES| LA OTRA HD": [
+  "ES1",
+  "La.Otra.es"
+ ],
+ "ES| LA OTRA SD": [
+  "ES1",
+  "La.Otra.es"
+ ],
+ "ES| LA SEXTA FHD": [
+  "ES1",
+  "laSexta.es"
+ ],
+ "ES| LA SEXTA HD": [
+  "ES1",
+  "laSexta.es"
+ ],
+ "ES| LA SEXTA HEVC": [
+  "ES1",
+  "laSexta.es"
+ ],
+ "ES| LA SEXTA RAW": [
+  "ES1",
+  "laSexta.es"
+ ],
+ "ES| LA SEXTA SD": [
+  "ES1",
+  "laSexta.es"
+ ],
+ "ES| LAOTRA HD RAW": [
+  "ES1",
+  "La.Otra.es"
  ],
  "ES| M+ COPA DEL REY FHD": [
   "ES1",
@@ -2558,6 +3894,10 @@
   "Movistar.Deportes.1.es"
  ],
  "ES| M+ DEPORTES 1 HD": [
+  "ES1",
+  "Movistar.Deportes.1.es"
+ ],
+ "ES| M+ DEPORTES 1 HD RAW": [
   "ES1",
   "Movistar.Deportes.1.es"
  ],
@@ -2577,6 +3917,10 @@
   "ES1",
   "Movistar.Deportes.2.es"
  ],
+ "ES| M+ DEPORTES 2 HD RAW": [
+  "ES1",
+  "Movistar.Deportes.2.es"
+ ],
  "ES| M+ DEPORTES 2 HEVC": [
   "ES1",
   "Movistar.Deportes.2.es"
@@ -2590,6 +3934,10 @@
   "Movistar.Deportes.3.es"
  ],
  "ES| M+ DEPORTES 3 HD": [
+  "ES1",
+  "Movistar.Deportes.3.es"
+ ],
+ "ES| M+ DEPORTES 3 HD RAW": [
   "ES1",
   "Movistar.Deportes.3.es"
  ],
@@ -2670,6 +4018,22 @@
   "M+.LALIGA.TV.es"
  ],
  "ES| M+ LALIGA SD": [
+  "ES1",
+  "M+.LALIGA.TV.es"
+ ],
+ "ES| M+ LALIGA TV 2 FHD RAW": [
+  "ES1",
+  "M+.LALIGA.TV.2.es"
+ ],
+ "ES| M+ LALIGA TV 3 FHD RAW": [
+  "ES1",
+  "M+.LALIGA.TV.3.es"
+ ],
+ "ES| M+ LALIGA TV 4K UHD RAW": [
+  "ES1",
+  "M+.LALIGA.TV.es"
+ ],
+ "ES| M+ LALIGA TV FHD RAW": [
   "ES1",
   "M+.LALIGA.TV.es"
  ],
@@ -2797,6 +4161,134 @@
   "ES1",
   "Primera.Federación.es"
  ],
+ "ES| MEGA FHD": [
+  "ES1",
+  "Mega.es"
+ ],
+ "ES| MEGA HD": [
+  "ES1",
+  "Mega.es"
+ ],
+ "ES| MEGA RAW": [
+  "ES1",
+  "Mega.es"
+ ],
+ "ES| MEGA SD": [
+  "ES1",
+  "Mega.es"
+ ],
+ "ES| MOVISTAR PLUS+ RAW": [
+  "ES1",
+  "Movistar.Plus+.es"
+ ],
+ "ES| MTV ESPANA FHD": [
+  "ES1",
+  "MTV.España.es"
+ ],
+ "ES| MTV ESPANA HD": [
+  "ES1",
+  "MTV.España.es"
+ ],
+ "ES| MTV ESPANA SD": [
+  "ES1",
+  "MTV.España.es"
+ ],
+ "ES| MTV RAW": [
+  "ES1",
+  "MTV.España.es"
+ ],
+ "ES| NAT GEO WILD FHD": [
+  "ES1",
+  "National.Geographic.Wild.HD.es"
+ ],
+ "ES| NAT GEO WILD HD": [
+  "ES1",
+  "National.Geographic.Wild.HD.es"
+ ],
+ "ES| NAT GEO WILD RAW": [
+  "ES1",
+  "National.Geographic.Wild.HD.es"
+ ],
+ "ES| NAT GEO WILD SD": [
+  "ES1",
+  "National.Geographic.Wild.HD.es"
+ ],
+ "ES| NATIONAL GEOGRAPHIC RAW": [
+  "ES1",
+  "National.Geographic.es"
+ ],
+ "ES| NEGOCIOS TV HD": [
+  "ES1",
+  "Negocios.TV.es"
+ ],
+ "ES| NEGOCIOS TV RAW": [
+  "ES1",
+  "Negocios.TV.es"
+ ],
+ "ES| NEGOCIOS TV SD": [
+  "ES1",
+  "Negocios.TV.es"
+ ],
+ "ES| NEOX FHD": [
+  "ES1",
+  "Neox.es"
+ ],
+ "ES| NEOX HD": [
+  "ES1",
+  "Neox.es"
+ ],
+ "ES| NEOX HEVC": [
+  "ES1",
+  "Neox.es"
+ ],
+ "ES| NEOX RAW": [
+  "ES1",
+  "Neox.es"
+ ],
+ "ES| NEOX SD": [
+  "ES1",
+  "Neox.es"
+ ],
+ "ES| NICKELODEON FHD": [
+  "ES1",
+  "Nickelodeon.es"
+ ],
+ "ES| NICKELODEON HD": [
+  "ES1",
+  "Nickelodeon.es"
+ ],
+ "ES| NICKELODEON HEVC": [
+  "ES1",
+  "Nickelodeon.es"
+ ],
+ "ES| NICKELODEON RAW": [
+  "ES1",
+  "Nickelodeon.es"
+ ],
+ "ES| NICKELODEON SD": [
+  "ES1",
+  "Nickelodeon.es"
+ ],
+ "ES| NOVA FHD": [
+  "ES1",
+  "Nova.es"
+ ],
+ "ES| NOVA HD": [
+  "ES1",
+  "Nova.es"
+ ],
+ "ES| NOVA RAW": [
+  "ES1",
+  "Nova.es"
+ ],
+ "ES| NOVA SD": [
+  "ES1",
+  "Nova.es"
+ ],
+ "ES| ODISEA HD RAW": [
+  "ES1",
+  "Odisea.es"
+ ],
  "ES| ONE TORO TV FHD": [
   "ES1",
   "OneToro.TV.es"
@@ -2808,6 +4300,10 @@
  "ES| ONE TORO TV SD": [
   "ES1",
   "OneToro.TV.es"
+ ],
+ "ES| REAL MADRID FHD RAW": [
+  "ES1",
+  "Real.Madrid.TV.es"
  ],
  "ES| REAL MADRID TV FHD": [
   "ES1",
@@ -2821,6 +4317,82 @@
   "ES1",
   "Real.Madrid.TV.es"
  ],
+ "ES| SOL MUSICA HD": [
+  "ES1",
+  "Sol.Música.es"
+ ],
+ "ES| SOMOS FHD": [
+  "ES1",
+  "Somos.es"
+ ],
+ "ES| SOMOS HD": [
+  "ES1",
+  "Somos.es"
+ ],
+ "ES| SOMOS HD RAW": [
+  "ES1",
+  "Somos.es"
+ ],
+ "ES| SOMOS SD": [
+  "ES1",
+  "Somos.es"
+ ],
+ "ES| SQUIRREL HD RAW": [
+  "ES1",
+  "Squirrel.es"
+ ],
+ "ES| SUNDANCE FHD": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
+ "ES| SUNDANCE HD": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
+ "ES| SUNDANCE SD": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
+ "ES| SUNDANCE TV HD RAW": [
+  "ES1",
+  "Sundance.TV.es"
+ ],
+ "ES| TCM FHD": [
+  "ES1",
+  "TCM.es"
+ ],
+ "ES| TCM HD": [
+  "ES1",
+  "TCM.es"
+ ],
+ "ES| TCM HD RAW": [
+  "ES1",
+  "TCM.es"
+ ],
+ "ES| TCM SD": [
+  "ES1",
+  "TCM.es"
+ ],
+ "ES| TELECINCO FHD": [
+  "ES1",
+  "Telecinco.es"
+ ],
+ "ES| TELECINCO HD": [
+  "ES1",
+  "Telecinco.es"
+ ],
+ "ES| TELECINCO HEVC": [
+  "ES1",
+  "Telecinco.es"
+ ],
+ "ES| TELECINCO RAW": [
+  "ES1",
+  "Telecinco.es"
+ ],
+ "ES| TELECINCO SD": [
+  "ES1",
+  "Telecinco.es"
+ ],
  "ES| TELEDEPORTE FHD": [
   "ES1",
   "Teledeporte.es"
@@ -2829,9 +4401,81 @@
   "ES1",
   "Teledeporte.es"
  ],
+ "ES| TELEDEPORTE RAW": [
+  "ES1",
+  "Teledeporte.es"
+ ],
  "ES| TELEDEPORTE SD": [
   "ES1",
   "Teledeporte.es"
+ ],
+ "ES| TELEMADRID FHD": [
+  "ES1",
+  "Telemadrid.Internacional.es"
+ ],
+ "ES| TELEMADRID HD": [
+  "ES1",
+  "Telemadrid.Internacional.es"
+ ],
+ "ES| TELEMADRID RAW": [
+  "ES1",
+  "Telemadrid.Internacional.es"
+ ],
+ "ES| TELEMADRID SD": [
+  "ES1",
+  "Telemadrid.Internacional.es"
+ ],
+ "ES| TELESUR HD": [
+  "ES1",
+  "teleSUR.es"
+ ],
+ "ES| TELESUR SD": [
+  "ES1",
+  "teleSUR.es"
+ ],
+ "ES| TEN FHD": [
+  "ES1",
+  "TEN.es"
+ ],
+ "ES| TEN FHD RAW": [
+  "ES1",
+  "TEN.es"
+ ],
+ "ES| TEN SD": [
+  "ES1",
+  "TEN.es"
+ ],
+ "ES| TRECE FHD": [
+  "ES1",
+  "TRECE.es"
+ ],
+ "ES| TRECE FHD RAW": [
+  "ES1",
+  "TRECE.es"
+ ],
+ "ES| TV3 CAT FHD RAW": [
+  "ES1",
+  "TV3CAT.es"
+ ],
+ "ES| TV3 FHD RAW": [
+  "ES1",
+  "TV3.es"
+ ],
+ "ES| TV3CAT FHD": [
+  "ES1",
+  "TV3CAT.es"
+ ],
+ "ES| TV3CAT HD": [
+  "ES1",
+  "TV3CAT.es"
+ ],
+ "ES| TV5 MONDE RAW": [
+  "ES1",
+  "TV5MONDE.es"
+ ],
+ "ES| TVG EUROPA RAW": [
+  "ES1",
+  "TVG.Europa.es"
  ],
  "ES| ToroleTV FHD": [
   "ES1",
@@ -2853,9 +4497,61 @@
   "ES1",
   "Ubeat.es"
  ],
+ "ES| VEO 7 RAW": [
+  "ES1",
+  "Veo7.es"
+ ],
+ "ES| VEO7 FHD": [
+  "ES1",
+  "Veo7.es"
+ ],
+ "ES| VEO7 HD": [
+  "ES1",
+  "Veo7.es"
+ ],
+ "ES| VEO7 SD": [
+  "ES1",
+  "Veo7.es"
+ ],
+ "ES| WARNER TV": [
+  "ES1",
+  "Warner.TV.es"
+ ],
+ "ES| WARNER TV RAW": [
+  "ES1",
+  "Warner.TV.es"
+ ],
+ "ES| XTRM FHD": [
+  "ES1",
+  "XTRM.es"
+ ],
+ "ES| XTRM HD": [
+  "ES1",
+  "XTRM.es"
+ ],
+ "ES| XTRM HD RAW": [
+  "ES1",
+  "XTRM.es"
+ ],
+ "ES| XTRM SD": [
+  "ES1",
+  "XTRM.es"
+ ],
+ "ES| iB3 GLOBAL FHD": [
+  "ES1",
+  "IB3.Global.es"
+ ],
+ "ES| À PUNT RAW": [
+  "ES1",
+  "À.Punt.es"
+ ],
  "El Garage": [
   "ES1",
   "El.Garage.TV.es"
+ ],
+ "Elmira | New York | ABC WENY": [
+  "US_LOCALS1",
+  "WENY-DT.us_locals1"
  ],
  "Espn 2 New": [
   "MX1",
@@ -2877,29 +4573,185 @@
   "IPTVORG",
   "FoxSports.AR"
  ],
+ "FL | FORT MYERS-NAPLES | CBS - WINK": [
+  "US_LOCALS1",
+  "WINK-DT.us_locals1"
+ ],
  "FL | FORT MYERS-NAPLES | FOX - WFTX": [
   "US_LOCALS1",
   "WFTX-DT.us_locals1"
+ ],
+ "FL | FORT MYERS-NAPLES | NBC - WBBH": [
+  "US_LOCALS1",
+  "WBBH-DT.us_locals1"
+ ],
+ "FL | Fort Myers | ABC 7 WZVN": [
+  "US_LOCALS1",
+  "WZVN-DT.us_locals1"
+ ],
+ "FL | GAINESVILLE | ABC 20 WCJB": [
+  "US_LOCALS1",
+  "WCJB-DT.us_locals1"
+ ],
+ "FL | GAINESVILLE | NBC - WNBW": [
+  "US_LOCALS1",
+  "WNBW-DT.us_locals1"
+ ],
+ "FL | Gainesville | CBS - WGFL": [
+  "US_LOCALS1",
+  "WGFL-DT.us_locals1"
+ ],
+ "FL | JACKSONVILLE | CBS - WJAX": [
+  "US_LOCALS1",
+  "WJAX-DT.us_locals1"
  ],
  "FL | JACKSONVILLE | FOX - WFOX": [
   "US_LOCALS1",
   "WFOX-DT.us_locals1"
  ],
+ "FL | JACKSONVILLE | NBC - WTLV": [
+  "US_LOCALS1",
+  "WTLV-DT.us_locals1"
+ ],
+ "FL | Jacksonville | ABC25 WJXX": [
+  "US_LOCALS1",
+  "WJXX-DT.us_locals1"
+ ],
+ "FL | MIAMI-FORT LAUDERDALE | CBS - WFOR": [
+  "US_LOCALS1",
+  "WFOR-DT.us_locals1"
+ ],
  "FL | MIAMI-FORT LAUDERDALE | FOX - WSVN": [
   "US_LOCALS1",
   "WSVN-DT.us_locals1"
+ ],
+ "FL | MIAMI-FORT LAUDERDALE | NBC - WTVJ": [
+  "US_LOCALS1",
+  "WTVJ-DT.us_locals1"
+ ],
+ "FL | Miami | ABC 10 WPLG": [
+  "US_LOCALS1",
+  "WPLG-DT.us_locals1"
+ ],
+ "FL | Miami | ABC UHD WPLG": [
+  "US_LOCALS1",
+  "WPLG-DT.us_locals1"
+ ],
+ "FL | ORLANDO-DAYTONA BEACH-MELBOURNE | CBS - WKMG": [
+  "US_LOCALS1",
+  "WKMG-DT.us_locals1"
  ],
  "FL | ORLANDO-DAYTONA BEACH-MELBOURNE | FOX - WOFL": [
   "US_LOCALS1",
   "WOFL-DT.us_locals1"
  ],
+ "FL | ORLANDO-DAYTONA BEACH-MELBOURNE | NBC - WESH": [
+  "US_LOCALS1",
+  "WESH-DT.us_locals1"
+ ],
+ "FL | Ocala | FOX WOGX": [
+  "US_LOCALS1",
+  "WOGX-DT.us_locals1"
+ ],
+ "FL | Orlando | ABC WFTV": [
+  "US_LOCALS1",
+  "WFTV-DT.us_locals1"
+ ],
+ "FL | PANAMA CITY | NBC - WJHG": [
+  "US_LOCALS1",
+  "WJHG-DT.us_locals1"
+ ],
+ "FL | Panama City | ABC 13 WMBB": [
+  "US_LOCALS1",
+  "WMBB-DT.us_locals1"
+ ],
+ "FL | Panama City | CBS 18 WECP": [
+  "US_LOCALS1",
+  "WECP-LD.us_locals1"
+ ],
+ "FL | Pensacola | ABC 3 WEAR": [
+  "US_LOCALS1",
+  "WEAR-DT.us_locals1"
+ ],
+ "FL | Sarasota | ABC  WWSB": [
+  "US_LOCALS1",
+  "WWSB-DT.us_locals1"
+ ],
+ "FL | Sarasota | ABC 7 WWSB": [
+  "US_LOCALS1",
+  "WWSB-DT.us_locals1"
+ ],
+ "FL | TALLAHASSEE | ABC 27 WTXL": [
+  "US_LOCALS1",
+  "WTXL-DT.us_locals1"
+ ],
+ "FL | TAMPA-ST. PETERSBURG-SARASOTA | CBS - WTSP": [
+  "US_LOCALS1",
+  "WTSP-DT.us_locals1"
+ ],
  "FL | TAMPA-ST. PETERSBURG-SARASOTA | FOX - WTVT": [
   "US_LOCALS1",
   "WTVT-DT.us_locals1"
  ],
+ "FL | TAMPA-ST. PETERSBURG-SARASOTA | NBC - WFLA": [
+  "US_LOCALS1",
+  "WFLA-DT.us_locals1"
+ ],
+ "FL | Tallahassee | FOX WTWC": [
+  "US_LOCALS1",
+  "WTWC-DT.us_locals1"
+ ],
+ "FL | Tallahassee | NBC 40 WTWC": [
+  "US_LOCALS1",
+  "WTWC-DT.us_locals1"
+ ],
+ "FL | Tampa Bay | ABC 28 WFTS": [
+  "US_LOCALS1",
+  "WFTS-DT.us_locals1"
+ ],
+ "FL | WEST PALM BEACH-FT. PIERCE | CBS - WPEC": [
+  "US_LOCALS1",
+  "WPEC-DT.us_locals1"
+ ],
  "FL | WEST PALM BEACH-FT. PIERCE | FOX - WFLX": [
   "US_LOCALS1",
   "WFLX-DT.us_locals1"
+ ],
+ "FL | WEST PALM BEACH-FT. PIERCE | NBC - WPTV": [
+  "US_LOCALS1",
+  "WPTV-DT.us_locals1"
+ ],
+ "FL | West Palm Beach |  ABC 25 WPBF": [
+  "US_LOCALS1",
+  "WPBF-DT.us_locals1"
+ ],
+ "FL| FORT MYERS-NAPLES| UNIMÁS 2.2 WUVF-LD": [
+  "US_LOCALS1",
+  "WUVF-LD.us_locals1"
+ ],
+ "FL| MIAMI-FORT LAUDERDALE| UNIMÁS 69 WAMI-DT": [
+  "US_LOCALS1",
+  "WAMI-DT.us_locals1"
+ ],
+ "FL| MIAMI-FORT LAUDERDALE| UNIVISION 23 WLTV-DT": [
+  "US_LOCALS1",
+  "WLTV-DT.us_locals1"
+ ],
+ "FL| ORLANDO| UNIMÁS 29 WRCF-CD": [
+  "US_LOCALS1",
+  "WRCF-CD.us_locals1"
+ ],
+ "FL| ORLANDO| UNIVISION 43 WVEN-TV": [
+  "US_LOCALS1",
+  "WVEN-DT.us_locals1"
+ ],
+ "FL| TAMPA-ST. PETERSBURG| UNIMÁS 50.6 WVEA-TV": [
+  "US_LOCALS1",
+  "WVEA-DT.us_locals1"
+ ],
+ "FL| TAMPA| UNIVISION 50 WVEA": [
+  "US_LOCALS1",
+  "WVEA-DT.us_locals1"
  ],
  "FOX 26 HOUSTON HD": [
   "US_LOCALS1",
@@ -2933,21 +4785,109 @@
   "US2",
   "FXX.HD.us2"
  ],
+ "Fort Smith | ABC40/29 KHBS": [
+  "US_LOCALS1",
+  "KHBS-DT.us_locals1"
+ ],
+ "GA |  Columbus | ABC 9 WTVM": [
+  "US_LOCALS1",
+  "WTVM-DT.us_locals1"
+ ],
  "GA | ALBANY | FOX - WFXL 31": [
   "US_LOCALS1",
   "WFXL-DT.us_locals1"
+ ],
+ "GA | ALBANY | NBC - WALB": [
+  "US_LOCALS1",
+  "WALB-DT.us_locals1"
  ],
  "GA | ATLANTA | FOX - WAGA": [
   "US_LOCALS1",
   "WAGA-DT.us_locals1"
  ],
+ "GA | ATLANTA | NBC - WXIA": [
+  "US_LOCALS1",
+  "WXIA-DT.us_locals1"
+ ],
+ "GA | AUGUSTA | CBS - WRDW": [
+  "US_LOCALS1",
+  "WRDW-DT.us_locals1"
+ ],
  "GA | AUGUSTA | FOX - WFXG": [
   "US_LOCALS1",
   "WFXG-DT.us_locals1"
  ],
+ "GA | AUGUSTA | NBC - WAGT": [
+  "US_LOCALS1",
+  "WAGT-CD.us_locals1"
+ ],
+ "GA | Atlanta | ABC 2 WSB": [
+  "US_LOCALS1",
+  "WSB-DT.us_locals1"
+ ],
+ "GA | Augusta | ABC 6 WJBF": [
+  "US_LOCALS1",
+  "WJBF-DT.us_locals1"
+ ],
+ "GA | COLUMBUS | CBS - WRBL": [
+  "US_LOCALS1",
+  "WRBL-DT.us_locals1"
+ ],
  "GA | COLUMBUS | FOX - WXTX": [
   "US_LOCALS1",
   "WXTX-DT.us_locals1"
+ ],
+ "GA | COLUMBUS | NBC - WLTZ": [
+  "US_LOCALS1",
+  "WLTZ-DT.us_locals1"
+ ],
+ "GA | MACON | CBS - WMAZ": [
+  "US_LOCALS1",
+  "WMAZ-DT.us_locals1"
+ ],
+ "GA | MACON | NBC - WMGT": [
+  "US_LOCALS1",
+  "WMGT-DT.us_locals1"
+ ],
+ "GA | Macon | ABC 24 WGXA-DT": [
+  "US_LOCALS1",
+  "WGXA-DT.us_locals1"
+ ],
+ "GA | Macon | FOX WGXA": [
+  "US_LOCALS1",
+  "WGXA-DT.us_locals1"
+ ],
+ "GA | SAVANNAH | CBS - WTOC": [
+  "US_LOCALS1",
+  "WTOC-DT.us_locals1"
+ ],
+ "GA | SAVANNAH | NBC/CW+ - WSAV": [
+  "US_LOCALS1",
+  "WSAV-DT.us_locals1"
+ ],
+ "GA | Savannah | ABC 22 WJCL": [
+  "US_LOCALS1",
+  "WJCL-DT.us_locals1"
+ ],
+ "GA | Savannah | FOX WTGS": [
+  "US_LOCALS1",
+  "WTGS-DT.us_locals1"
+ ],
+ "GA | Thomasville | CBS WCTV": [
+  "US_LOCALS1",
+  "WCTV-DT.us_locals1"
+ ],
+ "GA | Valdosta | CBS 44 WSWG": [
+  "US_LOCALS1",
+  "WSWG-DT.us_locals1"
+ ],
+ "GA| ATLANTA| UNIMÁS 34.2 WUVG-DT": [
+  "US_LOCALS1",
+  "WUVG-DT.us_locals1"
+ ],
+ "GA| ATLANTA| UNIVISION 34 WUVG": [
+  "US_LOCALS1",
+  "WUVG-DT.us_locals1"
  ],
  "GOLF CHANNEL HD": [
   "US2",
@@ -2956,6 +4896,10 @@
  "GT | FOX SPORTS GT": [
   "IPTVORG",
   "FoxSports.LATAM"
+ ],
+ "Gulfport | ABC 13 WLOX": [
+  "US_LOCALS1",
+  "WLOX-DT.us_locals1"
  ],
  "HALLMARK HD": [
   "US2",
@@ -2989,9 +4933,21 @@
   "CO1",
   "ESPN.co"
  ],
+ "HI | HONOLULU | ABC4 KITV": [
+  "US_LOCALS1",
+  "KITV-DT.us_locals1"
+ ],
+ "HI | HONOLULU | CBS - KGMB": [
+  "US_LOCALS1",
+  "KGMB-DT.us_locals1"
+ ],
  "HI | HONOLULU | FOX - KHON": [
   "US_LOCALS1",
   "KHON-DT.us_locals1"
+ ],
+ "HI | HONOLULU | NBC - KHNL": [
+  "US_LOCALS1",
+  "KHNL-DT.us_locals1"
  ],
  "HISTORY CHANNEL HD": [
   "US2",
@@ -3001,49 +4957,225 @@
   "SV1",
   "Canal.HBO.2.Latinoamérica.sv"
  ],
+ "IA | CEDAR RAPIDS-WATERLOO-IOWA CITY-DUBUQUE | CBS - KGAN": [
+  "US_LOCALS1",
+  "KGAN-DT.us_locals1"
+ ],
  "IA | CEDAR RAPIDS-WATERLOO-IOWA CITY-DUBUQUE | FOX - KFXA": [
   "US_LOCALS1",
   "KFXA-DT.us_locals1"
+ ],
+ "IA | CEDAR RAPIDS-WATERLOO-IOWA CITY-DUBUQUE | NBC - KWWL": [
+  "US_LOCALS1",
+  "KWWL-DT.us_locals1"
+ ],
+ "IA | Cedar Rapids | ABC9 KCRG": [
+  "US_LOCALS1",
+  "KCRG-DT.us_locals1"
+ ],
+ "IA | DAVENPORT | CBS - WHBF": [
+  "US_LOCALS1",
+  "WHBF-DT.us_locals1"
  ],
  "IA | DAVENPORT | FOX - KLJB": [
   "US_LOCALS1",
   "KLJB-DT.us_locals1"
  ],
+ "IA | DAVENPORT | NBC - KWQC": [
+  "US_LOCALS1",
+  "KWQC-DT.us_locals1"
+ ],
+ "IA | DES MOINES-AMES | CBS - KCCI": [
+  "US_LOCALS1",
+  "KCCI-DT.us_locals1"
+ ],
  "IA | DES MOINES-AMES | FOX - KDSM": [
   "US_LOCALS1",
   "KDSM-DT.us_locals1"
+ ],
+ "IA | DES MOINES-AMES | NBC - WHO": [
+  "US_LOCALS1",
+  "WHO-DT.us_locals1"
+ ],
+ "IA | Des Moines | ABC 5 WOI": [
+  "US_LOCALS1",
+  "WOI-DT.us_locals1"
  ],
  "IA | SIOUX CITY | FOX - KPTH": [
   "US_LOCALS1",
   "KPTH-DT.us_locals1"
  ],
+ "IA | SIOUX CITY | NBC - KTIV": [
+  "US_LOCALS1",
+  "KTIV-DT.us_locals1"
+ ],
+ "ID | BOISE | CBS - KBOI": [
+  "US_LOCALS1",
+  "KBOI-DT.us_locals1"
+ ],
  "ID | BOISE | FOX - KNIN": [
   "US_LOCALS1",
   "KNIN-DT.us_locals1"
+ ],
+ "ID | BOISE | NBC - KTVB": [
+  "US_LOCALS1",
+  "KTVB-DT.us_locals1"
+ ],
+ "ID | Boise | ABC 6 KIVI": [
+  "US_LOCALS1",
+  "KIVI-DT.us_locals1"
+ ],
+ "ID | Idaho Falls-Pocatello | NBC KPVI": [
+  "US_LOCALS1",
+  "KPVI-DT.us_locals1"
+ ],
+ "ID | Idaho Falls–Pocatello | ABC 8 KIDK": [
+  "US_LOCALS1",
+  "KIDK-DT.us_locals1"
+ ],
+ "ID | Idaho Falls–Pocatello | FOX 5 KXPI": [
+  "US_LOCALS1",
+  "KXPI-LD.us_locals1"
  ],
  "ID | TWIN FALLS | FOX - KSVT": [
   "US_LOCALS1",
   "KSVT-LD.us_locals1"
  ],
+ "ID | TWIN FALLS | NBC - KTFT": [
+  "US_LOCALS1",
+  "KTFT-LD.us_locals1"
+ ],
+ "ID | Twin Halls | CBS KMVT": [
+  "US_LOCALS1",
+  "KMVT-DT.us_locals1"
+ ],
+ "IL | CHICAGO | CBS - WBBM": [
+  "US_LOCALS1",
+  "WBBM-DT.us_locals1"
+ ],
  "IL | CHICAGO | FOX - WFLD": [
   "US_LOCALS1",
   "WFLD-DT.us_locals1"
+ ],
+ "IL | CHICAGO | NBC - WMAQ": [
+  "US_LOCALS1",
+  "WMAQ-DT.us_locals1"
+ ],
+ "IL | Champaign | WCIA": [
+  "US_LOCALS1",
+  "WCIA-DT.us_locals1"
+ ],
+ "IL | Chicago | ABC WLS": [
+  "US_LOCALS1",
+  "WLS-DT.us_locals1"
+ ],
+ "IL | DECATUR | NBC - WAND": [
+  "US_LOCALS1",
+  "WAND-DT.us_locals1"
+ ],
+ "IL | Harrisburg | ABC 3 WSIL": [
+  "US_LOCALS1",
+  "WSIL-DT.us_locals1"
+ ],
+ "IL | Harrisburg | FOX 23 KBSI": [
+  "US_LOCALS1",
+  "KBSI-DT.us_locals1"
+ ],
+ "IL | PEORIA | NBC - WEEK": [
+  "US_LOCALS1",
+  "WEEK-DT.us_locals1"
  ],
  "IL | PEORIA-BLOOMINGTON | FOX - WYZZ": [
   "US_LOCALS1",
   "WYZZ-DT.us_locals1"
  ],
+ "IL | Peoria | CBS WMBD": [
+  "US_LOCALS1",
+  "WMBD-DT.us_locals1"
+ ],
+ "IL | QUINCY | NBC - WGEM": [
+  "US_LOCALS1",
+  "WGEM-DT.us_locals1"
+ ],
+ "IL | ROCKFORD | NBC - WREX": [
+  "US_LOCALS1",
+  "WREX-DT.us_locals1"
+ ],
  "IL | Rockford | FOX -  39 WQRF": [
   "US_LOCALS1",
   "WQRF-DT.us_locals1"
+ ],
+ "IL | SAVANNA | ABC 8 WQAD": [
+  "US_LOCALS1",
+  "WQAD-DT.us_locals1"
+ ],
+ "IL | Springfield | FOX 55 WRSP": [
+  "US_LOCALS1",
+  "WRSP-DT.us_locals1"
+ ],
+ "IL| CHICAGO| UNIMÁS 60 WXFT-DT": [
+  "US_LOCALS1",
+  "WXFT-DT.us_locals1"
+ ],
+ "IL| CHICAGO| UNIVISION 66 WGBO": [
+  "US_LOCALS1",
+  "WGBO-DT.us_locals1"
+ ],
+ "IN | EVANSVILLE | CBS - WEVV": [
+  "US_LOCALS1",
+  "WEVV-DT.us_locals1"
+ ],
+ "IN | EVANSVILLE | NBC - WFIE": [
+  "US_LOCALS1",
+  "WFIE-DT.us_locals1"
+ ],
+ "IN | FORT WAYNE | ABC/NBC - WPTA": [
+  "US_LOCALS1",
+  "WPTA-DT.us_locals1"
+ ],
+ "IN | FORT WAYNE | CBS - WANE": [
+  "US_LOCALS1",
+  "WANE-DT.us_locals1"
  ],
  "IN | FORT WAYNE | FOX - WFFT": [
   "US_LOCALS1",
   "WFFT-DT.us_locals1"
  ],
+ "IN | INDIANAPOLIS | CBS - WTTV": [
+  "US_LOCALS1",
+  "WTTV-DT.us_locals1"
+ ],
  "IN | INDIANAPOLIS | FOX - WXIN": [
   "US_LOCALS1",
   "WXIN-DT.us_locals1"
+ ],
+ "IN | INDIANAPOLIS | NBC - WTHR": [
+  "US_LOCALS1",
+  "WTHR-DT.us_locals1"
+ ],
+ "IN | Indianapolis | ABC 6 WRTV": [
+  "US_LOCALS1",
+  "WRTV-DT.us_locals1"
+ ],
+ "IN | Lafayette | NBC WPBI": [
+  "US_LOCALS1",
+  "WPBI-LD.us_locals1"
+ ],
+ "IN | SOUTH BEND | CBS - WSBT": [
+  "US_LOCALS1",
+  "WSBT-DT.us_locals1"
+ ],
+ "IN | SOUTH BEND | NBC - WNDU": [
+  "US_LOCALS1",
+  "WNDU-DT.us_locals1"
+ ],
+ "IN | South Bend | USA ABC 57 WBND": [
+  "US_LOCALS1",
+  "WBND-LD.us_locals1"
+ ],
+ "IN | TERRE HAUTE | NBC - WTWO": [
+  "US_LOCALS1",
+  "WTWO-DT.us_locals1"
  ],
  "INF | BABY FIRST": [
   "MX1",
@@ -3109,33 +5241,173 @@
   "SV1",
   "Canal.ZooMoo.Latinoamérica.sv"
  ],
+ "IN| INDIANAPOLIS| UNIVISION 40 WHMB-TV": [
+  "US_LOCALS1",
+  "WHMB-DT.us_locals1"
+ ],
+ "IN| SOUTH BEND| UNIVISION 46 WHME-TV": [
+  "US_LOCALS1",
+  "WHME-DT.us_locals1"
+ ],
+ "KS | Hutchinson | CBS KWCH": [
+  "US_LOCALS1",
+  "KWCH-DT.us_locals1"
+ ],
+ "KS | Topeka | CBS 13 WIBW": [
+  "US_LOCALS1",
+  "WIBW-DT.us_locals1"
+ ],
+ "KS | Topeka | NBC KSNT": [
+  "US_LOCALS1",
+  "KSNT-DT.us_locals1"
+ ],
+ "KS | WICHITA | USA ABC 10 KAKE": [
+  "US_LOCALS1",
+  "KAKE-DT.us_locals1"
+ ],
+ "KS | Wichita | FOX 24 KSAS": [
+  "US_LOCALS1",
+  "KSAS-DT.us_locals1"
+ ],
+ "KS| WICHITA| UNIVISION 46 KDCU-DT": [
+  "US_LOCALS1",
+  "KDCU-DT.us_locals1"
+ ],
+ "KY | BOWLING GREEN | NBC - WNKY": [
+  "US_LOCALS1",
+  "WNKY-DT.us_locals1"
+ ],
+ "KY | HAZARD | CBS - WYMT": [
+  "US_LOCALS1",
+  "WYMT-DT.us_locals1"
+ ],
+ "KY | LEXINGTON | CBS - WKYT": [
+  "US_LOCALS1",
+  "WKYT-DT.us_locals1"
+ ],
+ "KY | LEXINGTON | NBC - WLEX": [
+  "US_LOCALS1",
+  "WLEX-DT.us_locals1"
+ ],
+ "KY | LOUISVILLE | CBS - WLKY": [
+  "US_LOCALS1",
+  "WLKY-DT.us_locals1"
+ ],
  "KY | LOUISVILLE | FOX - WDRB": [
   "US_LOCALS1",
   "WDRB-DT.us_locals1"
+ ],
+ "KY | Lexington | ABC36 WTVQ": [
+  "US_LOCALS1",
+  "WTVQ-DT.us_locals1"
+ ],
+ "KY | Lexington | FOX 56 WDKY": [
+  "US_LOCALS1",
+  "WDKY-DT.us_locals1"
+ ],
+ "KY | Louisville | ABC WHAS": [
+  "US_LOCALS1",
+  "WHAS-DT.us_locals1"
+ ],
+ "KY | Louisville | NBC 3 WAVE": [
+  "US_LOCALS1",
+  "WAVE-DT.us_locals1"
  ],
  "KY | NEWPORT | FOX - WXIX": [
   "US_LOCALS1",
   "WXIX-DT.us_locals1"
  ],
+ "KY | PADUCAH | NBC - WPSD": [
+  "US_LOCALS1",
+  "WPSD-DT.us_locals1"
+ ],
+ "LA | ALEXANDRIA | NBC - KALB": [
+  "US_LOCALS1",
+  "KALB-DT.us_locals1"
+ ],
+ "LA | Alexandria | ABC 31 KLAX": [
+  "US_LOCALS1",
+  "KLAX-DT.us_locals1"
+ ],
+ "LA | Alexandria | CBS 5 KALB": [
+  "US_LOCALS1",
+  "KALB-DT2.us_locals1"
+ ],
+ "LA | Alexandria | FOX 48 WNTZ": [
+  "US_LOCALS1",
+  "WNTZ-DT.us_locals1"
+ ],
+ "LA | BATON ROUGE | CBS - WAFB": [
+  "US_LOCALS1",
+  "WAFB-DT.us_locals1"
+ ],
  "LA | BATON ROUGE | FOX - WGMB": [
   "US_LOCALS1",
   "WGMB-DT.us_locals1"
+ ],
+ "LA | BATON ROUGE | NBC - WVLA": [
+  "US_LOCALS1",
+  "WVLA-DT.us_locals1"
+ ],
+ "LA | Baton Rouge | ABC 2 WBRZ": [
+  "US_LOCALS1",
+  "WBRZ-DT.us_locals1"
+ ],
+ "LA | LAFAYETTE | CBS - KLFY": [
+  "US_LOCALS1",
+  "KLFY-DT.us_locals1"
  ],
  "LA | LAFAYETTE | FOX - KADN": [
   "US_LOCALS1",
   "KADN-DT.us_locals1"
  ],
+ "LA | LAFAYETTE | NBC - KLAF": [
+  "US_LOCALS1",
+  "KLAF-LD.us_locals1"
+ ],
  "LA | LAKE CHARLES | FOX - KVHP": [
   "US_LOCALS1",
   "KVHP-DT.us_locals1"
+ ],
+ "LA | LAKE CHARLES | NBC - KPLC": [
+  "US_LOCALS1",
+  "KPLC-DT.us_locals1"
+ ],
+ "LA | Lafayette | ABC 3 KATC": [
+  "US_LOCALS1",
+  "KATC-DT.us_locals1"
+ ],
+ "LA | NEW ORLEANS | CBS - WWL": [
+  "US_LOCALS1",
+  "WWL-DT.us_locals1"
  ],
  "LA | NEW ORLEANS | FOX - WVUE": [
   "US_LOCALS1",
   "WVUE-DT.us_locals1"
  ],
+ "LA | NEW ORLEANS | NBC - WDSU": [
+  "US_LOCALS1",
+  "WDSU-DT.us_locals1"
+ ],
+ "LA | New Orleans | ABC 26 WGNO": [
+  "US_LOCALS1",
+  "WGNO-DT.us_locals1"
+ ],
+ "LA | SHREVEPORT | ABC 3 KTBS": [
+  "US_LOCALS1",
+  "KTBS-DT.us_locals1"
+ ],
+ "LA | SHREVEPORT | CBS - KSLA": [
+  "US_LOCALS1",
+  "KSLA-DT.us_locals1"
+ ],
  "LA | SHREVEPORT | FOX - KMSS": [
   "US_LOCALS1",
   "KMSS-DT.us_locals1"
+ ],
+ "LA | SHREVEPORT | NBC - KTAL": [
+  "US_LOCALS1",
+  "KTAL-DT.us_locals1"
  ],
  "LAT |  Galavision East": [
   "US2",
@@ -3330,6 +5602,46 @@
  "LAT-Musica |  MTV FHD (MX)": [
   "MX1",
   "Canal.MTV.(México).mx"
+ ],
+ "LAT| STARZ COMEDY HD": [
+  "US2",
+  "Starz.Comedy.HD.us2"
+ ],
+ "LAT| STARZ EAST HD": [
+  "US2",
+  "Starz.HD.us2"
+ ],
+ "LAT| STARZ EDGE HD": [
+  "US2",
+  "Starz.Edge.HD.us2"
+ ],
+ "LAT| STARZ ENCORE ACTION": [
+  "US2",
+  "Starz.Encore.Action.HD.us2"
+ ],
+ "LAT| STARZ ENCORE BLACK HD": [
+  "US2",
+  "Starz.Encore.Black.us2"
+ ],
+ "LAT| STARZ ENCORE CLASSIC HD": [
+  "US2",
+  "Starz.Encore.Classic.us2"
+ ],
+ "LAT| STARZ ENCORE FAMILY HD": [
+  "US2",
+  "Starz.Encore.Family.SD.us2"
+ ],
+ "LAT| STARZ ENCORE HD": [
+  "US2",
+  "Starz.Encore.HD.us2"
+ ],
+ "LAT| STARZ ENCORE SUSPENSE HD": [
+  "US2",
+  "Starz.Encore.Suspense.us2"
+ ],
+ "LAT| STARZ HD": [
+  "US2",
+  "Starz.HD.us2"
  ],
  "LIFETIME HD": [
   "US2",
@@ -3615,25 +5927,105 @@
   "MX1",
   "Canal.Warner.TV.(México).mx"
  ],
+ "Lima | NBC 8 WLIO": [
+  "US_LOCALS1",
+  "WLIO-DT.us_locals1"
+ ],
+ "MA | BOSTON | CBS - WBZ": [
+  "US_LOCALS1",
+  "WBZ-DT.us_locals1"
+ ],
  "MA | BOSTON | FOX - WFXT": [
   "US_LOCALS1",
   "WFXT-DT.us_locals1"
+ ],
+ "MA | BOSTON | NBC - WBTS": [
+  "US_LOCALS1",
+  "WBTS-CD.us_locals1"
+ ],
+ "MA | Boston | ABC  5 WCVB": [
+  "US_LOCALS1",
+  "WCVB-DT.us_locals1"
+ ],
+ "MA | SPRINGFIELD | CBS - WSHM": [
+  "US_LOCALS1",
+  "WSHM-LD.us_locals1"
  ],
  "MA | SPRINGFIELD | FOX - WGGB": [
   "US_LOCALS1",
   "WGGB-DT.us_locals1"
  ],
+ "MA | SPRINGFIELD | NBC - WWLP": [
+  "US_LOCALS1",
+  "WWLP-DT.us_locals1"
+ ],
+ "MA| BOSTON| UNIVISION 66 WUNI": [
+  "US_LOCALS1",
+  "WUNI-DT.us_locals1"
+ ],
+ "MA| SPRINGFIELD| UNIVISION 43 WHTX-LD": [
+  "US_LOCALS1",
+  "WHTX-LD.us_locals1"
+ ],
+ "MD | BALTIMORE | CBS - WJZ": [
+  "US_LOCALS1",
+  "WJZ-DT.us_locals1"
+ ],
  "MD | BALTIMORE | FOX - WBFF": [
   "US_LOCALS1",
   "WBFF-DT.us_locals1"
+ ],
+ "MD | BALTIMORE | NBC - WBAL": [
+  "US_LOCALS1",
+  "WBAL-DT.us_locals1"
+ ],
+ "MD | Baltimore | ABC WMAR": [
+  "US_LOCALS1",
+  "WMAR-DT.us_locals1"
+ ],
+ "MD | Salisbury | Fox WBOC": [
+  "US_LOCALS1",
+  "WBOC-DT.us_locals1"
+ ],
+ "MD | Salisbury | NBC WRDE": [
+  "US_LOCALS1",
+  "WRDE-LD.us_locals1"
+ ],
+ "MD| Salisbury | ABC 47 WMDT": [
+  "US_LOCALS1",
+  "WMDT-DT.us_locals1"
+ ],
+ "ME | BANGOR | CBS - WABI": [
+  "US_LOCALS1",
+  "WABI-DT.us_locals1"
  ],
  "ME | BANGOR | FOX - WFVX": [
   "US_LOCALS1",
   "WFVX-LD.us_locals1"
  ],
+ "ME | BANGOR | NBC - WLBZ": [
+  "US_LOCALS1",
+  "WLBZ-DT.us_locals1"
+ ],
+ "ME | Bangor | ABC 7 WVII": [
+  "US_LOCALS1",
+  "WVII-DT.us_locals1"
+ ],
+ "ME | PORTLAND | CBS - WGME": [
+  "US_LOCALS1",
+  "WGME-DT.us_locals1"
+ ],
+ "ME | PORTLAND | NBC - WCSH": [
+  "US_LOCALS1",
+  "WCSH-DT.us_locals1"
+ ],
  "ME | PRESQUE ISLE | FOX - WAGM": [
   "US_LOCALS1",
   "WAGM-DT.us_locals1"
+ ],
+ "ME | Presque Isle | NBC WWPI": [
+  "US_LOCALS1",
+  "WWPI-LD.us_locals1"
  ],
  "MEX: A&E": [
   "SV1",
@@ -3643,25 +6035,93 @@
   "MX1",
   "Canal.CNN.en.Español.mx"
  ],
+ "MI | Battle Creek |  ABC 4 WOTV": [
+  "US_LOCALS1",
+  "WOTV-DT.us_locals1"
+ ],
+ "MI | CADILLAC | CBS - WWTV": [
+  "US_LOCALS1",
+  "WWTV-DT.us_locals1"
+ ],
+ "MI | Cadillac | FOX 32 WFQX": [
+  "US_LOCALS1",
+  "WFQX-DT.us_locals1"
+ ],
+ "MI | DETROIT | CBS - WWJ": [
+  "US_LOCALS1",
+  "WWJ-DT.us_locals1"
+ ],
  "MI | DETROIT | FOX - WJBK": [
   "US_LOCALS1",
   "WJBK-DT.us_locals1"
+ ],
+ "MI | DETROIT | NBC - WDIV": [
+  "US_LOCALS1",
+  "WDIV-DT.us_locals1"
+ ],
+ "MI | Detroit | ABC 7 WXYZ": [
+  "US_LOCALS1",
+  "WXYZ-DT.us_locals1"
+ ],
+ "MI | FLINT | USA ABC 12 WJRT": [
+  "US_LOCALS1",
+  "WJRT-DT.us_locals1"
+ ],
+ "MI | FLINT-SAGINAW-BAY CITY | CBS - WNEM": [
+  "US_LOCALS1",
+  "WNEM-DT.us_locals1"
  ],
  "MI | FLINT-SAGINAW-BAY CITY | FOX - WSMH": [
   "US_LOCALS1",
   "WSMH-DT.us_locals1"
  ],
+ "MI | FLINT-SAGINAW-BAY CITY | NBC - WEYI": [
+  "US_LOCALS1",
+  "WEYI-DT.us_locals1"
+ ],
+ "MI | GRAND RAPIDS-KALAMAZOO-BATTLE CREEK | CBS - WWMT": [
+  "US_LOCALS1",
+  "WWMT-DT.us_locals1"
+ ],
  "MI | GRAND RAPIDS-KALAMAZOO-BATTLE CREEK | FOX - WXMI": [
   "US_LOCALS1",
   "WXMI-DT.us_locals1"
+ ],
+ "MI | GRAND RAPIDS-KALAMAZOO-BATTLE CREEK | NBC - WOOD": [
+  "US_LOCALS1",
+  "WOOD-DT.us_locals1"
+ ],
+ "MI | Grand Rapids | ABC 13 WZZM": [
+  "US_LOCALS1",
+  "WZZM-DT.us_locals1"
+ ],
+ "MI | LANSING | CBS - WLNS": [
+  "US_LOCALS1",
+  "WLNS-DT.us_locals1"
  ],
  "MI | LANSING | FOX - WSYM": [
   "US_LOCALS1",
   "WSYM-DT.us_locals1"
  ],
+ "MI | Lansing ABC 53 WLAJ": [
+  "US_LOCALS1",
+  "WLAJ-DT.us_locals1"
+ ],
+ "MI | MARQUETTE | NBC/FOX - WLUC": [
+  "US_LOCALS1",
+  "WLUC-DT.us_locals1"
+ ],
+ "MI | ONONDAGA | NBC - WILX": [
+  "US_LOCALS1",
+  "WILX-DT.us_locals1"
+ ],
  "MI | TUPELO - WLOV": [
   "US_LOCALS1",
   "WLOV-DT.us_locals1"
+ ],
+ "MI | Traverse City | ABC 28 WGTU": [
+  "US_LOCALS1",
+  "WGTU-DT.us_locals1"
  ],
  "MIA | Fox Miami 7": [
   "US_LOCALS1",
@@ -3671,37 +6131,221 @@
   "US2",
   "MLB.Network.HD.us2"
  ],
+ "MN | Austin | ABC 6 KAAL": [
+  "US_LOCALS1",
+  "KAAL-DT.us_locals1"
+ ],
+ "MN | Austin | CBS 3 KIMT": [
+  "US_LOCALS1",
+  "KIMT-DT.us_locals1"
+ ],
+ "MN | Austin | FOX 47 KTTC": [
+  "US_LOCALS1",
+  "KTTC-DT.us_locals1"
+ ],
+ "MN | Austin | NBC KTTC": [
+  "US_LOCALS1",
+  "KTTC-DT.us_locals1"
+ ],
+ "MN | DULUTH-SUPERIOR | NBC - KBJR": [
+  "US_LOCALS1",
+  "KBJR-DT.us_locals1"
+ ],
+ "MN | Duluth | ABC WDIO": [
+  "US_LOCALS1",
+  "WDIO-DT.us_locals1"
+ ],
+ "MN | Duluth | FOX 21 KQDS": [
+  "US_LOCALS1",
+  "KQDS-DT.us_locals1"
+ ],
+ "MN | Duluth | NBC 6 KBJR": [
+  "US_LOCALS1",
+  "KBJR-DT.us_locals1"
+ ],
+ "MN | MINNEAPOLIS-ST. PAUL | CBS - WCCO": [
+  "US_LOCALS1",
+  "WCCO-DT.us_locals1"
+ ],
  "MN | MINNEAPOLIS-ST. PAUL | FOX - KMSP": [
   "US_LOCALS1",
   "KMSP-DT.us_locals1"
+ ],
+ "MN | MINNEAPOLIS-ST. PAUL | NBC - KARE": [
+  "US_LOCALS1",
+  "KARE-DT.us_locals1"
+ ],
+ "MN | Saint Paul | ABC KSTP": [
+  "US_LOCALS1",
+  "KSTP-DT.us_locals1"
+ ],
+ "MN| MINNEAPOLIS-ST. PAUL| UNIVISION 21 WUMN-LD": [
+  "US_LOCALS1",
+  "WUMN-LD.us_locals1"
+ ],
+ "MO | BILLINGS | CBS - KTVQ": [
+  "US_LOCALS1",
+  "KTVQ-DT.us_locals1"
  ],
  "MO | BILLINGS | FOX-KHMT": [
   "US_LOCALS1",
   "KHMT-DT.us_locals1"
  ],
+ "MO | CAPE GIRARDEAU | CBS - KFVS": [
+  "US_LOCALS1",
+  "KFVS-DT.us_locals1"
+ ],
+ "MO | COLUMBIA-JEFFERSON CITY | NBC - KOMU": [
+  "US_LOCALS1",
+  "KOMU-DT.us_locals1"
+ ],
+ "MO | Jefferson City | ABC 17 KMIZ": [
+  "US_LOCALS1",
+  "KMIZ-DT.us_locals1"
+ ],
+ "MO | Jefferson City | CBS 13 KRCG": [
+  "US_LOCALS1",
+  "KRCG-DT.us_locals1"
+ ],
+ "MO | Jefferson City | FOX 22 KQFX": [
+  "US_LOCALS1",
+  "KQFX-LD.us_locals1"
+ ],
+ "MO | KANSAS CITY | CBS - KCTV": [
+  "US_LOCALS1",
+  "KCTV-DT.us_locals1"
+ ],
  "MO | KANSAS CITY | FOX - WDAF": [
   "US_LOCALS1",
   "WDAF-DT.us_locals1"
+ ],
+ "MO | KANSAS CITY | NBC - KSHB": [
+  "US_LOCALS1",
+  "KSHB-DT.us_locals1"
+ ],
+ "MO | Kansas City | ABC KMBC": [
+  "US_LOCALS1",
+  "KMBC-DT.us_locals1"
+ ],
+ "MO | Kirksville | ABC 3 KTVO": [
+  "US_LOCALS1",
+  "KTVO-DT.us_locals1"
+ ],
+ "MO | Kirksville | FOX 15 KYOU": [
+  "US_LOCALS1",
+  "KYOU-DT.us_locals1"
+ ],
+ "MO | Kirksville | NBC 15 KYOU": [
+  "US_LOCALS1",
+  "KYOU-DT.us_locals1"
  ],
  "MO | OSAGE BEACH | FOX - KRBK": [
   "US_LOCALS1",
   "KRBK-DT.us_locals1"
  ],
+ "MO | SPRINGFIELD | ABC 33 KSPR": [
+  "US_LOCALS1",
+  "KSPR-LD.us_locals1"
+ ],
+ "MO | SPRINGFIELD | NBC - KYTV": [
+  "US_LOCALS1",
+  "KYTV-DT.us_locals1"
+ ],
+ "MO | ST. JOSEPH | NBC - KNPG": [
+  "US_LOCALS1",
+  "KNPG-LD.us_locals1"
+ ],
+ "MO | ST. LOUIS | CBS - KMOV": [
+  "US_LOCALS1",
+  "KMOV-DT.us_locals1"
+ ],
  "MO | ST. LOUIS | FOX - KTVI": [
   "US_LOCALS1",
   "KTVI-DT.us_locals1"
+ ],
+ "MO | ST. LOUIS | NBC - KSDK": [
+  "US_LOCALS1",
+  "KSDK-DT.us_locals1"
+ ],
+ "MO | Springfield | CBS KOLR": [
+  "US_LOCALS1",
+  "KOLR-DT.us_locals1"
+ ],
+ "MO | St Louis  | ABC KDNL": [
+  "US_LOCALS1",
+  "KDNL-DT.us_locals1"
  ],
  "MOVIEPLEX": [
   "US2",
   "MoviePlex.HD.us2"
  ],
+ "MO| KANSAS CITY| UNIVISION 14 KUKC-LD": [
+  "US_LOCALS1",
+  "KUKC-LD.us_locals1"
+ ],
+ "MS | CBS 13 (WLOX-DT2) Gulfport/Biloxi": [
+  "US_LOCALS1",
+  "WLOX-DT2.us_locals1"
+ ],
+ "MS | Columbus | CBS WCBI": [
+  "US_LOCALS1",
+  "WCBI-DT.us_locals1"
+ ],
+ "MS | Columbus | Fox WCBI": [
+  "US_LOCALS1",
+  "WCBI-DT.us_locals1"
+ ],
+ "MS | Columbus | NBC WTVA": [
+  "US_LOCALS1",
+  "WTVA-DT.us_locals1"
+ ],
+ "MS | Greenwood | ABC 6 WABG": [
+  "US_LOCALS1",
+  "WABG-DT.us_locals1"
+ ],
+ "MS | Greenwood | CBS WXVT": [
+  "US_LOCALS1",
+  "WXVT-LD.us_locals1"
+ ],
+ "MS | Greenwood | NBC 33 WNBD": [
+  "US_LOCALS1",
+  "WNBD-LD.us_locals1"
+ ],
+ "MS | Gulfport | NBC 25 WXXV": [
+  "US_LOCALS1",
+  "WXXV-DT.us_locals1"
+ ],
+ "MS | JACKSON | CBS - WJTV": [
+  "US_LOCALS1",
+  "WJTV-DT.us_locals1"
+ ],
  "MS | JACKSON | FOX - WDBD": [
   "US_LOCALS1",
   "WDBD-DT.us_locals1"
  ],
+ "MS | JACKSON | NBC - WLBT": [
+  "US_LOCALS1",
+  "WLBT-DT.us_locals1"
+ ],
+ "MS | Jackson | ABC 16 WAPT": [
+  "US_LOCALS1",
+  "WAPT-DT.us_locals1"
+ ],
+ "MS | LAUREL | NBC - WDAM": [
+  "US_LOCALS1",
+  "WDAM-DT.us_locals1"
+ ],
+ "MS | MERIDIAN | CBS - WMDN": [
+  "US_LOCALS1",
+  "WMDN-DT.us_locals1"
+ ],
  "MS | MERIDIAN | FOX/NBC - WGBC": [
   "US_LOCALS1",
   "WGBC-DT.us_locals1"
+ ],
+ "MS | Meridian | ABC 11 WTOK": [
+  "US_LOCALS1",
+  "WTOK-DT.us_locals1"
  ],
  "MSG NETWORK 1 HD": [
   "US2",
@@ -3710,6 +6354,42 @@
  "MSG NETWORK 2 HD": [
   "US2",
   "MSG2.HD.us2"
+ ],
+ "MT | BILLINGS | NBC - KULR": [
+  "US_LOCALS1",
+  "KULR-DT.us_locals1"
+ ],
+ "MT | BUTTE | NBC - KTVM": [
+  "US_LOCALS1",
+  "KTVM-DT.us_locals1"
+ ],
+ "MT | Billings | ABC 6 KSVI": [
+  "US_LOCALS1",
+  "KSVI-DT.us_locals1"
+ ],
+ "MT | GREAT FALLS | NBC - KTGF": [
+  "US_LOCALS1",
+  "KTGF-LD.us_locals1"
+ ],
+ "MT | Great Falls | ABC KFBB": [
+  "US_LOCALS1",
+  "KFBB-DT.us_locals1"
+ ],
+ "MT | Great Falls | CBS 3 KRTV": [
+  "US_LOCALS1",
+  "KRTV-DT.us_locals1"
+ ],
+ "MT | Great Falls | FOX KFBB": [
+  "US_LOCALS1",
+  "KFBB-DT.us_locals1"
+ ],
+ "MT | Helena | NBC KTVH": [
+  "US_LOCALS1",
+  "KTVH-DT.us_locals1"
+ ],
+ "MT | MISSOULA | NBC - KECI": [
+  "US_LOCALS1",
+  "KECI-DT.us_locals1"
  ],
  "MTV HD": [
   "US2",
@@ -3831,25 +6511,161 @@
   "US2",
   "National.Geographic.Wild.HD.us2"
  ],
+ "NC | Asheville | ABC 13 WLOS": [
+  "US_LOCALS1",
+  "WLOS-DT.us_locals1"
+ ],
  "NC | BELMONT | FOX - WJZY": [
   "US_LOCALS1",
   "WJZY-DT.us_locals1"
+ ],
+ "NC | CHARLOTTE | CBS - WBTV": [
+  "US_LOCALS1",
+  "WBTV-DT.us_locals1"
  ],
  "NC | CHARLOTTE | FOX - WJZY": [
   "US_LOCALS1",
   "WJZY-DT.us_locals1"
  ],
+ "NC | CHARLOTTE | NBC - WCNC": [
+  "US_LOCALS1",
+  "WCNC-DT.us_locals1"
+ ],
+ "NC | Charlotte | ABC WSOC": [
+  "US_LOCALS1",
+  "WSOC-DT.us_locals1"
+ ],
+ "NC | GREENSBORO-HIGH POINT-WINSTON SALEM | CBS - WFMY": [
+  "US_LOCALS1",
+  "WFMY-DT.us_locals1"
+ ],
  "NC | GREENSBORO-HIGH POINT-WINSTON SALEM | FOX - WGHP": [
   "US_LOCALS1",
   "WGHP-DT.us_locals1"
+ ],
+ "NC | Goldsboro | CBS WNCN": [
+  "US_LOCALS1",
+  "WNCN-DT.us_locals1"
+ ],
+ "NC | Greensboro | ABC 45 WXLV": [
+  "US_LOCALS1",
+  "WXLV-DT.us_locals1"
+ ],
+ "NC | Greensboro | NBC 12 WXII": [
+  "US_LOCALS1",
+  "WXII-DT.us_locals1"
+ ],
+ "NC | Greenville | CBS WNCT": [
+  "US_LOCALS1",
+  "WNCT-DT.us_locals1"
+ ],
+ "NC | New Bern | ABC 12 WCTI": [
+  "US_LOCALS1",
+  "WCTI-DT.us_locals1"
+ ],
+ "NC | New Bern | FOX 14 WYDO": [
+  "US_LOCALS1",
+  "WYDO-DT.us_locals1"
  ],
  "NC | RALEIGH-DURHAM-FAYETTEVILLE | FOX - WRAZ": [
   "US_LOCALS1",
   "WRAZ-DT.us_locals1"
  ],
+ "NC | RALEIGH-DURHAM-FAYETTEVILLE | NBC - WRAL": [
+  "US_LOCALS1",
+  "WRAL-DT.us_locals1"
+ ],
+ "NC | Raleigh | ABC WTVD": [
+  "US_LOCALS1",
+  "WTVD-DT.us_locals1"
+ ],
+ "NC | WASHINGTON | NBC - WITN": [
+  "US_LOCALS1",
+  "WITN-DT.us_locals1"
+ ],
+ "NC | WILMINGTON | CBS - WWAY": [
+  "US_LOCALS1",
+  "WWAY-DT2.us_locals1"
+ ],
+ "NC | WILMINGTON | NBC - WECT": [
+  "US_LOCALS1",
+  "WECT-DT.us_locals1"
+ ],
+ "NC | Wilmington | FOX WSFX-TV": [
+  "US_LOCALS1",
+  "WSFX-DT.us_locals1"
+ ],
+ "NC| RALEIGH-DURHAM| UNIMÁS 26 WTNC-LD": [
+  "US_LOCALS1",
+  "WTNC-LD.us_locals1"
+ ],
+ "NC| RALEIGH-DURHAM| UNIVISION 40 WUVC-DT": [
+  "US_LOCALS1",
+  "WUVC-DT.us_locals1"
+ ],
+ "ND | BISMARCK | FOX 5 KFYR": [
+  "US_LOCALS1",
+  "KFYR-DT.us_locals1"
+ ],
+ "ND | Bismarck | ABC KFYR-DT2": [
+  "US_LOCALS1",
+  "KFYR-DT2.us_locals1"
+ ],
+ "ND | Bismarck | CBS KXMC": [
+  "US_LOCALS1",
+  "KXMC-DT.us_locals1"
+ ],
  "ND | FARGO | FOX - KVRR": [
   "US_LOCALS1",
   "KVRR-DT.us_locals1"
+ ],
+ "ND | FARGO | NBC - KVLY": [
+  "US_LOCALS1",
+  "KVLY-DT.us_locals1"
+ ],
+ "ND | Fargo | CBS 30 KXJB": [
+  "US_LOCALS1",
+  "KXJB-LD.us_locals1"
+ ],
+ "ND | Minot | ABC 17 KBMY": [
+  "US_LOCALS1",
+  "KBMY-DT.us_locals1"
+ ],
+ "NE | Grand Island | Fox KFXL": [
+  "US_LOCALS1",
+  "KFXL-DT.us_locals1"
+ ],
+ "NE | Kearney | ABC KHGI": [
+  "US_LOCALS1",
+  "KHGI-DT.us_locals1"
+ ],
+ "NE | LINCOLN | CBS - KOLN": [
+  "US_LOCALS1",
+  "KOLN-DT.us_locals1"
+ ],
+ "NE | Lincoln | ABC KLKN": [
+  "US_LOCALS1",
+  "KLKN-DT.us_locals1"
+ ],
+ "NE | North Platte | NBC KNOP": [
+  "US_LOCALS1",
+  "KNOP-DT.us_locals1"
+ ],
+ "NE | OMAHA | CBS - KMTV": [
+  "US_LOCALS1",
+  "KMTV-DT.us_locals1"
+ ],
+ "NE | OMAHA | NBC - WOWT": [
+  "US_LOCALS1",
+  "WOWT-DT.us_locals1"
+ ],
+ "NE | Omaha | FOX KPTM": [
+  "US_LOCALS1",
+  "KPTM-DT.us_locals1"
+ ],
+ "NE | Superior | NBC KSNB": [
+  "US_LOCALS1",
+  "KSNB-DT.us_locals1"
  ],
  "NFL NETWORK HD": [
   "US2",
@@ -3859,13 +6675,37 @@
   "US2",
   "NFL.RedZone.HD.us2"
  ],
+ "NH | Manchester | ABC 9 WMUR": [
+  "US_LOCALS1",
+  "WMUR-DT.us_locals1"
+ ],
  "NHL NETWORK HD": [
   "US2",
   "NHL.Network.HD.us2"
  ],
+ "NM | ALBUQUERQUE-SANTA FE | CBS - KRQE": [
+  "US_LOCALS1",
+  "KRQE-DT.us_locals1"
+ ],
  "NM | ALBUQUERQUE-SANTA FE | FOX - KRQE": [
   "US_LOCALS1",
   "KRQE-DT.us_locals1"
+ ],
+ "NM | ALBUQUERQUE-SANTA FE | NBC - KOB": [
+  "US_LOCALS1",
+  "KOB-DT.us_locals1"
+ ],
+ "NM | Albuquerque | ABC 7 KOAT": [
+  "US_LOCALS1",
+  "KOAT-DT.us_locals1"
+ ],
+ "NM | Albuquerque | FOX 4 KOB": [
+  "US_LOCALS1",
+  "KOB-DT.us_locals1"
+ ],
+ "NM| ALBUQUERQUE-SANTA FE| UNIVISION 14 KLUZ": [
+  "US_LOCALS1",
+  "KLUZ-DT.us_locals1"
  ],
  "NOTICIAS | 24H ESPAÑA HD": [
   "ES1",
@@ -3959,65 +6799,429 @@
   "US_LOCALS1",
   "KVVU-DT.us_locals1"
  ],
+ "NV | LAS VEGAS | CBS - KLAS": [
+  "US_LOCALS1",
+  "KLAS-DT.us_locals1"
+ ],
  "NV | LAS VEGAS | FOX - KVVU": [
   "US_LOCALS1",
   "KVVU-DT.us_locals1"
+ ],
+ "NV | LAS VEGAS | NBC - KSNV": [
+  "US_LOCALS1",
+  "KSNV-DT.us_locals1"
+ ],
+ "NV | Las Vegas | ABC 13 KTNV": [
+  "US_LOCALS1",
+  "KTNV-DT.us_locals1"
+ ],
+ "NV | RENO | CBS - KTVN": [
+  "US_LOCALS1",
+  "KTVN-DT.us_locals1"
+ ],
+ "NV | RENO | NBC - KRNV": [
+  "US_LOCALS1",
+  "KRNV-DT.us_locals1"
+ ],
+ "NV| LAS VEGAS| UNIMÁS 27 KELV-LD": [
+  "US_LOCALS1",
+  "KELV-LD.us_locals1"
+ ],
+ "NV| LAS VEGAS| UNIVISION 15 KINC": [
+  "US_LOCALS1",
+  "KINC-DT.us_locals1"
+ ],
+ "NV| RENO| UNIMÁS 46 KRNS-CD": [
+  "US_LOCALS1",
+  "KRNS-CD.us_locals1"
+ ],
+ "NV| RENO| UNIVISION 27 KREN-TV": [
+  "US_LOCALS1",
+  "KREN-DT.us_locals1"
+ ],
+ "NY | ALBANY | ABC 10  WTEN": [
+  "US_LOCALS1",
+  "WTEN-DT.us_locals1"
+ ],
+ "NY | ALBANY | USA ABC 10  WALB": [
+  "US_LOCALS1",
+  "WALB-DT2.us_locals1"
+ ],
+ "NY | ALBANY-SCHENECTADY-TROY | CBS - WRGB": [
+  "US_LOCALS1",
+  "WRGB-DT.us_locals1"
  ],
  "NY | ALBANY-SCHENECTADY-TROY | FOX - WXXA": [
   "US_LOCALS1",
   "WXXA-DT.us_locals1"
  ],
+ "NY | ALBANY-SCHENECTADY-TROY | NBC - WNYT": [
+  "US_LOCALS1",
+  "WNYT-DT.us_locals1"
+ ],
+ "NY | BINGHAMTON | NBC - WBGH": [
+  "US_LOCALS1",
+  "WBGH-CD.us_locals1"
+ ],
+ "NY | BUFFALO | CBS - WIVB": [
+  "US_LOCALS1",
+  "WIVB-DT.us_locals1"
+ ],
  "NY | BUFFALO | FOX - WUTV": [
   "US_LOCALS1",
   "WUTV-DT.us_locals1"
+ ],
+ "NY | BUFFALO | NBC - WGRZ": [
+  "US_LOCALS1",
+  "WGRZ-DT.us_locals1"
+ ],
+ "NY | Buffalo | ABC 7 WKBW": [
+  "US_LOCALS1",
+  "WKBW-DT.us_locals1"
+ ],
+ "NY | ELMIRA | NBC - WETM": [
+  "US_LOCALS1",
+  "WETM-DT.us_locals1"
+ ],
+ "NY | NEW YORK | ABC - 7 WABC": [
+  "US_LOCALS1",
+  "WABC-DT.us_locals1"
+ ],
+ "NY | NEW YORK | CBS - WCBS": [
+  "US_LOCALS1",
+  "WCBS-DT.us_locals1"
+ ],
+ "NY | NEW YORK | CBS 10/55 - WLNY": [
+  "US_LOCALS1",
+  "WLNY-DT.us_locals1"
  ],
  "NY | NEW YORK | FOX - 5 WNYW": [
   "US_LOCALS1",
   "WNYW-DT.us_locals1"
  ],
+ "NY | NEW YORK | NBC - WNBC": [
+  "US_LOCALS1",
+  "WNBC-DT.us_locals1"
+ ],
+ "NY | New York | ABC UHD WABC": [
+  "US_LOCALS1",
+  "WABC-DT.us_locals1"
+ ],
+ "NY | PLATTSBURGH | NBC - WPTZ": [
+  "US_LOCALS1",
+  "WPTZ-DT.us_locals1"
+ ],
+ "NY | ROCHESTER | CBS - WROC": [
+  "US_LOCALS1",
+  "WROC-DT.us_locals1"
+ ],
  "NY | ROCHESTER | FOX - WUHF": [
   "US_LOCALS1",
   "WUHF-DT.us_locals1"
+ ],
+ "NY | ROCHESTER | NBC - WHEC": [
+  "US_LOCALS1",
+  "WHEC-DT.us_locals1"
+ ],
+ "NY | Rochester | ABC 13 WHAM": [
+  "US_LOCALS1",
+  "WHAM-DT.us_locals1"
+ ],
+ "NY | SYRACUSE | ABC 9 WSYR": [
+  "US_LOCALS1",
+  "WSYR-DT.us_locals1"
+ ],
+ "NY | SYRACUSE | CBS - WTVH": [
+  "US_LOCALS1",
+  "WTVH-DT.us_locals1"
+ ],
+ "NY | SYRACUSE | NBC - WSTM": [
+  "US_LOCALS1",
+  "WSTM-DT.us_locals1"
+ ],
+ "NY | Syracuse | FOX 68 WSYT": [
+  "US_LOCALS1",
+  "WSYT-DT.us_locals1"
+ ],
+ "NY | Utica | ABC 20 WUTR": [
+  "US_LOCALS1",
+  "WUTR-DT.us_locals1"
+ ],
+ "NY | Utica | ABC WUTR": [
+  "US_LOCALS1",
+  "WUTR-DT.us_locals1"
+ ],
+ "NY | Utica | FOX 33 WFXV": [
+  "US_LOCALS1",
+  "WFXV-DT.us_locals1"
+ ],
+ "NY | Utica | NBC WKTV": [
+  "US_LOCALS1",
+  "WKTV-DT.us_locals1"
+ ],
+ "NY | Watertown | NBC 45 WVNC": [
+  "US_LOCALS1",
+  "WVNC-LD.us_locals1"
+ ],
+ "NY| NEW YORK CITY| UNIVISION 41 WXTV": [
+  "US_LOCALS1",
+  "WXTV-DT.us_locals1"
+ ],
+ "NY| NEW YORK| UNIMÁS 68 WFUT-DT": [
+  "US_LOCALS1",
+  "WFUT-DT.us_locals1"
+ ],
+ "New Haven | ABC 8 WTNH": [
+  "US_LOCALS1",
+  "WTNH-DT.us_locals1"
+ ],
+ "OH | Bowling Green | ABC 13 WBKO": [
+  "US_LOCALS1",
+  "WBKO-DT.us_locals1"
+ ],
+ "OH | CINCINNATI | CBS - WKRC": [
+  "US_LOCALS1",
+  "WKRC-DT.us_locals1"
  ],
  "OH | CINCINNATI | FOX - WXIX": [
   "US_LOCALS1",
   "WXIX-DT.us_locals1"
  ],
+ "OH | CINCINNATI | NBC - WLWT": [
+  "US_LOCALS1",
+  "WLWT-DT.us_locals1"
+ ],
+ "OH | CINCINNATI | USA ABC 9 WCPO": [
+  "US_LOCALS1",
+  "WCPO-DT.us_locals1"
+ ],
+ "OH | CLEVELAND | CBS - WOIO": [
+  "US_LOCALS1",
+  "WOIO-DT.us_locals1"
+ ],
  "OH | CLEVELAND | FOX - WJW": [
   "US_LOCALS1",
   "WJW-DT.us_locals1"
+ ],
+ "OH | CLEVELAND | NBC - WKYC": [
+  "US_LOCALS1",
+  "WKYC-DT.us_locals1"
+ ],
+ "OH | COLUMBUS | CBS - WBNS": [
+  "US_LOCALS1",
+  "WBNS-DT.us_locals1"
+ ],
+ "OH | COLUMBUS | NBC - WCMH": [
+  "US_LOCALS1",
+  "WCMH-DT.us_locals1"
+ ],
+ "OH | Cleveland | ABC 5 WEWS": [
+  "US_LOCALS1",
+  "WEWS-DT.us_locals1"
+ ],
+ "OH | Columbus | ABC 6 WSYX": [
+  "US_LOCALS1",
+  "WSYX-DT.us_locals1"
+ ],
+ "OH | Columbus | FOX WTTE": [
+  "US_LOCALS1",
+  "WTTE-DT.us_locals1"
+ ],
+ "OH | DAYTON | CBS - WHIO": [
+  "US_LOCALS1",
+  "WHIO-DT.us_locals1"
+ ],
+ "OH | DAYTON | NBC - WDTN": [
+  "US_LOCALS1",
+  "WDTN-DT.us_locals1"
+ ],
+ "OH | DAYTON | USA ABC22 WKEF": [
+  "US_LOCALS1",
+  "WKEF-DT.us_locals1"
+ ],
+ "OH | Dayton | FOX WRGT": [
+  "US_LOCALS1",
+  "WRGT-DT.us_locals1"
+ ],
+ "OH | STEUBENVILLE | NBC - WTOV": [
+  "US_LOCALS1",
+  "WTOV-DT.us_locals1"
+ ],
+ "OH | TOLEDO | CBS - WTOL": [
+  "US_LOCALS1",
+  "WTOL-DT.us_locals1"
  ],
  "OH | TOLEDO | FOX - WUPW": [
   "US_LOCALS1",
   "WUPW-DT.us_locals1"
  ],
+ "OH | TOLEDO | NBC - WNWO": [
+  "US_LOCALS1",
+  "WNWO-DT.us_locals1"
+ ],
  "OH | YOUNGSTOWN | FOX - WYFX": [
   "US_LOCALS1",
   "WYFX-LD.us_locals1"
+ ],
+ "OH | YOUNGSTOWN | NBC - WFMJ": [
+  "US_LOCALS1",
+  "WFMJ-DT.us_locals1"
+ ],
+ "OH | Youngstown | CBS WKBN": [
+  "US_LOCALS1",
+  "WKBN-DT.us_locals1"
+ ],
+ "OH | Zanesville | NBC WHIZ": [
+  "US_LOCALS1",
+  "WHIZ-DT.us_locals1"
+ ],
+ "OH| CLEVELAND| UNIMÁS 61.2 WQHS-DT": [
+  "US_LOCALS1",
+  "WQHS-DT.us_locals1"
+ ],
+ "OH| CLEVELAND| UNIVISION 61 (WQHS-DT)": [
+  "US_LOCALS1",
+  "WQHS-DT.us_locals1"
+ ],
+ "OK | Ada | NBC KTEN": [
+  "US_LOCALS1",
+  "KTEN-DT.us_locals1"
+ ],
+ "OK | Lawton | ABC KSWO": [
+  "US_LOCALS1",
+  "KSWO-DT.us_locals1"
+ ],
+ "OK | OKLAHOMA CITY | CBS - KWTV": [
+  "US_LOCALS1",
+  "KWTV-DT.us_locals1"
  ],
  "OK | OKLAHOMA CITY | FOX - KOKH": [
   "US_LOCALS1",
   "KOKH-DT.us_locals1"
  ],
+ "OK | OKLAHOMA CITY | NBC - KFOR": [
+  "US_LOCALS1",
+  "KFOR-DT.us_locals1"
+ ],
+ "OK | Oklahoma City | ABC 5 KOCO": [
+  "US_LOCALS1",
+  "KOCO-DT.us_locals1"
+ ],
+ "OK | TULSA | CBS - KOTV": [
+  "US_LOCALS1",
+  "KOTV-DT.us_locals1"
+ ],
  "OK | TULSA | FOX - KOKI": [
   "US_LOCALS1",
   "KOKI-DT.us_locals1"
+ ],
+ "OK | TULSA | NBC - KJRH": [
+  "US_LOCALS1",
+  "KJRH-DT.us_locals1"
+ ],
+ "OK | Tulsa | ABC 8 KTUL": [
+  "US_LOCALS1",
+  "KTUL-DT.us_locals1"
+ ],
+ "OK| OKLAHOMA CITY| UNIMÁS 36.2 KUOK": [
+  "US_LOCALS1",
+  "KUOK-DT.us_locals1"
+ ],
+ "OK| OKLAHOMA CITY| UNIVISION 36 KUOK-CD": [
+  "US_LOCALS1",
+  "KUOK-CD.us_locals1"
+ ],
+ "OK| TULSA| UNIMÁS 25.2 KUTU-CD": [
+  "US_LOCALS1",
+  "KUTU-CD.us_locals1"
+ ],
+ "OR | BEND | NBC - KTVZ": [
+  "US_LOCALS1",
+  "KTVZ-DT.us_locals1"
+ ],
+ "OR | Bend | ABC KOHD": [
+  "US_LOCALS1",
+  "KOHD-DT.us_locals1"
+ ],
+ "OR | Bend | CBS 7 KBNZ": [
+  "US_LOCALS1",
+  "KBNZ-LD.us_locals1"
+ ],
+ "OR | Bend | FOX 39 KFXO": [
+  "US_LOCALS1",
+  "KFXO-CD.us_locals1"
+ ],
+ "OR | EUGENE | CBS - KVAL": [
+  "US_LOCALS1",
+  "KVAL-DT.us_locals1"
  ],
  "OR | EUGENE | FOX - KLSR": [
   "US_LOCALS1",
   "KLSR-DT.us_locals1"
  ],
+ "OR | EUGENE | NBC - KMTR": [
+  "US_LOCALS1",
+  "KMTR-DT.us_locals1"
+ ],
+ "OR | Eugene | ABC 9 KEZI": [
+  "US_LOCALS1",
+  "KEZI-DT.us_locals1"
+ ],
  "OR | MEDFORD | FOX - KMVU": [
   "US_LOCALS1",
   "KMVU-DT.us_locals1"
+ ],
+ "OR | MEDFORD | NBC - KOBI": [
+  "US_LOCALS1",
+  "KOBI-DT.us_locals1"
  ],
  "OR | PORTLAND | FOX - KPTV": [
   "US_LOCALS1",
   "KPTV-DT.us_locals1"
  ],
+ "OR | PORTLAND | NBC - KGW": [
+  "US_LOCALS1",
+  "KGW-DT.us_locals1"
+ ],
+ "OR | Portland | CBS KOIN": [
+  "US_LOCALS1",
+  "KOIN-DT.us_locals1"
+ ],
+ "Ohio | Toledo | ABC 13 WTVG": [
+  "US_LOCALS1",
+  "WTVG-DT.us_locals1"
+ ],
+ "PA | ALTOONA | CBS - WTAJ": [
+  "US_LOCALS1",
+  "WTAJ-DT.us_locals1"
+ ],
+ "PA | ERIE | ABC 24 WJET": [
+  "US_LOCALS1",
+  "WJET-DT.us_locals1"
+ ],
+ "PA | ERIE | CBS - WSEE": [
+  "US_LOCALS1",
+  "WSEE-DT.us_locals1"
+ ],
  "PA | ERIE | FOX - WFXP": [
   "US_LOCALS1",
   "WFXP-DT.us_locals1"
+ ],
+ "PA | ERIE | NBC - WICU": [
+  "US_LOCALS1",
+  "WICU-DT.us_locals1"
+ ],
+ "PA | HARRISBURG-LANCASTER-LEBANON-YORK | CBS - WHP": [
+  "US_LOCALS1",
+  "WHP-DT.us_locals1"
+ ],
+ "PA | HARRISBURG-LANCASTER-LEBANON-YORK | NBC - WGAL": [
+  "US_LOCALS1",
+  "WGAL-DT.us_locals1"
+ ],
+ "PA | Harrisburg | ABC 27 WHTM": [
+  "US_LOCALS1",
+  "WHTM-DT.us_locals1"
  ],
  "PA | Harrisburg | FOX - WPMT": [
   "US_LOCALS1",
@@ -4027,9 +7231,57 @@
   "US_LOCALS1",
   "WWCP-DT.us_locals1"
  ],
+ "PA | JOHNSTOWN | NBC - WJAC": [
+  "US_LOCALS1",
+  "WJAC-DT.us_locals1"
+ ],
+ "PA | Joplin-Pittsburg | NBC KSNF": [
+  "US_LOCALS1",
+  "KSNF-DT.us_locals1"
+ ],
+ "PA | PHILADELPHIA | CBS - KYW": [
+  "US_LOCALS1",
+  "KYW-DT.us_locals1"
+ ],
  "PA | PHILADELPHIA | FOX - WTXF": [
   "US_LOCALS1",
   "WTXF-DT.us_locals1"
+ ],
+ "PA | PHILADELPHIA | NBC - WCAU": [
+  "US_LOCALS1",
+  "WCAU-DT.us_locals1"
+ ],
+ "PA | PITTSBURGH | CBS - KDKA": [
+  "US_LOCALS1",
+  "KDKA-DT.us_locals1"
+ ],
+ "PA | PITTSBURGH | NBC - WPXI": [
+  "US_LOCALS1",
+  "WPXI-DT.us_locals1"
+ ],
+ "PA | Philadelphia | ABC WPVI": [
+  "US_LOCALS1",
+  "WPVI-DT.us_locals1"
+ ],
+ "PA | Pittsburgh | FOX WPGH": [
+  "US_LOCALS1",
+  "WPGH-DT.us_locals1"
+ ],
+ "PA | Scranton | ABC 16 WNEP": [
+  "US_LOCALS1",
+  "WNEP-DT.us_locals1"
+ ],
+ "PA | WILKES BARRE-SCRANTON | CBS - WYOU": [
+  "US_LOCALS1",
+  "WYOU-DT.us_locals1"
+ ],
+ "PA | WILKES-BARRE | NBC - WBRE": [
+  "US_LOCALS1",
+  "WBRE-DT.us_locals1"
+ ],
+ "PA | Wilkes-Barre | FOX WOLF": [
+  "US_LOCALS1",
+  "WOLF-DT.us_locals1"
  ],
  "PAC 12 NETWORK HD": [
   "CA2",
@@ -4039,6 +7291,18 @@
   "US2",
   "Paramount.Network.HD.us2"
  ],
+ "PA| PHILADELPHIA| UNIMÁS 28 WFPA-CD": [
+  "US_LOCALS1",
+  "WFPA-CD.us_locals1"
+ ],
+ "PA| PHILADELPHIA| UNIVISION 65 WUVP": [
+  "US_LOCALS1",
+  "WUVP-DT.us_locals1"
+ ],
+ "Panama City FOX 28 WPGX": [
+  "US_LOCALS1",
+  "WPGX-DT.us_locals1"
+ ],
  "Pasiones HD": [
   "CO1",
   "PASIONES.co"
@@ -4047,25 +7311,93 @@
   "US2",
   "RFD.TV.HD.us2"
  ],
+ "RI |  Providence | NBC - WYCN": [
+  "US_LOCALS1",
+  "WYCN-LD.us_locals1"
+ ],
+ "RI | PROVIDENCE | CBS - WPRI": [
+  "US_LOCALS1",
+  "WPRI-DT.us_locals1"
+ ],
  "RI | PROVIDENCE | FOX - WNAC": [
   "US_LOCALS1",
   "WNAC-DT.us_locals1"
+ ],
+ "RI | PROVIDENCE | NBC - WJAR": [
+  "US_LOCALS1",
+  "WJAR-DT.us_locals1"
+ ],
+ "RI | Providence |  ABC 6 WLNE": [
+  "US_LOCALS1",
+  "WLNE-DT.us_locals1"
  ],
  "SC | ASHEVILLE-GREENVILLE-SPARTANBURG | FOX - WHNS": [
   "US_LOCALS1",
   "WHNS-DT.us_locals1"
  ],
+ "SC | ASHEVILLE-GREENVILLE-SPARTANBURG | NBC - WYFF": [
+  "US_LOCALS1",
+  "WYFF-DT.us_locals1"
+ ],
+ "SC | CHARLESTON | ABC 4 WCIV": [
+  "US_LOCALS1",
+  "WCIV-DT.us_locals1"
+ ],
+ "SC | CHARLESTON | CBS - WCSC": [
+  "US_LOCALS1",
+  "WCSC-DT.us_locals1"
+ ],
  "SC | CHARLESTON | FOX - WTAT": [
   "US_LOCALS1",
   "WTAT-DT.us_locals1"
+ ],
+ "SC | CHARLESTON | NBC - WCBD": [
+  "US_LOCALS1",
+  "WCBD-DT.us_locals1"
+ ],
+ "SC | COLUMBIA | CBS - WLTX": [
+  "US_LOCALS1",
+  "WLTX-DT.us_locals1"
  ],
  "SC | COLUMBIA | FOX - WACH": [
   "US_LOCALS1",
   "WACH-DT.us_locals1"
  ],
+ "SC | COLUMBIA | NBC - WIS": [
+  "US_LOCALS1",
+  "WIS-DT.us_locals1"
+ ],
+ "SC | COLUMBIA | USA ABC 25 WOLO": [
+  "US_LOCALS1",
+  "WOLO-DT.us_locals1"
+ ],
+ "SC | Charleston | ABC 8 WCHS": [
+  "US_LOCALS1",
+  "WCHS-DT.us_locals1"
+ ],
+ "SC | FLORENCE | ABC 15 WPDE": [
+  "US_LOCALS1",
+  "WPDE-DT.us_locals1"
+ ],
+ "SC | Greenville | ABC 13 WLOS": [
+  "US_LOCALS1",
+  "WLOS-DT.us_locals1"
+ ],
+ "SC | MYRTLE BEACH-FLORENCE | CBS - WBTW": [
+  "US_LOCALS1",
+  "WBTW-DT.us_locals1"
+ ],
  "SC | MYRTLE BEACH-FLORENCE | FOX - WFXB": [
   "US_LOCALS1",
   "WFXB-DT.us_locals1"
+ ],
+ "SC | MYRTLE BEACH-FLORENCE | NBC - WMBF": [
+  "US_LOCALS1",
+  "WMBF-DT.us_locals1"
+ ],
+ "SC | Spartanburg | CBS WSPA": [
+  "US_LOCALS1",
+  "WSPA-DT.us_locals1"
  ],
  "SD | Fox Sports 1 MX": [
   "IPTVORG",
@@ -4083,9 +7415,21 @@
   "IPTVORG",
   "FoxSports3.MX"
  ],
+ "SD | RAPID CITY | NBC - KNBN": [
+  "US_LOCALS1",
+  "KNBN-DT.us_locals1"
+ ],
+ "SD | SIOUX FALLS | CBS - KELO": [
+  "US_LOCALS1",
+  "KELO-DT.us_locals1"
+ ],
  "SD | SIOUX FALLS | FOX - KTTW": [
   "US_LOCALS1",
   "KTTW-DT.us_locals1"
+ ],
+ "SD | SIOUX FALLS | NBC - KDLT": [
+  "US_LOCALS1",
+  "KDLT-DT.us_locals1"
  ],
  "SHOWTIME WEST": [
   "US2",
@@ -4411,25 +7755,97 @@
   "US2",
   "TLC.HD.(US).us2"
  ],
+ "TN | CHATTANOOGA | ABC 9 WTVC": [
+  "US_LOCALS1",
+  "WTVC-DT.us_locals1"
+ ],
+ "TN | CHATTANOOGA | CBS - WDEF": [
+  "US_LOCALS1",
+  "WDEF-DT.us_locals1"
+ ],
+ "TN | CHATTANOOGA | NBC - WRCB": [
+  "US_LOCALS1",
+  "WRCB-DT.us_locals1"
+ ],
+ "TN | Chattanooga | FOX WTVC": [
+  "US_LOCALS1",
+  "WTVC-DT.us_locals1"
+ ],
+ "TN | JACKSON | NBC - WNBJ": [
+  "US_LOCALS1",
+  "WNBJ-LD.us_locals1"
+ ],
+ "TN | KNOXVILLE | CBS - WVLT": [
+  "US_LOCALS1",
+  "WVLT-DT.us_locals1"
+ ],
  "TN | KNOXVILLE | FOX - WTNZ": [
   "US_LOCALS1",
   "WTNZ-DT.us_locals1"
+ ],
+ "TN | KNOXVILLE | NBC - WBIR": [
+  "US_LOCALS1",
+  "WBIR-DT.us_locals1"
+ ],
+ "TN | Knoxville | WATE-TV": [
+  "US_LOCALS1",
+  "WATE-DT.us_locals1"
+ ],
+ "TN | MEMPHIS | CBS - WREG": [
+  "US_LOCALS1",
+  "WREG-DT.us_locals1"
  ],
  "TN | MEMPHIS | FOX - WHBQ": [
   "US_LOCALS1",
   "WHBQ-DT.us_locals1"
  ],
+ "TN | MEMPHIS | NBC - WMC": [
+  "US_LOCALS1",
+  "WMC-DT.us_locals1"
+ ],
+ "TN | Memphis | ABC 24  WATN": [
+  "US_LOCALS1",
+  "WATN-DT.us_locals1"
+ ],
+ "TN | Memphis | ABC 24 WATN": [
+  "US_LOCALS1",
+  "WATN-DT.us_locals1"
+ ],
+ "TN | NASHVILLE | CBS - WTVF": [
+  "US_LOCALS1",
+  "WTVF-DT.us_locals1"
+ ],
  "TN | NASHVILLE | FOX - WZTV": [
   "US_LOCALS1",
   "WZTV-DT.us_locals1"
+ ],
+ "TN | NASHVILLE | NBC - WSMV": [
+  "US_LOCALS1",
+  "WSMV-DT.us_locals1"
+ ],
+ "TN | Nashville | ABC WKRN": [
+  "US_LOCALS1",
+  "WKRN-DT.us_locals1"
+ ],
+ "TN-VA | TRI-CITIES | CBS - WJHL": [
+  "US_LOCALS1",
+  "WJHL-DT.us_locals1"
  ],
  "TN-VA | TRI-CITIES | FOX - WEMT": [
   "US_LOCALS1",
   "WEMT-DT.us_locals1"
  ],
+ "TN-VA | TRI-CITIES | NBC - WCYB": [
+  "US_LOCALS1",
+  "WCYB-DT.us_locals1"
+ ],
  "TNT HD": [
   "US2",
   "TNT.HD.us2"
+ ],
+ "TN| NASHVILLE| UNIMÁS 42.2 WLLC-LD": [
+  "US_LOCALS1",
+  "WLLC-LD.us_locals1"
  ],
  "TRU TV": [
   "US2",
@@ -4443,61 +7859,393 @@
   "US2",
   "TUDN.us2"
  ],
+ "TV| STARZ CINEMA RAW": [
+  "US2",
+  "Starz.Cinema.HD.us2"
+ ],
+ "TV| STARZ COMEDY RAW": [
+  "US2",
+  "Starz.Comedy.HD.us2"
+ ],
+ "TV| STARZ EAST RAW": [
+  "US2",
+  "Starz.HD.us2"
+ ],
+ "TV| STARZ EDGE RAW": [
+  "US2",
+  "Starz.Edge.HD.us2"
+ ],
+ "TV| STARZ ENCORE ACTION RAW": [
+  "US2",
+  "Starz.Encore.Action.HD.us2"
+ ],
+ "TV| STARZ ENCORE BLACK RAW": [
+  "US2",
+  "Starz.Encore.Black.us2"
+ ],
+ "TV| STARZ ENCORE CLASSIC RAW": [
+  "US2",
+  "Starz.Encore.Classic.us2"
+ ],
+ "TV| STARZ ENCORE FAMILY RAW": [
+  "US2",
+  "Starz.Encore.Family.SD.us2"
+ ],
+ "TV| STARZ ENCORE RAW": [
+  "US2",
+  "Starz.Encore.HD.us2"
+ ],
+ "TV| STARZ ENCORE SUSPENSE RAW": [
+  "US2",
+  "Starz.Encore.Suspense.us2"
+ ],
+ "TV| STARZ ENCORE WESTERNS RAW": [
+  "US2",
+  "Starz.Encore.Westerns.SD.us2"
+ ],
+ "TV| STARZ IN BLACK RAW": [
+  "US2",
+  "Starz.in.Black.HD.us2"
+ ],
  "TX | ABILENE-SWEETWATER | FOX - KXVA": [
   "US_LOCALS1",
   "KXVA-DT.us_locals1"
+ ],
+ "TX | ABILENE-SWEETWATER | NBC - KRBC": [
+  "US_LOCALS1",
+  "KRBC-DT.us_locals1"
  ],
  "TX | AMARILLO | FOX - KCIT": [
   "US_LOCALS1",
   "KCIT-DT.us_locals1"
  ],
+ "TX | AMARILLO | NBC - KAMR": [
+  "US_LOCALS1",
+  "KAMR-DT.us_locals1"
+ ],
+ "TX | AUSTIN | CBS - KEYE": [
+  "US_LOCALS1",
+  "KEYE-DT.us_locals1"
+ ],
  "TX | AUSTIN | FOX - KTBC": [
   "US_LOCALS1",
   "KTBC-DT.us_locals1"
+ ],
+ "TX | AUSTIN | NBC - KXAN": [
+  "US_LOCALS1",
+  "KXAN-DT.us_locals1"
+ ],
+ "TX | Austin | ABC  KVUE": [
+  "US_LOCALS1",
+  "KVUE-DT.us_locals1"
+ ],
+ "TX | BEAUMONT-PORT ARTHUR | CBS - KFDM": [
+  "US_LOCALS1",
+  "KFDM-DT.us_locals1"
+ ],
+ "TX | Beaumont | ABC 12 KBMT": [
+  "US_LOCALS1",
+  "KBMT-DT.us_locals1"
+ ],
+ "TX | Beaumont | NBC KBMT": [
+  "US_LOCALS1",
+  "KBMT-DT2.us_locals1"
+ ],
+ "TX | Bryan | ABC 25 KXXV": [
+  "US_LOCALS1",
+  "KXXV-DT.us_locals1"
+ ],
+ "TX | Bryan | CBS 3 KBTX": [
+  "US_LOCALS1",
+  "KBTX-DT.us_locals1"
+ ],
+ "TX | Bryan | CBS KWTX": [
+  "US_LOCALS1",
+  "KWTX-DT.us_locals1"
+ ],
+ "TX | Bryan | FOX 44 KWKT": [
+  "US_LOCALS1",
+  "KWKT-DT.us_locals1"
+ ],
+ "TX | Bryan | NBC 23 KAGS": [
+  "US_LOCALS1",
+  "KAGS-LD.us_locals1"
+ ],
+ "TX | CORPUS CHRISTI | CBS - KZTV": [
+  "US_LOCALS1",
+  "KZTV-DT.us_locals1"
  ],
  "TX | CORPUS CHRISTI | FOX - KSCC": [
   "US_LOCALS1",
   "KSCC-DT.us_locals1"
  ],
+ "TX | CORPUS CHRISTI | NBC - KRIS": [
+  "US_LOCALS1",
+  "KRIS-DT.us_locals1"
+ ],
+ "TX | DALLAS-FORT WORTH | CBS - KTVT": [
+  "US_LOCALS1",
+  "KTVT-DT.us_locals1"
+ ],
  "TX | DALLAS-FORT WORTH | FOX - KDFW": [
   "US_LOCALS1",
   "KDFW-DT.us_locals1"
+ ],
+ "TX | DALLAS-FORT WORTH | NBC - KXAS": [
+  "US_LOCALS1",
+  "KXAS-DT.us_locals1"
+ ],
+ "TX | EL PASO | CBS - KDBC": [
+  "US_LOCALS1",
+  "KDBC-DT.us_locals1"
  ],
  "TX | EL PASO | FOX - KFOX": [
   "US_LOCALS1",
   "KFOX-DT.us_locals1"
  ],
+ "TX | EL PASO | NBC - KTSM": [
+  "US_LOCALS1",
+  "KTSM-DT.us_locals1"
+ ],
+ "TX | EL PASO | USA ABC 7 KVIA": [
+  "US_LOCALS1",
+  "KVIA-DT.us_locals1"
+ ],
+ "TX | Fort Worth | CBS KTXA": [
+  "US_LOCALS1",
+  "KTXA-DT.us_locals1"
+ ],
+ "TX | HARLINGEN-WESLACO-BROWNSVILLE | CBS - KGBT": [
+  "US_LOCALS1",
+  "KGBT-DT.us_locals1"
+ ],
  "TX | HARLINGEN-WESLACO-BROWNSVILLE | FOX - KFXV": [
   "US_LOCALS1",
   "KFXV-DT.us_locals1"
+ ],
+ "TX | HARLINGEN-WESLACO-BROWNSVILLE | NBC - KVEO": [
+  "US_LOCALS1",
+  "KVEO-DT.us_locals1"
+ ],
+ "TX | HOUSTON | CBS - KHOU": [
+  "US_LOCALS1",
+  "KHOU-DT.us_locals1"
  ],
  "TX | HOUSTON | FOX - KRIV": [
   "US_LOCALS1",
   "KRIV-DT.us_locals1"
  ],
+ "TX | HOUSTON | NBC - KPRC": [
+  "US_LOCALS1",
+  "KPRC-DT.us_locals1"
+ ],
+ "TX | Houston | ABC 13 KTRK": [
+  "US_LOCALS1",
+  "KTRK-DT.us_locals1"
+ ],
+ "TX | Houston | ABC KTRK": [
+  "US_LOCALS1",
+  "KTRK-DT.us_locals1"
+ ],
+ "TX | LAREDO | NBC - KGNS": [
+  "US_LOCALS1",
+  "KGNS-DT.us_locals1"
+ ],
+ "TX | LUBBOCK | CBS - KLBK": [
+  "US_LOCALS1",
+  "KLBK-DT.us_locals1"
+ ],
  "TX | LUBBOCK | FOX - KJTV": [
   "US_LOCALS1",
   "KJTV-DT.us_locals1"
+ ],
+ "TX | LUBBOCK | NBC - KCBD": [
+  "US_LOCALS1",
+  "KCBD-DT.us_locals1"
+ ],
+ "TX | Lubbock | ABC 28 KAMC": [
+  "US_LOCALS1",
+  "KAMC-DT.us_locals1"
+ ],
+ "TX | Midland | ABC 2 KMID": [
+  "US_LOCALS1",
+  "KMID-DT.us_locals1"
+ ],
+ "TX | Midland | FOX 24 KPEJ": [
+  "US_LOCALS1",
+  "KPEJ-DT.us_locals1"
+ ],
+ "TX | ODESSA-MIDLAND | CBS - KOSA": [
+  "US_LOCALS1",
+  "KOSA-DT.us_locals1"
+ ],
+ "TX | ODESSA-MIDLAND | NBC - KWES": [
+  "US_LOCALS1",
+  "KWES-DT.us_locals1"
  ],
  "TX | SAN ANGELO | FOX - KIDY": [
   "US_LOCALS1",
   "KIDY-DT.us_locals1"
  ],
+ "TX | SAN ANGELO | NBC - KSAN": [
+  "US_LOCALS1",
+  "KSAN-DT.us_locals1"
+ ],
+ "TX | SAN ANTONIO | CBS - KENS": [
+  "US_LOCALS1",
+  "KENS-DT.us_locals1"
+ ],
  "TX | SAN ANTONIO | FOX - KABB": [
   "US_LOCALS1",
   "KABB-DT.us_locals1"
+ ],
+ "TX | SAN ANTONIO | NBC - WOAI": [
+  "US_LOCALS1",
+  "WOAI-DT.us_locals1"
+ ],
+ "TX | San Angelo | ABC 12 KTXE": [
+  "US_LOCALS1",
+  "KTXE-LD.us_locals1"
+ ],
+ "TX | San Angelo | CBS KLST": [
+  "US_LOCALS1",
+  "KLST-DT.us_locals1"
+ ],
+ "TX | Sherman | CBS - KXII": [
+  "US_LOCALS1",
+  "KXII-DT.us_locals1"
+ ],
+ "TX | Sweetwater | ABC 12 KTXS": [
+  "US_LOCALS1",
+  "KTXS-DT.us_locals1"
+ ],
+ "TX | Sweetwater | CBS 32 KTAB": [
+  "US_LOCALS1",
+  "KTAB-DT.us_locals1"
+ ],
+ "TX | TYLER-LONGVIEW | CBS - KYTX": [
+  "US_LOCALS1",
+  "KYTX-DT.us_locals1"
  ],
  "TX | TYLER-LONGVIEW | FOX - KFXK": [
   "US_LOCALS1",
   "KFXK-DT.us_locals1"
  ],
+ "TX | TYLER-LONGVIEW | NBC - KETK": [
+  "US_LOCALS1",
+  "KETK-DT.us_locals1"
+ ],
+ "TX | Temple | NBC KCEN": [
+  "US_LOCALS1",
+  "KCEN-DT.us_locals1"
+ ],
+ "TX | VICTORIA | NBC - KMOL": [
+  "US_LOCALS1",
+  "KMOL-LD.us_locals1"
+ ],
+ "TX | Victoria | ABC 25 KAVU": [
+  "US_LOCALS1",
+  "KAVU-DT.us_locals1"
+ ],
+ "TX | Victoria | FOX 19 KVCT": [
+  "US_LOCALS1",
+  "KVCT-DT.us_locals1"
+ ],
+ "TX | WACO-TEMPLE-BRYAN | CBS - KWTX": [
+  "US_LOCALS1",
+  "KWTX-DT.us_locals1"
+ ],
  "TX | WACO-TEMPLE-BRYAN | FOX - KWKT": [
   "US_LOCALS1",
   "KWKT-DT.us_locals1"
  ],
+ "TX | Wichita Falls | CBS 6 KAUZ": [
+  "US_LOCALS1",
+  "KAUZ-DT.us_locals1"
+ ],
+ "TX | Wichita Falls | FOX 18 KJTL": [
+  "US_LOCALS1",
+  "KJTL-DT.us_locals1"
+ ],
+ "TX | Wichita Falls | NBC 3 KFDX": [
+  "US_LOCALS1",
+  "KFDX-DT.us_locals1"
+ ],
+ "TX| AUSTIN| UNIMÁS 31 KTFO-CD": [
+  "US_LOCALS1",
+  "KTFO-CD.us_locals1"
+ ],
+ "TX| AUSTIN| UNIVISION 62 KAKW-DT": [
+  "US_LOCALS1",
+  "KAKW-DT.us_locals1"
+ ],
+ "TX| CORPUS CHRISTI| UNIMÁS 41 KCRP-CD": [
+  "US_LOCALS1",
+  "KCRP-CD.us_locals1"
+ ],
+ "TX| CORPUS CHRISTI| UNIVISION 28 KORO": [
+  "US_LOCALS1",
+  "KORO-DT.us_locals1"
+ ],
+ "TX| DALLAS-FORT WORTH| UNIMÁS 49 KSTR-DT": [
+  "US_LOCALS1",
+  "KSTR-DT.us_locals1"
+ ],
+ "TX| DALLAS-FORT WORTH| UNIVISION 23 KUVN-DT": [
+  "US_LOCALS1",
+  "KUVN-DT.us_locals1"
+ ],
+ "TX| EL PASO| UNIMÁS 65 KTFN": [
+  "US_LOCALS1",
+  "KTFN-DT.us_locals1"
+ ],
+ "TX| EL PASO| UNIVISION KINT": [
+  "US_LOCALS1",
+  "KINT-DT.us_locals1"
+ ],
+ "TX| HOUSTON| UNIMÁS 67 KFTH-DT": [
+  "US_LOCALS1",
+  "KFTH-DT.us_locals1"
+ ],
+ "TX| HOUSTON| UNIVISION 45 KXLN": [
+  "US_LOCALS1",
+  "KXLN-DT.us_locals1"
+ ],
+ "TX| LAREDO| UNIMÁS 39 KETF-CD": [
+  "US_LOCALS1",
+  "KETF-CD.us_locals1"
+ ],
+ "TX| LAREDO| UNIVISION 27 KLDO-TV": [
+  "US_LOCALS1",
+  "KLDO-DT.us_locals1"
+ ],
+ "TX| MCALLEN-BROWNSVILLE| UNIMÁS 32 KTFV-CD": [
+  "US_LOCALS1",
+  "KTFV-CD.us_locals1"
+ ],
+ "TX| MCALLEN-HARLINGEN| UNIVISION 48 KNVO": [
+  "US_LOCALS1",
+  "KNVO-DT.us_locals1"
+ ],
+ "TX| MIDLAND-ODESSA| UNIVISION 18 KUPB": [
+  "US_LOCALS1",
+  "KUPB-DT.us_locals1"
+ ],
+ "TX| SAN ANTONIO| UNIMÁS 17 KNIC-DT": [
+  "US_LOCALS1",
+  "KNIC-DT.us_locals1"
+ ],
+ "TX| SAN ANTONIO| UNIVISION 41 KWEX-DT": [
+  "US_LOCALS1",
+  "KWEX-DT.us_locals1"
+ ],
  "Tnt HD": [
   "MX1",
   "Canal.TNT.(México).mx"
+ ],
+ "Traverse City | NBC 7 WPBN": [
+  "US_LOCALS1",
+  "WPBN-DT.us_locals1"
  ],
  "UHD |  Azteca 7": [
   "SV1",
@@ -4890,6 +8638,334 @@
  "UHD | WIN SPORTS ®": [
   "CO1",
   "Win.Sports.co"
+ ],
+ "UK 4SEVEN": [
+  "UK1",
+  "4seven.uk"
+ ],
+ "UK 5 Star": [
+  "UK1",
+  "5STAR.uk"
+ ],
+ "UK 5USA": [
+  "UK1",
+  "5.USA.uk"
+ ],
+ "UK AL JAZEERA": [
+  "UK1",
+  "Al.Jazeera.HD.uk"
+ ],
+ "UK Aaj Tak": [
+  "UK1",
+  "AAJ.TAK.uk"
+ ],
+ "UK Aastha": [
+  "UK1",
+  "Aastha.uk"
+ ],
+ "UK Animal Planet": [
+  "UK1",
+  "Animal.Planet.uk"
+ ],
+ "UK B4U Movies": [
+  "UK1",
+  "B4U.Movies.uk"
+ ],
+ "UK B4U Music": [
+  "UK1",
+  "B4U.Music.uk"
+ ],
+ "UK BBC 1": [
+  "UK1",
+  "BBC.One.Lon.HD.uk"
+ ],
+ "UK BBC 2": [
+  "UK1",
+  "BBC.Two.HD.uk"
+ ],
+ "UK BBC 3": [
+  "UK1",
+  "BBC.Three.HD.uk"
+ ],
+ "UK BBC 4": [
+  "UK1",
+  "BBC.Four.HD.uk"
+ ],
+ "UK BBC Alba": [
+  "UK1",
+  "BBC.ALBA.HD.uk"
+ ],
+ "UK BBC Parliament": [
+  "UK1",
+  "BBC.Parliament.HD.uk"
+ ],
+ "UK Blaze": [
+  "UK1",
+  "BLAZE.uk"
+ ],
+ "UK CARTOONITO": [
+  "UK1",
+  "Cartoonito.uk"
+ ],
+ "UK CBBC": [
+  "UK1",
+  "CBBC.HD.uk"
+ ],
+ "UK CBS Justice": [
+  "UK1",
+  "CBS.Justice.uk"
+ ],
+ "UK CBeebies": [
+  "UK1",
+  "CBeebies.HD.uk"
+ ],
+ "UK CNBC": [
+  "UK1",
+  "CNBC.HD.uk"
+ ],
+ "UK Challenge": [
+  "UK1",
+  "Challenge.uk"
+ ],
+ "UK Colors Rishtey": [
+  "UK1",
+  "ColorsRishtey.uk"
+ ],
+ "UK Colors TV": [
+  "UK1",
+  "COLORS.HD.uk"
+ ],
+ "UK Food Network": [
+  "UK1",
+  "Food.Network.uk"
+ ],
+ "UK NICKTOONS": [
+  "UK1",
+  "Nicktoons.uk"
+ ],
+ "UK PREMIER SPORTS 1": [
+  "UK1",
+  "Premier.Sports.1.HD.uk"
+ ],
+ "UK PREMIER SPORTS 2": [
+  "UK1",
+  "Premier.Sports.2.HD.uk"
+ ],
+ "UK Quest": [
+  "UK1",
+  "QUEST.HD.uk"
+ ],
+ "UK Quest Red": [
+  "UK1",
+  "Quest.Red.uk"
+ ],
+ "UK Really": [
+  "UK1",
+  "Really.uk"
+ ],
+ "UK S4C": [
+  "UK1",
+  "S4C.HD.uk"
+ ],
+ "UK STV": [
+  "UK1",
+  "STV.HD.uk"
+ ],
+ "UK Sky Cinema Comedy": [
+  "UK1",
+  "Sky.Cinema.Comedy.uk"
+ ],
+ "UK Sky Cinema Hits": [
+  "UK1",
+  "Sky.Cinema.Hits.HD.uk"
+ ],
+ "UK Sky Cinema Select": [
+  "UK1",
+  "Sky.Cinema.Select.uk"
+ ],
+ "UK Sky One": [
+  "UK1",
+  "Sky.One.HD.uk"
+ ],
+ "UK Sky Sports Football": [
+  "UK1",
+  "Sky.Sports.Football.HD.uk"
+ ],
+ "UK Sony Channel": [
+  "UK1",
+  "SONY.TV.HD.uk"
+ ],
+ "UK TNT Sports 1": [
+  "UK1",
+  "TNT.Sports.1.HD.uk"
+ ],
+ "UK TNT Sports 4": [
+  "UK1",
+  "TNT.Sports.4.HD.uk"
+ ],
+ "UK Talking Pictures": [
+  "UK1",
+  "TalkingPictures.uk"
+ ],
+ "UK True Crime": [
+  "UK1",
+  "True.Crime.uk"
+ ],
+ "UK Zee Cinema": [
+  "UK1",
+  "Zee.Cinema.uk"
+ ],
+ "UK | BBC News": [
+  "UK1",
+  "BBC.NEWS.HD.uk"
+ ],
+ "UK | BBC One": [
+  "UK1",
+  "BBC.One.Lon.HD.uk"
+ ],
+ "UK | Baby TV": [
+  "UK1",
+  "BabyTV.uk"
+ ],
+ "UK | Bloomberg": [
+  "UK1",
+  "Bloomberg.HD.uk"
+ ],
+ "UK | Boomerang": [
+  "UK1",
+  "Boomerang.HD.uk"
+ ],
+ "UK | Cartoon Network": [
+  "UK1",
+  "Cartoon.Net.HD.uk"
+ ],
+ "UK | Channel 4": [
+  "UK1",
+  "Channel.4.HD.uk"
+ ],
+ "UK | Channel 5": [
+  "UK1",
+  "5.USA.uk"
+ ],
+ "UK | Colors": [
+  "UK1",
+  "COLORS.HD.uk"
+ ],
+ "UK | Comedy Central": [
+  "UK1",
+  "ComedyCentral.uk"
+ ],
+ "UK | Crime Investigation": [
+  "UK1",
+  "Crime+Inv.HD.uk"
+ ],
+ "UK | DMAX": [
+  "UK1",
+  "DMAX.uk"
+ ],
+ "UK | Discovery": [
+  "UK1",
+  "Discovery.HD.uk"
+ ],
+ "UK | E4": [
+  "UK1",
+  "E4.HD.uk"
+ ],
+ "UK | FILM 4": [
+  "UK1",
+  "Film4.HD.uk"
+ ],
+ "UK | Gold": [
+  "UK1",
+  "U.and.Gold.uk"
+ ],
+ "UK | ITV 1": [
+  "UK1",
+  "ITV1.HD.uk"
+ ],
+ "UK | ITV 2": [
+  "UK1",
+  "ITV2.HD.uk"
+ ],
+ "UK | ITV 3": [
+  "UK1",
+  "ITV3.HD.uk"
+ ],
+ "UK | ITV 4": [
+  "UK1",
+  "ITV4.HD.uk"
+ ],
+ "UK | MTV": [
+  "UK1",
+  "MTV.HD.uk"
+ ],
+ "UK | MUTV": [
+  "UK1",
+  "MUTV.HD.uk"
+ ],
+ "UK | More4": [
+  "UK1",
+  "More4.HD.uk"
+ ],
+ "UK | Nat Geo": [
+  "UK1",
+  "Nat.Geo.HD.uk"
+ ],
+ "UK | Nat Geo Wild": [
+  "UK1",
+  "Nat.Geo.Wild.uk"
+ ],
+ "UK | Nick JR.": [
+  "UK1",
+  "Nick.Jr..HD.uk"
+ ],
+ "UK | Sky Arts": [
+  "UK1",
+  "Sky.Arts.HD.uk"
+ ],
+ "UK | Sky Atlantic": [
+  "UK1",
+  "Sky.Atlantic.HD.uk"
+ ],
+ "UK | Sky Crime": [
+  "UK1",
+  "Sky.Crime.HD.uk"
+ ],
+ "UK | Sky Nature [UHD]": [
+  "UK1",
+  "Sky.Nature.HD.uk"
+ ],
+ "UK | Sky News": [
+  "UK1",
+  "Sky.News.HD.uk"
+ ],
+ "UK | Sky Witness": [
+  "UK1",
+  "Sky.Witness.HD.uk"
+ ],
+ "UK | TLC": [
+  "UK1",
+  "TLC.HD.uk"
+ ],
+ "UK | Zee Tv": [
+  "UK1",
+  "Zee.TV.HD.uk"
+ ],
+ "UK: CARTOON NETWORK FHD": [
+  "US2",
+  "Cartoon.Network.HD.us2"
+ ],
+ "UK| DISCOVERY CHANNEL": [
+  "UK1",
+  "Discovery.HD.uk"
+ ],
+ "UK| TNT SPORTS 2": [
+  "UK1",
+  "TNT.Sports.2.HD.uk"
+ ],
+ "UK| TNT SPORTS 3": [
+  "UK1",
+  "TNT.Sports.3.HD.uk"
  ],
  "UNICABLE HD": [
   "MX1",
@@ -6217,6 +10293,38 @@
   "US2",
   "Hallmark.Mystery.HD.us2"
  ],
+ "USA ABC Dallas WFAA": [
+  "US_LOCALS1",
+  "WFAA-DT.us_locals1"
+ ],
+ "USA ABC Denver KMGH": [
+  "US_LOCALS1",
+  "KMGH-DT.us_locals1"
+ ],
+ "USA ABC Durham WTVD": [
+  "US_LOCALS1",
+  "WTVD-DT.us_locals1"
+ ],
+ "USA ABC Milwaukee WISN": [
+  "US_LOCALS1",
+  "WISN-DT.us_locals1"
+ ],
+ "USA ABC Pittsburgh WTAE": [
+  "US_LOCALS1",
+  "WTAE-DT.us_locals1"
+ ],
+ "USA ABC Portland KATU": [
+  "US_LOCALS1",
+  "KATU-DT.us_locals1"
+ ],
+ "USA ABC Salt Lake city KTVX": [
+  "US_LOCALS1",
+  "KTVX-DT.us_locals1"
+ ],
+ "USA ABC San Antonio KSAT": [
+  "US_LOCALS1",
+  "KSAT-DT.us_locals1"
+ ],
  "USA ACC Network": [
   "US2",
   "ACC.Network.us2"
@@ -6229,6 +10337,10 @@
   "US2",
   "Space.City.Home.Network.HD.us2"
  ],
+ "USA AXS TV": [
+  "US2",
+  "AXS.TV.us2"
+ ],
  "USA AZ Family Sports Network": [
   "US2",
   "Arizona.Family.Sports.us2"
@@ -6240,6 +10352,22 @@
  "USA Altitude Sports Alternate": [
   "US2",
   "Altitude.Sports.2.HD.us2"
+ ],
+ "USA Animal Planet East": [
+  "US2",
+  "Animal.Planet.HD.us2"
+ ],
+ "USA BET HER": [
+  "US2",
+  "BET.Her.us2"
+ ],
+ "USA Baby First": [
+  "US2",
+  "BabyFirst.TV.us2"
+ ],
+ "USA Baby TV": [
+  "US2",
+  "Baby.TV.US.us2"
  ],
  "USA Bally SPORTS CAROLINA": [
   "FANDUEL1",
@@ -6665,6 +10793,14 @@
   "US2",
   "Billiard.TV.us2"
  ],
+ "USA Black Voices": [
+  "US2",
+  "Black.Voices.us2"
+ ],
+ "USA Boomerang": [
+  "US2",
+  "Boomerang.us2"
+ ],
  "USA CBS SPORTS HQ": [
   "US2",
   "CBS.Sports.HQ.us2"
@@ -6681,11 +10817,59 @@
   "US2",
   "CBS.Sports.Network.HD.us2"
  ],
+ "USA CMT": [
+  "US2",
+  "CMT.HD.us2"
+ ],
+ "USA Cars TV": [
+  "US2",
+  "Cars.TV.HD.us2"
+ ],
+ "USA Cartoon Network East": [
+  "US2",
+  "Cartoon.Network.HD.us2"
+ ],
+ "USA Crime & Investigation Network": [
+  "US2",
+  "Crime.and.Investigation.Network.HD.us2"
+ ],
+ "USA DABL": [
+  "US2",
+  "Dabl.us2"
+ ],
  "USA DIY Network": [
   "US2",
   "Magnolia.Network.HD.us2"
  ],
+ "USA Discovery East": [
+  "US2",
+  "Discovery.Channel.HD.us2"
+ ],
+ "USA Discovery Family": [
+  "US2",
+  "Discovery.Family.Channel.HD.us2"
+ ],
+ "USA Discovery Life": [
+  "US2",
+  "Discovery.Life.Channel.us2"
+ ],
+ "USA Discovery Life Channel": [
+  "US2",
+  "Discovery.Life.Channel.us2"
+ ],
+ "USA Disney Channel East": [
+  "US2",
+  "Disney.Channel.HD.us2"
+ ],
+ "USA Disney Junior East": [
+  "US2",
+  "Disney.Junior.HD.us2"
+ ],
  "USA Disney XD": [
+  "US2",
+  "Disney.XD.HD.us2"
+ ],
+ "USA Disney XD East": [
   "US2",
   "Disney.XD.HD.us2"
  ],
@@ -6749,9 +10933,17 @@
   "US2",
   "ESPNU.HD.us2"
  ],
+ "USA EarthX": [
+  "US2",
+  "EarthX.us2"
+ ],
  "USA FOX Deportes (SHD)": [
   "US2",
   "Fox.Deportes.HD.us2"
+ ],
+ "USA FOX SOUL": [
+  "US2",
+  "FOX.SOUL.us2"
  ],
  "USA FOX Soccer Plus LHD": [
   "US2",
@@ -6768,6 +10960,10 @@
  "USA FOX Sports Tennessee": [
   "FANDUEL1",
   "FanDuel.Sports.Network.South-.Tennessee.(USA).us"
+ ],
+ "USA FYI East": [
+  "US2",
+  "FYI.Channel.HD.us2"
  ],
  "USA FanDuel Racing": [
   "FANDUEL1",
@@ -6825,6 +11021,10 @@
   "FANDUEL1",
   "Fanduel.Sports.Sun.us"
  ],
+ "USA Freeform": [
+  "US2",
+  "Freeform.HD.us2"
+ ],
  "USA Freeform (SHD)": [
   "US2",
   "Freeform.HD.us2"
@@ -6840,6 +11040,58 @@
  "USA Golf Channel UHD": [
   "US2",
   "Golf.Channel.HD.us2"
+ ],
+ "USA Great American Faith & Living": [
+  "US2",
+  "Great.American.Faith.and.Living.us2"
+ ],
+ "USA Great American Family": [
+  "US2",
+  "Great.American.Family.HD.us2"
+ ],
+ "USA Grit TV": [
+  "US2",
+  "Grit.us2"
+ ],
+ "USA HALLMARK CHANNEL": [
+  "US2",
+  "Hallmark.Channel.HD.us2"
+ ],
+ "USA HALLMARK Family": [
+  "US2",
+  "Hallmark.Family.us2"
+ ],
+ "USA Hallmark Channel East": [
+  "US2",
+  "Hallmark.Channel.HD.us2"
+ ],
+ "USA Hallmark East": [
+  "US2",
+  "Hallmark.Channel.HD.us2"
+ ],
+ "USA History East": [
+  "US2",
+  "History.HD.us2"
+ ],
+ "USA IMPACT Network": [
+  "US2",
+  "Impact.Network.us2"
+ ],
+ "USA INSP": [
+  "US2",
+  "INSP.HD.us2"
+ ],
+ "USA Jewelry Television": [
+  "US2",
+  "Jewelry.Television.us2"
+ ],
+ "USA LOGO": [
+  "US2",
+  "Logo.us2"
+ ],
+ "USA Lifetime East": [
+  "US2",
+  "Lifetime.HD.us2"
  ],
  "USA MASN": [
   "US2",
@@ -6892,6 +11144,14 @@
  "USA Marquee Sports Network": [
   "US2",
   "Marquee.Sports.Network.HD.us2"
+ ],
+ "USA Metv Toons": [
+  "US2",
+  "MeTV.Toons.us2"
+ ],
+ "USA Military History": [
+  "US2",
+  "Military.History.Channel.us2"
  ],
  "USA Monumental Sports network": [
   "US2",
@@ -6981,13 +11241,73 @@
   "US2",
   "NHL.Network.HD.us2"
  ],
+ "USA Nat Geo East": [
+  "US2",
+  "National.Geographic.HD.us2"
+ ],
+ "USA Nat Geo Wild": [
+  "US2",
+  "National.Geographic.Wild.HD.us2"
+ ],
+ "USA Nat Geo Wild East": [
+  "US2",
+  "National.Geographic.Wild.HD.us2"
+ ],
  "USA Next Level Sports": [
   "US2",
   "Next.Level.Sports.HD.us2"
  ],
+ "USA Nick Jr East": [
+  "US2",
+  "Nick.Jr.HD.us2"
+ ],
+ "USA Nickelodeon East": [
+  "US2",
+  "Nickelodeon.HD.us2"
+ ],
+ "USA Nicktoons": [
+  "US2",
+  "Nicktoons.us2"
+ ],
  "USA OWN": [
   "US2",
   "Oprah.Winfrey.Network.HD.us2"
+ ],
+ "USA Outdoor Channel": [
+  "US2",
+  "Outdoor.Channel.HD.us2"
+ ],
+ "USA Ovation": [
+  "US2",
+  "Ovation.HD.us2"
+ ],
+ "USA POP East": [
+  "US2",
+  "POP.HD.us2"
+ ],
+ "USA Pursuit": [
+  "US2",
+  "Pursuit.Channel.us2"
+ ],
+ "USA QVC": [
+  "US2",
+  "QVC.HD.us2"
+ ],
+ "USA QVC 3": [
+  "US2",
+  "QVC3.us2"
+ ],
+ "USA RAI Italia": [
+  "US2",
+  "Rai.Italia.us2"
+ ],
+ "USA Recipe.TV": [
+  "US2",
+  "Recipe.TV.HD.us2"
+ ],
+ "USA RetroPlex East": [
+  "US2",
+  "RetroPlex.HD.us2"
  ],
  "USA Root Sports NorthWest": [
   "US2",
@@ -7008,6 +11328,18 @@
  "USA SEC Network (SHD)": [
   "US2",
   "SEC.Network.HD.us2"
+ ],
+ "USA SHORTS TV": [
+  "US2",
+  "Shorts.TV.us2"
+ ],
+ "USA Shop LC": [
+  "US2",
+  "Shop.LC.us2"
+ ],
+ "USA Space City Home Network": [
+  "US2",
+  "Space.City.Home.Network.HD.us2"
  ],
  "USA Spectrum SportsNet LA Dodgers": [
   "US2",
@@ -7041,6 +11373,10 @@
   "US2",
   "Sportsman.Channel.us2"
  ],
+ "USA Story TV": [
+  "US2",
+  "Story.us2"
+ ],
  "USA Sundance": [
   "US2",
   "SundanceTV.HD.us2"
@@ -7057,13 +11393,33 @@
   "US2",
   "Turner.Classic.Movies.HD.us2"
  ],
+ "USA TNT East": [
+  "US2",
+  "TNT.HD.us2"
+ ],
  "USA TNT West": [
   "US2",
   "TNT.HD.(Pacific).us2"
  ],
+ "USA TV Land": [
+  "US2",
+  "TV.Land.HD.us2"
+ ],
  "USA Tastemade": [
   "US2",
   "Tastemade.us2"
+ ],
+ "USA Tastemade Home": [
+  "US2",
+  "Tastemade.Home.us2"
+ ],
+ "USA Tastemade Travel": [
+  "US2",
+  "Tastemade.Travel.us2"
+ ],
+ "USA TeenNick East": [
+  "US2",
+  "Teen.Nick.us2"
  ],
  "USA Telemundo Boston WNEU": [
   "IPTVORG",
@@ -7101,6 +11457,34 @@
   "US2",
   "Tennis.Channel.HD.us2"
  ],
+ "USA The Africa Channel": [
+  "US2",
+  "The.Africa.Channel.us2"
+ ],
+ "USA The Film Detective": [
+  "US2",
+  "The.Film.Detective.us2"
+ ],
+ "USA The First": [
+  "US2",
+  "The.First.us2"
+ ],
+ "USA The Grio": [
+  "US2",
+  "The.Grio.HD.us2"
+ ],
+ "USA The Weather Channel": [
+  "US2",
+  "The.Weather.Channel.HD.us2"
+ ],
+ "USA Travel Channel East": [
+  "US2",
+  "The.Travel.Channel.HD.us2"
+ ],
+ "USA Travel East": [
+  "US2",
+  "The.Travel.Channel.HD.us2"
+ ],
  "USA Travel East (SHD)": [
   "US2",
   "The.Travel.Channel.HD.us2"
@@ -7117,9 +11501,21 @@
   "US2",
   "VSIN.Vegas.Sports.and.Information.Network.us2"
  ],
+ "USA Vice": [
+  "US2",
+  "Vice.us2"
+ ],
+ "USA Victory Channel": [
+  "US2",
+  "Victory.Channel.us2"
+ ],
  "USA WWE UHD": [
   "US2",
   "WWE.Network.us2"
+ ],
+ "USA Wapa America": [
+  "US2",
+  "WAPA.America.us2"
  ],
  "USA We TV UHD": [
   "US2",
@@ -7156,6 +11552,10 @@
  "USA beIN Sports (SHD)": [
   "US2",
   "beIN.Sports.USA.HD.us2"
+ ],
+ "USA truTV East": [
+  "US2",
+  "truTV.HD.us2"
  ],
  "USA | 5 STAR MAX HD": [
   "US2",
@@ -7196,6 +11596,10 @@
  "USA | DISCOVERY HD": [
   "US2",
   "Discovery.Channel.HD.us2"
+ ],
+ "USA | DISCOVERY TURBO": [
+  "US2",
+  "Discovery.Turbo.TV.us2"
  ],
  "USA | FOX BUSINESS HD": [
   "US2",
@@ -7425,6 +11829,10 @@
   "US2",
   "America’s.Test.Kitchen.us2"
  ],
+ "USA| ANIMAL PLANET": [
+  "US2",
+  "Animal.Planet.HD.us2"
+ ],
  "USA| ANIMAL PLANET EAST HD**": [
   "US2",
   "Animal.Planet.HD.us2"
@@ -7433,9 +11841,17 @@
   "US2",
   "Animal.Planet.HD.us2"
  ],
+ "USA| ANIMAL PLANET PACIFIC": [
+  "US2",
+  "Animal.Planet.HD.(Pacific).us2"
+ ],
  "USA| ANIMAL PLANET PACIFIC HD**": [
   "US2",
   "Animal.Planet.HD.(Pacific).us2"
+ ],
+ "USA| ASPIRE TV": [
+  "US2",
+  "ASPiRE.HD.us2"
  ],
  "USA| AT&T SPORTS NET  SW  HD**": [
   "US2",
@@ -7457,9 +11873,17 @@
   "US2",
   "Billiard.TV.us2"
  ],
+ "USA| BOOMERANG": [
+  "US2",
+  "Boomerang.us2"
+ ],
  "USA| BOOMERANG HD**": [
   "US2",
   "Boomerang.us2"
+ ],
+ "USA| BRAVO TV": [
+  "US2",
+  "Bravo.HD.us2"
  ],
  "USA| BRAVO TV HD": [
   "US2",
@@ -7476,6 +11900,10 @@
  "USA| CINEMAX ACTION MAX EAST": [
   "US2",
   "ActionMAX.HD.us2"
+ ],
+ "USA| CINEMAX EAST": [
+  "US2",
+  "Cinemax.HD.us2"
  ],
  "USA| CINEMAX EAST HD": [
   "US2",
@@ -7513,6 +11941,10 @@
   "US2",
   "Destination.America.HD.us2"
  ],
+ "USA| DISCOVERY CHANNEL": [
+  "US2",
+  "Discovery.Channel.HD.us2"
+ ],
  "USA| DISCOVERY CHANNEL HD": [
   "US2",
   "Discovery.Channel.HD.us2"
@@ -7549,6 +11981,10 @@
   "US2",
   "The.Discovery.Channel.HD.(Pacific).us2"
  ],
+ "USA| DISNEY CHANNEL": [
+  "US2",
+  "Disney.Channel.HD.us2"
+ ],
  "USA| E! ENTERTAINMENT HD": [
   "US2",
   "E!.Entertainment.Television.HD.us2"
@@ -7572,6 +12008,10 @@
  "USA| ESPN U HD": [
   "US2",
   "ESPNU.HD.us2"
+ ],
+ "USA| FOOD NETWORK": [
+  "US2",
+  "Food.Network.HD.us2"
  ],
  "USA| FOOD NETWORK HD": [
   "US2",
@@ -7612,6 +12052,10 @@
  "USA| FREEFORM HD": [
   "US2",
   "Freeform.HD.us2"
+ ],
+ "USA| FX": [
+  "US2",
+  "FX.HD.us2"
  ],
  "USA| FX  HD": [
   "US2",
@@ -7657,6 +12101,10 @@
   "US2",
   "Hallmark.Mystery.HD.us2"
  ],
+ "USA| HBO": [
+  "US2",
+  "HBO.East.us2"
+ ],
  "USA| HBO HD": [
   "US2",
   "HBO.East.us2"
@@ -7665,13 +12113,25 @@
   "US2",
   "Home.and.Garden.Television.HD.(Pacific).us2"
  ],
+ "USA| HISTORY": [
+  "US2",
+  "History.HD.us2"
+ ],
  "USA| HISTORY HD": [
   "US2",
   "History.HD.us2"
  ],
+ "USA| ION TELEVISION": [
+  "US2",
+  "ION.Television.HD.us2"
+ ],
  "USA| ION TELEVISION HD": [
   "US2",
   "ION.Television.HD.us2"
+ ],
+ "USA| LAW & CRIME": [
+  "US2",
+  "Law.and.Crime.us2"
  ],
  "USA| LAW & CRIME HD": [
   "US2",
@@ -7805,6 +12265,10 @@
   "US2",
   "NHL.Network.HD.us2"
  ],
+ "USA| NICK JR": [
+  "US2",
+  "Nick.Jr.HD.us2"
+ ],
  "USA| OUTDOOR CHANNEL HD": [
   "US2",
   "Outdoor.Channel.HD.us2"
@@ -7816,6 +12280,10 @@
  "USA| OXIGEN HD**": [
   "US2",
   "Oxygen.True.Crime.HD.us2"
+ ],
+ "USA| PBS KIDS": [
+  "US2",
+  "PBS.KIDS.HD.us2"
  ],
  "USA| SEC NETWORK HD": [
   "US2",
@@ -7841,6 +12309,10 @@
   "US2",
   "Showtime.Women.HD.us2"
  ],
+ "USA| SHOWTIME 2": [
+  "US2",
+  "Showtime.2.HD.us2"
+ ],
  "USA| SHOWTIME 2 HD": [
   "US2",
   "Showtime.2.HD.us2"
@@ -7853,6 +12325,10 @@
   "US2",
   "Paramount+.with.Showtime.HD.us2"
  ],
+ "USA| SHOWTIME NEXT": [
+  "US2",
+  "Showtime.Next.HD.us2"
+ ],
  "USA| SHOWTIME NEXT HD": [
   "US2",
   "Showtime.Next.HD.us2"
@@ -7860,6 +12336,10 @@
  "USA| SHOWTIME PACIFICO HD": [
   "US2",
   "Paramount+.with.Showtime.HD.(Pacific).us2"
+ ],
+ "USA| SHOWTIME SHOWCASE": [
+  "US2",
+  "Showtime.Showcase.HD.us2"
  ],
  "USA| SHOWTIME SHOWCASE HD": [
   "US2",
@@ -7877,6 +12357,10 @@
   "US2",
   "SNY.SportsNet.New.York.HD.us2"
  ],
+ "USA| SONY MOVIE CHANNEL": [
+  "US2",
+  "Sony.Movie.Channel.HD.us2"
+ ],
  "USA| SONY MOVIE CHANNEL HD": [
   "US2",
   "Sony.Movie.Channel.HD.us2"
@@ -7884,6 +12368,10 @@
  "USA| SPECTRUM SPORTS NET HD": [
   "US2",
   "Spectrum.SportsNet.Lakers.HD.us2"
+ ],
+ "USA| SYFY": [
+  "US2",
+  "Syfy.HD.us2"
  ],
  "USA| SYFY WEST HD**": [
   "US2",
@@ -7901,6 +12389,10 @@
   "US2",
   "Starz.in.Black.HD.us2"
  ],
+ "USA| TBS": [
+  "US2",
+  "TBS.HD.us2"
+ ],
  "USA| TBS HD": [
   "US2",
   "TBS.HD.us2"
@@ -7912,6 +12404,10 @@
  "USA| TENNIS CHANNEL HD**": [
   "US2",
   "Tennis.Channel.HD.us2"
+ ],
+ "USA| THE BLAZE": [
+  "US2",
+  "Blaze.TV.us2"
  ],
  "USA| THE BLAZE HD": [
   "US2",
@@ -7944,6 +12440,10 @@
  "USA| TNT PACIFICO HD": [
   "US2",
   "TNT.HD.(Pacific).us2"
+ ],
+ "USA| TRAVEL": [
+  "US2",
+  "The.Travel.Channel.HD.us2"
  ],
  "USA| TRAVEL CHANNEL HD**": [
   "US2",
@@ -8061,6 +12561,14 @@
   "US2",
   "Starz.Kids.HD.us2"
  ],
+ "USA| VIP STARZ": [
+  "US2",
+  "Starz.HD.us2"
+ ],
+ "USA| VIP STARZ HD": [
+  "US2",
+  "Starz.HD.us2"
+ ],
  "USA| WGN  AMERICA HD": [
   "US_LOCALS1",
   "WGN-DT.us_locals1"
@@ -8093,25 +12601,189 @@
   "US2",
   "Univision.Network.HD.us2"
  ],
+ "US| SPECTRUM NEWS 1 - (KENTUCKY) - COVINGTON": [
+  "US2",
+  "Spectrum.News.1.(Kentucky).Covington.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - (KENTUCKY) - EVANSVILLE": [
+  "US2",
+  "Spectrum.News.1.-.(Kentucky).-.Evansville.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - (KENTUCKY) LEXINGTON": [
+  "US2",
+  "Spectrum.News.1.-.(Kentucky).Lexington.us2"
+ ],
+ "US| SPECTRUM NEWS 1 - (KENTUCKY) LOUISVILLE": [
+  "US2",
+  "Spectrum.News.1.-.(Kentucky).Louisville.us2"
+ ],
+ "US| SPECTRUM OC16": [
+  "US_LOCALS1",
+  "Spectrum.OC16.us_locals1"
+ ],
+ "US| STARZ CINEMA EAST HD": [
+  "US2",
+  "Starz.Cinema.HD.us2"
+ ],
+ "US| STARZ CINEMA HD": [
+  "US2",
+  "Starz.Cinema.HD.us2"
+ ],
+ "US| STARZ COMEDY HD": [
+  "US2",
+  "Starz.Comedy.HD.us2"
+ ],
+ "US| STARZ EAST HD": [
+  "US2",
+  "Starz.HD.us2"
+ ],
+ "US| STARZ EDGE HD": [
+  "US2",
+  "Starz.Edge.HD.us2"
+ ],
+ "US| STARZ ENCORE ACTION HD": [
+  "US2",
+  "Starz.Encore.Action.HD.us2"
+ ],
+ "US| STARZ ENCORE BLACK HD": [
+  "US2",
+  "Starz.Encore.Black.us2"
+ ],
+ "US| STARZ ENCORE CLASSIC HD": [
+  "US2",
+  "Starz.Encore.Classic.us2"
+ ],
+ "US| STARZ ENCORE EAST HD": [
+  "US2",
+  "Starz.Encore.HD.us2"
+ ],
+ "US| STARZ ENCORE FAMILY HD": [
+  "US2",
+  "Starz.Encore.Family.SD.us2"
+ ],
+ "US| STARZ ENCORE HD": [
+  "US2",
+  "Starz.Encore.HD.us2"
+ ],
+ "US| STARZ ENCORE SUSPENSE HD": [
+  "US2",
+  "Starz.Encore.Suspense.us2"
+ ],
+ "US| STARZ ENCORE WESTERNS HD": [
+  "US2",
+  "Starz.Encore.Westerns.SD.us2"
+ ],
+ "US| STARZ HD": [
+  "US2",
+  "Starz.HD.us2"
+ ],
+ "UT | SALT LAKE CITY | CBS - KUTV": [
+  "US_LOCALS1",
+  "KUTV-DT.us_locals1"
+ ],
  "UT | SALT LAKE CITY | FOX - KSTU": [
   "US_LOCALS1",
   "KSTU-DT.us_locals1"
+ ],
+ "UT | SALT LAKE CITY | NBC - KSL": [
+  "US_LOCALS1",
+  "KSL-DT.us_locals1"
+ ],
+ "UT| SALT LAKE CITY| UNIMÁS 32.2 KUTH-DT": [
+  "US_LOCALS1",
+  "KUTH-DT.us_locals1"
+ ],
+ "UT| SALT LAKE CITY| UNIVISION 32 KUTH-DT": [
+  "US_LOCALS1",
+  "KUTH-DT.us_locals1"
  ],
  "Universal HD": [
   "MX1",
   "Canal.Universal.TV.(México).mx"
  ],
+ "VA | CHARLOTTESVILLE | NBC - WVIR": [
+  "US_LOCALS1",
+  "WVIR-DT.us_locals1"
+ ],
+ "VA | HAMPTON ROADS | ABC 13 WVEC": [
+  "US_LOCALS1",
+  "WVEC-DT.us_locals1"
+ ],
+ "VA | Hampton Roads | Fox 43 WAVY": [
+  "US_LOCALS1",
+  "WAVY-DT.us_locals1"
+ ],
+ "VA | Harrisonburg | NBC WSVW": [
+  "US_LOCALS1",
+  "WSVW-LD.us_locals1"
+ ],
+ "VA | Luray | ABC 7 WJLA": [
+  "US_LOCALS1",
+  "WJLA-DT.us_locals1"
+ ],
+ "VA | Lynchburg | ABC 13 WSET": [
+  "US_LOCALS1",
+  "WSET-DT.us_locals1"
+ ],
+ "VA | NORFOLK-PORTSMOUTH-NEWPORT NEWS | CBS - WTKR": [
+  "US_LOCALS1",
+  "WTKR-DT.us_locals1"
+ ],
  "VA | NORFOLK-PORTSMOUTH-NEWPORT NEWS | FOX - WVBT": [
   "US_LOCALS1",
   "WVBT-DT.us_locals1"
+ ],
+ "VA | NORFOLK-PORTSMOUTH-NEWPORT NEWS | NBC - WAVY": [
+  "US_LOCALS1",
+  "WAVY-DT.us_locals1"
+ ],
+ "VA | RICHMOND | CBS 6 WTVR": [
+  "US_LOCALS1",
+  "WTVR-DT.us_locals1"
+ ],
+ "VA | RICHMOND-PETERSBURG | NBC - WWBT": [
+  "US_LOCALS1",
+  "WWBT-DT.us_locals1"
  ],
  "VA | ROANOKE-LYNCHBURG | FOX - WFXR": [
   "US_LOCALS1",
   "WFXR-DT.us_locals1"
  ],
+ "VA | ROANOKE-LYNCHBURG | NBC - WSLS": [
+  "US_LOCALS1",
+  "WSLS-DT.us_locals1"
+ ],
+ "VA | Richmond | ABC 8 WRIC": [
+  "US_LOCALS1",
+  "WRIC-DT.us_locals1"
+ ],
+ "VA | Richmond | FOX WRLH": [
+  "US_LOCALS1",
+  "WRLH-DT.us_locals1"
+ ],
+ "VA | Roanoke | CBS WDBJ": [
+  "US_LOCALS1",
+  "WDBJ-DT.us_locals1"
+ ],
+ "VT | BURLINGTON | CBS - WCAX": [
+  "US_LOCALS1",
+  "WCAX-DT.us_locals1"
+ ],
  "VT | BURLINGTON | FOX - WFFF": [
   "US_LOCALS1",
   "WFFF-DT.us_locals1"
+ ],
+ "VT | Burlington | ABC 22 WVNY": [
+  "US_LOCALS1",
+  "WVNY-DT.us_locals1"
+ ],
+ "WA | Portland | FOX 23 WPFO": [
+  "US_LOCALS1",
+  "WPFO-DT.us_locals1"
+ ],
+ "WA | SEATTLE-TACOMA | CBS - KIRO": [
+  "US_LOCALS1",
+  "KIRO-DT.us_locals1"
  ],
  "WA | SEATTLE-TACOMA | FOX - KCPQ": [
   "US_LOCALS1",
@@ -8121,33 +12793,157 @@
   "US_LOCALS1",
   "KAYU-DT.us_locals1"
  ],
+ "WA | SPOKANE | NBC - KHQ": [
+  "US_LOCALS1",
+  "KHQ-DT.us_locals1"
+ ],
+ "WA | Seattle | ABC 4 KOMO": [
+  "US_LOCALS1",
+  "KOMO-DT.us_locals1"
+ ],
+ "WA | Seattle | FOX 13 KZJO": [
+  "US_LOCALS1",
+  "KZJO-DT.us_locals1"
+ ],
+ "WA | Seattle | NBC 5 KING": [
+  "US_LOCALS1",
+  "KING-DT.us_locals1"
+ ],
+ "WA | Spokane | CBS KREM": [
+  "US_LOCALS1",
+  "KREM-DT.us_locals1"
+ ],
  "WA | YAKIMA-PASCO-RICHLAND-KENNEWICK | FOX - KCYU": [
   "US_LOCALS1",
   "KCYU-DT.us_locals1"
+ ],
+ "WA | YAKIMA-PASCO-RICHLAND-KENNEWICK | NBC - KNDO": [
+  "US_LOCALS1",
+  "KNDO-DT.us_locals1"
+ ],
+ "WA | Yakima | ABC 42 KVEW": [
+  "US_LOCALS1",
+  "KVEW-DT.us_locals1"
+ ],
+ "WA | Yakima | CBS KIMA": [
+  "US_LOCALS1",
+  "KIMA-DT.us_locals1"
+ ],
+ "WA| SEATTLE-BELLINGHAM| UNIVISION 12 KVOS-TV": [
+  "US_LOCALS1",
+  "KVOS-DT.us_locals1"
+ ],
+ "WA| YAKIMA| UNIVISION 2 KUNW-CD": [
+  "US_LOCALS1",
+  "KUNW-CD.us_locals1"
  ],
  "WI | GREEN BAY | FOX - WLUK": [
   "US_LOCALS1",
   "WLUK-DT.us_locals1"
  ],
+ "WI | GREEN BAY-APPLETON | CBS - WFRV": [
+  "US_LOCALS1",
+  "WFRV-DT.us_locals1"
+ ],
+ "WI | GREEN BAY-APPLETON | NBC - WGBA": [
+  "US_LOCALS1",
+  "WGBA-DT.us_locals1"
+ ],
+ "WI | Green Bay | ABC 2 WBAY": [
+  "US_LOCALS1",
+  "WBAY-DT.us_locals1"
+ ],
  "WI | LA CROSSE-EAU CLAIRE | FOX - WLAX": [
   "US_LOCALS1",
   "WLAX-DT.us_locals1"
+ ],
+ "WI | LA CROSSE-EAU CLAIRE | NBC - WEAU": [
+  "US_LOCALS1",
+  "WEAU-DT.us_locals1"
+ ],
+ "WI | La Crosse | CBS WKBT": [
+  "US_LOCALS1",
+  "WKBT-DT.us_locals1"
+ ],
+ "WI | MADISON | ABC 27 WKOW": [
+  "US_LOCALS1",
+  "WKOW-DT.us_locals1"
+ ],
+ "WI | MADISON | CBS WISC": [
+  "US_LOCALS1",
+  "WISC-DT.us_locals1"
  ],
  "WI | MADISON | FOX - WMSN": [
   "US_LOCALS1",
   "WMSN-DT.us_locals1"
  ],
+ "WI | MADISON | NBC - WMTV": [
+  "US_LOCALS1",
+  "WMTV-DT.us_locals1"
+ ],
+ "WI | MILWAUKEE | CBS - WDJT": [
+  "US_LOCALS1",
+  "WDJT-DT.us_locals1"
+ ],
  "WI | MILWAUKEE | FOX - WITI": [
   "US_LOCALS1",
   "WITI-DT.us_locals1"
+ ],
+ "WI | MILWAUKEE | NBC - WTMJ": [
+  "US_LOCALS1",
+  "WTMJ-DT.us_locals1"
+ ],
+ "WI | Wausau | ABC 9 WAOW": [
+  "US_LOCALS1",
+  "WAOW-DT.us_locals1"
+ ],
+ "WI | Wausau | CBS 7 WSAW": [
+  "US_LOCALS1",
+  "WSAW-DT.us_locals1"
+ ],
+ "WI | Wausau | FOX WZAW": [
+  "US_LOCALS1",
+  "WZAW-LD.us_locals1"
+ ],
+ "WI | Wausau | NBC WJFW": [
+  "US_LOCALS1",
+  "WJFW-DT.us_locals1"
+ ],
+ "WV | Bluefield | NBC WVVA": [
+  "US_LOCALS1",
+  "WVVA-DT.us_locals1"
  ],
  "WV | CHARLESTON-HUNTINGTON | FOX - WVAH": [
   "US_LOCALS1",
   "WVAH-DT.us_locals1"
  ],
+ "WV | CHARLESTON-HUNTINGTON | NBC - WSAZ": [
+  "US_LOCALS1",
+  "WSAZ-DT.us_locals1"
+ ],
  "WV | CLARKSBURG-WESTON | FOX - WVFX": [
   "US_LOCALS1",
   "WVFX-DT.us_locals1"
+ ],
+ "WV | Clarksburg | CBS 5 WDTV": [
+  "US_LOCALS1",
+  "WDTV-DT.us_locals1"
+ ],
+ "WV | Huntington | ABC WCHS": [
+  "US_LOCALS1",
+  "WCHS-DT.us_locals1"
+ ],
+ "WV | Huntington | CBS 13 WOWK": [
+  "US_LOCALS1",
+  "WOWK-DT.us_locals1"
+ ],
+ "WV | Huntington | FOX 11 WCHS": [
+  "US_LOCALS1",
+  "WCHS-DT.us_locals1"
+ ],
+ "WV | Parkersburg | NBC WTAP": [
+  "US_LOCALS1",
+  "WTAP-DT.us_locals1"
  ],
  "WWE SPORTS": [
   "US2",
@@ -8157,9 +12953,37 @@
   "US_LOCALS1",
   "KFNB-DT.us_locals1"
  ],
+ "WY | CASPER-RIVERTON | NBC - KCWY": [
+  "US_LOCALS1",
+  "KCWY-DT.us_locals1"
+ ],
  "WY | CHEYENNE-SCOTTSBLUFF | FOX - KLWY": [
   "US_LOCALS1",
   "KLWY-DT.us_locals1"
+ ],
+ "WY | Casper | ABC 2 KTWO": [
+  "US_LOCALS1",
+  "KTWO-DT.us_locals1"
+ ],
+ "WY | Casper | CBS 14 KGWC": [
+  "US_LOCALS1",
+  "KGWC-DT.us_locals1"
+ ],
+ "WY | Cheyenne | ABC 16 KKTQ": [
+  "US_LOCALS1",
+  "KKTQ-LD.us_locals1"
+ ],
+ "WY | Cheyenne | CBS 5 KGWN": [
+  "US_LOCALS1",
+  "KGWN-DT.us_locals1"
+ ],
+ "Washington DC | ABC 7  WJLA": [
+  "US_LOCALS1",
+  "WJLA-DT.us_locals1"
+ ],
+ "Washington | Spokane | ABC 4 KXLY": [
+  "US_LOCALS1",
+  "KXLY-DT.us_locals1"
  ],
  "YES NETWORK": [
   "US2",
