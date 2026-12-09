@@ -1579,6 +1579,18 @@
   "MX1",
   "Canal.HBO.Signature.Latinoamérica.mx"
  ],
+ "CINE Y SERIES | MOVISTAR ACCION FHD": [
+  "ES1",
+  "Acción.por.M+.es"
+ ],
+ "CINE Y SERIES | MOVISTAR COMEDIA FHD": [
+  "ES1",
+  "Comedia.por.M+.es"
+ ],
+ "CINE Y SERIES | MOVISTAR DRAMA FHD": [
+  "ES1",
+  "Drama.por.M+.es"
+ ],
  "CINE Y SERIES | MULTIPREMIER FHD": [
   "CL1",
   "Canal.Multipremier.cl"
@@ -4013,6 +4025,10 @@
   "ES1",
   "Cine.Español.por.M+.es"
  ],
+ "ES| M+ CINE ESPAÃNOL HD": [
+  "ES1",
+  "Cine.Español.por.M+.es"
+ ],
  "ES| M+ CLASICOS RAW": [
   "ES1",
   "Clásicos.por.M+.es"
@@ -4128,6 +4144,70 @@
  "ES| M+ DEPORTES 3 SD": [
   "ES1",
   "Movistar.Deportes.3.es"
+ ],
+ "ES| M+ DEPORTES 4 FHD": [
+  "IPTVORG",
+  "MovistarDeportes4.es"
+ ],
+ "ES| M+ DEPORTES 4 HD": [
+  "IPTVORG",
+  "MovistarDeportes4.es"
+ ],
+ "ES| M+ DEPORTES 4 HD RAW": [
+  "IPTVORG",
+  "MovistarDeportes4.es"
+ ],
+ "ES| M+ DEPORTES 4 SD": [
+  "IPTVORG",
+  "MovistarDeportes4.es"
+ ],
+ "ES| M+ DEPORTES 5 FHD": [
+  "IPTVORG",
+  "MovistarDeportes5.es"
+ ],
+ "ES| M+ DEPORTES 5 HD": [
+  "IPTVORG",
+  "MovistarDeportes5.es"
+ ],
+ "ES| M+ DEPORTES 5 HD RAW": [
+  "IPTVORG",
+  "MovistarDeportes5.es"
+ ],
+ "ES| M+ DEPORTES 5 SD": [
+  "IPTVORG",
+  "MovistarDeportes5.es"
+ ],
+ "ES| M+ DEPORTES 6 FHD": [
+  "IPTVORG",
+  "MovistarDeportes6.es"
+ ],
+ "ES| M+ DEPORTES 6 HD": [
+  "IPTVORG",
+  "MovistarDeportes6.es"
+ ],
+ "ES| M+ DEPORTES 6 HD RAW": [
+  "IPTVORG",
+  "MovistarDeportes6.es"
+ ],
+ "ES| M+ DEPORTES 6 SD": [
+  "IPTVORG",
+  "MovistarDeportes6.es"
+ ],
+ "ES| M+ DEPORTES 7 FHD": [
+  "IPTVORG",
+  "MovistarDeportes7.es"
+ ],
+ "ES| M+ DEPORTES 7 HD": [
+  "IPTVORG",
+  "MovistarDeportes7.es"
+ ],
+ "ES| M+ DEPORTES 7 SD": [
+  "IPTVORG",
+  "MovistarDeportes7.es"
+ ],
+ "ES| M+ DEPORTES 8 SD": [
+  "IPTVORG",
+  "MovistarDeportes8.es"
  ],
  "ES| M+ DOCUMENTALES FHD": [
   "ES1",
@@ -4252,6 +4332,34 @@
  "ES| M+ LALIGA 4 HD": [
   "ES1",
   "M+.LALIGA.TV.4.es"
+ ],
+ "ES| M+ LALIGA DE CAMPEONES 10 HD RAW": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones10.es"
+ ],
+ "ES| M+ LALIGA DE CAMPEONES 11 HD RAW": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones11.es"
+ ],
+ "ES| M+ LALIGA DE CAMPEONES 12 HD RAW": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones12.es"
+ ],
+ "ES| M+ LALIGA DE CAMPEONES 6 HD RAW": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones6.es"
+ ],
+ "ES| M+ LALIGA DE CAMPEONES 7 HD RAW": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones7.es"
+ ],
+ "ES| M+ LALIGA DE CAMPEONES 8 HD RAW": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones8.es"
+ ],
+ "ES| M+ LALIGA DE CAMPEONES 9 HD RAW": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones9.es"
  ],
  "ES| M+ LALIGA FHD": [
   "ES1",
@@ -4396,6 +4504,34 @@
  "ES| M+ LIGA DE CAMPEONES 4 SD": [
   "ES1",
   "Movistar.Liga.de.Campeones.4.es"
+ ],
+ "ES| M+ LIGA DE CAMPEONES 5 FHD": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones5.es"
+ ],
+ "ES| M+ LIGA DE CAMPEONES 5 HD": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones5.es"
+ ],
+ "ES| M+ LIGA DE CAMPEONES 5 SD": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones5.es"
+ ],
+ "ES| M+ LIGA DE CAMPEONES 6 HD": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones6.es"
+ ],
+ "ES| M+ LIGA DE CAMPEONES 7 HD": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones7.es"
+ ],
+ "ES| M+ LIGA DE CAMPEONES 8 HD": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones8.es"
+ ],
+ "ES| M+ LIGA DE CAMPEONES 9 HD": [
+  "IPTVORG",
+  "MovistarLigaDeCampeones9.es"
  ],
  "ES| M+ ORIGINALES FHD": [
   "ES1",

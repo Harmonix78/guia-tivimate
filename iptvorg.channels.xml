@@ -63,4 +63,19 @@
   <channel site="tvpassport.com" site_id="telemundo-wrdm-hartford-ct/7720" lang="es" xmltv_id="TelemundoWRDM.us">Telemundo WRDM</channel>
   <channel site="tvpassport.com" site_id="telemundo-wkaq-san-juan-pr/6172" lang="es" xmltv_id="TelemundoWKAQ.us">Telemundo WKAQ</channel>
   <channel site="tvpassport.com" site_id="telemundo-internacional--latam/34317" lang="es" xmltv_id="TelemundoInternacional.LATAM">Telemundo Internacional</channel>
+  <channel site="movistarplus.es" site_id="USOP3" lang="es" xmltv_id="MovistarDeportes4.es">MovistarDeportes4</channel>
+  <channel site="movistarplus.es" site_id="USOP11" lang="es" xmltv_id="MovistarDeportes5.es">MovistarDeportes5</channel>
+  <channel site="movistarplus.es" site_id="MULTI8" lang="es" xmltv_id="MovistarDeportes6.es">MovistarDeportes6</channel>
+  <channel site="movistarplus.es" site_id="MULTI6" lang="es" xmltv_id="MovistarDeportes7.es">MovistarDeportes7</channel>
+  <channel site="movistarplus.es" site_id="MULTI9" lang="es" xmltv_id="MovistarDeportes8.es">MovistarDeportes8</channel>
+  <channel site="movistarplus.es" site_id="MELLAV" lang="es" xmltv_id="MovistarEllasVamos.es">MovistarEllasVamos</channel>
+  <channel site="movistarplus.es" site_id="CHAP4" lang="es" xmltv_id="MovistarLigaDeCampeones5.es">MovistarLigaDeCampeones5</channel>
+  <channel site="movistarplus.es" site_id="CHAP5" lang="es" xmltv_id="MovistarLigaDeCampeones6.es">MovistarLigaDeCampeones6</channel>
+  <channel site="movistarplus.es" site_id="CHAP6" lang="es" xmltv_id="MovistarLigaDeCampeones7.es">MovistarLigaDeCampeones7</channel>
+  <channel site="movistarplus.es" site_id="CHAP7" lang="es" xmltv_id="MovistarLigaDeCampeones8.es">MovistarLigaDeCampeones8</channel>
+  <channel site="movistarplus.es" site_id="CHAP8" lang="es" xmltv_id="MovistarLigaDeCampeones9.es">MovistarLigaDeCampeones9</channel>
+  <channel site="movistarplus.es" site_id="CHAP9" lang="es" xmltv_id="MovistarLigaDeCampeones10.es">MovistarLigaDeCampeones10</channel>
+  <channel site="movistarplus.es" site_id="CHAP10" lang="es" xmltv_id="MovistarLigaDeCampeones11.es">MovistarLigaDeCampeones11</channel>
+  <channel site="movistarplus.es" site_id="CHAP11" lang="es" xmltv_id="MovistarLigaDeCampeones12.es">MovistarLigaDeCampeones12</channel>
+  <channel site="movistarplus.es" site_id="CHAP12" lang="es" xmltv_id="MovistarLigaDeCampeones13.es">MovistarLigaDeCampeones13</channel>
 </channels>
