@@ -12395,7 +12395,7 @@
  ],
  "USA | ANIMAL PLANET HD": [
   "US2",
-  "Animal.Planet.HD.us2"
+  "Animal.Planet.HD.(Pacific).us2"
  ],
  "USA | BRAVO HD": [
   "US2",
@@ -12414,8 +12414,8 @@
   "Destination.America.HD.us2"
  ],
  "USA | DISCOVERY HD": [
-  "US2",
-  "Discovery.Channel.HD.us2"
+  "CL1",
+  "Canal.Discovery.Channel.(Chile).cl"
  ],
  "USA | DISCOVERY TURBO": [
   "US2",
@@ -12423,7 +12423,7 @@
  ],
  "USA | FOX BUSINESS HD": [
   "US2",
-  "Fox.Business.HD.us2"
+  "i24.News.English.us2"
  ],
  "USA | FUSE HD": [
   "US2",
@@ -12575,7 +12575,7 @@
  ],
  "USA | TBS WEST HD": [
   "US2",
-  "TBS.HD.(Pacific).us2"
+  "TBS.HD.us2"
  ],
  "USA | TCM HD": [
   "US2",
@@ -12590,8 +12590,8 @@
   "The.Weather.Channel.HD.us2"
  ],
  "USA | TNT HD": [
-  "US2",
-  "TNT.HD.us2"
+  "CL1",
+  "Canal.TNT.(Chile).cl"
  ],
  "USA | UNIVERSAL KIDS HD": [
   "MX1",
