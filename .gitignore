@@ -3,3 +3,7 @@ public/
 __pycache__/
 iptvorg.xml
 epg/
+revision_cache/
+revision_resultados.json
+revision.html
+correcciones.json
