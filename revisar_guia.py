@@ -9,6 +9,8 @@ Al final escribe revision.html: marcas en cada tarjeta la señal que coincide y 
   python3 revisar_guia.py --grupos 476,477
   python3 revisar_guia.py --continuar        # sigue donde quedó (no repite los ya revisados)
 
+Salta los canales de sin_senal.json (--incluir-sin-senal para revisarlos también).
+
 Una conexión a la vez y 5 s entre canales (Lion bloquea la IP si se le pide muy rápido).
 La contraseña no se guarda ni aparece en revision.html.
 """
@@ -18,6 +20,7 @@ import xml.etree.ElementTree as ET
 
 GUIA = "https://harmonix78.github.io/guia-tivimate/guide.xml.gz"
 MAPA = "https://raw.githubusercontent.com/Harmonix78/guia-tivimate/main/channels.json"
+MUERTOS = "https://raw.githubusercontent.com/Harmonix78/guia-tivimate/main/sin_senal.json"
 EPG = "https://epgshare01.online/epgshare01/epg_ripper_{}.xml.gz"
 FUENTES = ["US2", "US_LOCALS1", "MX1", "CL1", "AR1", "CO1", "ES1", "CA2", "UK1"]      # donde buscar otras señales del mismo canal
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -150,6 +153,7 @@ def main():
     ap.add_argument("--grupos", help="ids de categoría separados por comas")
     ap.add_argument("--continuar", action="store_true", help="no repetir los canales ya revisados")
     ap.add_argument("--pausa", type=float, default=5)
+    ap.add_argument("--incluir-sin-senal", action="store_true", help="revisar también los de sin_senal.json")
     a = ap.parse_args()
     servidor = (a.servidor or input("Servidor (http://...:puerto): ")).strip().rstrip("/")
     usuario = (a.usuario or input("Usuario: ")).strip()
@@ -163,18 +167,19 @@ def main():
     print("Bajando la guía publicada y el mapa de canales…")
     mapa = json.loads(bajar(MAPA, "channels.json", 1))
     guia, _ = programas(bajar(GUIA, "guide.xml.gz", 1))
+    muertos = set() if a.incluir_sin_senal else set(json.loads(bajar(MUERTOS, "sin_senal.json", 1))["canales"])
     cats = {c["category_id"]: c["category_name"] for c in api(action="get_live_categories")}
     canales = api(action="get_live_streams")
     if not a.grupos:
         cuenta = {}
         for c in canales:
-            if c["name"] in mapa:
+            if c["name"] in mapa and c["name"] not in muertos:
                 cuenta[str(c["category_id"])] = cuenta.get(str(c["category_id"]), 0) + 1
         for cid, n in sorted(cuenta.items(), key=lambda x: -x[1]):
             print("  %4s  %-45s %4d con guía" % (cid, cats.get(cid, "?")[:45], n))
         a.grupos = input("Grupos a revisar (ids separados por comas): ")
     grupos = [g.strip() for g in a.grupos.split(",") if g.strip()]
-    lista = [c for c in canales if str(c["category_id"]) in grupos and c["name"] in mapa]
+    lista = [c for c in canales if str(c["category_id"]) in grupos and c["name"] in mapa and c["name"] not in muertos]
     lista.sort(key=lambda c: (grupos.index(str(c["category_id"])), c.get("num") or 0))
     print("%d canales con guía en esos grupos." % len(lista))
 
