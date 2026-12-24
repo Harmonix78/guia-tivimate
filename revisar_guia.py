@@ -19,7 +19,7 @@ import xml.etree.ElementTree as ET
 GUIA = "https://harmonix78.github.io/guia-tivimate/guide.xml.gz"
 MAPA = "https://raw.githubusercontent.com/Harmonix78/guia-tivimate/main/channels.json"
 EPG = "https://epgshare01.online/epgshare01/epg_ripper_{}.xml.gz"
-FUENTES = ["US2", "US_LOCALS1", "MX1", "ES1", "CA2", "UK1"]      # donde buscar otras señales del mismo canal
+FUENTES = ["US2", "US_LOCALS1", "MX1", "CL1", "AR1", "CO1", "ES1", "CA2", "UK1"]      # donde buscar otras señales del mismo canal
 AQUI = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(AQUI, "revision_cache")
 RES = os.path.join(AQUI, "revision_resultados.json")
@@ -190,21 +190,19 @@ def main():
         for id_ in progs:
             porMarca.setdefault(marca(id_), []).append((f, id_, nombres.get(id_, id_)))
 
-    res = json.load(open(RES, encoding="utf-8")) if a.continuar and os.path.exists(RES) else []
-    hechos = {r["sid"] for r in res}
+    previos = json.load(open(RES, encoding="utf-8")) if a.continuar and os.path.exists(RES) else []
+    res = {r["sid"]: r for r in previos}
     inicio = time.time()
-    for i, c in enumerate(lista, 1):
+
+    def revisar(i, total, c):
         sid = str(c["stream_id"])
-        if sid in hechos:
-            continue
         nombre = c["name"]
         m = mapa[nombre]
-        print("[%d/%d] %s" % (i, len(lista), nombre), end=" … ", flush=True)
+        print("[%d/%d] %s" % (i, total, nombre), end=" … ", flush=True)
         img, idioma, error = captura("%s/live/%s/%s/%s.ts" % (servidor, usuario, clave, sid), clave)
         t = dt.datetime.now(dt.timezone.utc)
         g = ahora_en(guia.get(nombre), t)
-        actual = (m[0], m[1])
-        cands, vistos = [], {actual}
+        cands, vistos = [], {(m[0], m[1])}
         for f, id_, disp in porMarca.get(marca(m[1]), []):
             if (f, id_) in vistos:
                 continue
@@ -212,16 +210,30 @@ def main():
             p = ahora_en(fuentes[f].get(id_), t)
             cands.append({"fuente": f, "id": id_, "etiqueta": etiqueta(f, id_, disp), "titulo": p[0] if p else ""})
         cands.sort(key=lambda x: (not x["titulo"], x["fuente"] != m[0]))
-        res.append({"sid": sid, "nombre": nombre, "grupo": cats.get(str(c["category_id"]), ""), "img": img,
+        res[sid] = {"sid": sid, "nombre": nombre, "grupo": cats.get(str(c["category_id"]), ""), "img": img,
                     "idioma": idioma, "error": error, "actual": list(m),
                     "hora": t.astimezone().strftime("%H:%M"),
-                    "guia": ("%s (%s–%s)" % (g[0], g[1].astimezone().strftime("%H:%M"), g[2].astimezone().strftime("%H:%M"))) if g else "",
-                    "candidatos": cands[:8]})
+                    "guia": ("%s (%s–%s)" % (g[0], g[1].astimezone().strftime("%H:%M"),
+                                             g[2].astimezone().strftime("%H:%M"))) if g else "",
+                    "candidatos": cands[:8]}
         print("imagen" if img else error, ("· audio " + idioma) if idioma else "")
-        json.dump(res, open(RES, "w", encoding="utf-8"), ensure_ascii=False)
+        json.dump(list(res.values()), open(RES, "w", encoding="utf-8"), ensure_ascii=False)
         if i % 10 == 0:
-            informe(res, os.path.join(AQUI, "revision.html"))
+            informe(list(res.values()), os.path.join(AQUI, "revision.html"))
         time.sleep(a.pausa)
+
+    # Primera vuelta, y una segunda (más despacio) para los que fallaron: Lion corta a veces.
+    for vuelta in (1, 2):
+        cola = [c for c in lista if not res.get(str(c["stream_id"]), {}).get("img")]
+        if not cola:
+            break
+        if vuelta == 2:
+            print("\nSegunda vuelta para %d canales que fallaron…" % len(cola))
+            a.pausa *= 2
+        for i, c in enumerate(cola, 1):
+            revisar(i, len(cola), c)
+    orden = {str(c["stream_id"]): k for k, c in enumerate(lista)}
+    res = sorted(res.values(), key=lambda r: orden.get(r["sid"], 1e9))
     informe(res, os.path.join(AQUI, "revision.html"))
     print("\nListo en %d min: abre revision.html, marca cada canal y descarga correcciones.json."
           % ((time.time() - inicio) / 60))
