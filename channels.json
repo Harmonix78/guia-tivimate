@@ -1,7 +1,7 @@
 {
  "A&E HD": [
-  "US2",
-  "A.and.E.HD.East.us2"
+  "CL1",
+  "Canal.A&E.(Chile).cl"
  ],
  "A3series": [
   "ES1",
@@ -1808,8 +1808,8 @@
   "FoxSports3.LATAM"
  ],
  "COMEDY CENTRAL HD": [
-  "US2",
-  "Comedy.Central.HD.us2"
+  "MX1",
+  "Canal.Comedy.Central.(México).mx"
  ],
  "CO| COLORADO SPRINGS| UNIVISION 48 KVSN-DT": [
   "US_LOCALS1",
@@ -2508,28 +2508,28 @@
   "Discovery.Family.Channel.HD.us2"
  ],
  "DISCOVERY ID HD": [
-  "US2",
-  "Investigation.Discovery.HD.us2"
+  "MX1",
+  "Canal.Investigation.Discovery.(México).mx"
  ],
  "DISCOVERY SCIENCE HD": [
   "US2",
   "Science.Channel.HD.us2"
  ],
  "DISNEY CHANNEL HD": [
-  "US2",
-  "Disney.Channel.HD.us2"
+  "CL1",
+  "Canal.Disney.Channel.(Chile).cl"
  ],
  "DISNEY JR HD": [
   "US2",
   "Disney.Junior.HD.us2"
  ],
  "DISNEY XD HD": [
-  "US2",
-  "Disney.XD.HD.us2"
+  "CL1",
+  "Canal.Disney.Channel.(Chile).cl"
  ],
  "DW CHANNEL HD": [
-  "CA2",
-  "DW.HD.ca2"
+  "MX1",
+  "Canal.DW.(Latinoamérica).mx"
  ],
  "Dep | EUROSPORT 2 HD": [
   "ES1",
@@ -5606,8 +5606,8 @@
   "Canal.HBO.2.Latinoamérica.mx"
  ],
  "HBO HD": [
-  "US2",
-  "HBO.East.us2"
+  "MX1",
+  "Canal.HBO.(México).mx"
  ],
  "HBO POP": [
   "MX1",
@@ -6340,8 +6340,8 @@
   "Starz.HD.(Pacific).us2"
  ],
  "LIFETIME HD": [
-  "US2",
-  "Lifetime.HD.us2"
+  "CL1",
+  "Canal.Lifetime.(Chile).cl"
  ],
  "LIGA ARGENTINA: ESPN PREMIUM": [
   "SV1",
@@ -7200,12 +7200,12 @@
   "NASA.Plus.us2"
  ],
  "NATGEO HD": [
-  "US2",
-  "National.Geographic.HD.us2"
+  "CL1",
+  "Canal.National.Geographic.(Chile).cl"
  ],
  "NATGEO WILD HD": [
-  "US2",
-  "National.Geographic.Wild.HD.us2"
+  "CL1",
+  "Canal.National.Geographic.(Chile).cl"
  ],
  "NC | Asheville | ABC 13 WLOS": [
   "US_LOCALS1",
@@ -8448,8 +8448,8 @@
   "Tennis.Channel.HD.us2"
  ],
  "TLC HD": [
-  "US2",
-  "TLC.HD.(US).us2"
+  "CL1",
+  "Canal.TLC.(Chile).cl"
  ],
  "TN | CHATTANOOGA | ABC 9 WTVC": [
   "US_LOCALS1",
@@ -9680,8 +9680,8 @@
   "UniMas.us2"
  ],
  "UNIMAS SACRAMENTO HD": [
-  "US2",
-  "UniMas.HD.(Pacific).us2"
+  "MX1",
+  "Canal.HBO.(México).mx"
  ],
  "US CBS 62 (WWJ) Detroit": [
   "US_LOCALS1",
@@ -11075,7 +11075,7 @@
  ],
  "USA Animal Planet West": [
   "US2",
-  "Animal.Planet.HD.(Pacific).us2"
+  "Animal.Planet.HD.us2"
  ],
  "USA BET HER": [
   "US2",
@@ -11811,7 +11811,7 @@
  ],
  "USA HALLMARK Family": [
   "US2",
-  "Hallmark.Family.us2"
+  "Shop.LC.us2"
  ],
  "USA HGTV West": [
   "US2",
@@ -12767,11 +12767,11 @@
  ],
  "USA| DISCOVERY CHANNEL": [
   "US2",
-  "Discovery.Channel.HD.us2"
+  "Discovery.Family.Channel.HD.us2"
  ],
  "USA| DISCOVERY CHANNEL HD": [
   "US2",
-  "Discovery.Channel.HD.us2"
+  "Discovery.Family.Channel.HD.us2"
  ],
  "USA| DISCOVERY EAST HD**": [
   "US2",
@@ -12899,7 +12899,7 @@
  ],
  "USA| FXM": [
   "US2",
-  "FX.Movie.Channel.HD.us2"
+  "FXX.HD.us2"
  ],
  "USA| FXM HD": [
   "US2",
@@ -12931,7 +12931,7 @@
  ],
  "USA| HALMARK DRAMA": [
   "US2",
-  "Hallmark.Family.us2"
+  "Hallmark.Channel.HD.us2"
  ],
  "USA| HALMARK DRAMA HD": [
   "US2",
@@ -12986,8 +12986,8 @@
   "History.HD.us2"
  ],
  "USA| HISTORY HD": [
-  "US2",
-  "History.HD.us2"
+  "CO1",
+  "History.Channel.co"
  ],
  "USA| HLN TV NETWORK": [
   "US2",
@@ -13211,7 +13211,7 @@
  ],
  "USA| SHOWTIME EAST": [
   "US2",
-  "Paramount+.with.Showtime.HD.us2"
+  "Paramount+.with.Showtime.HD.(Pacific).us2"
  ],
  "USA| SHOWTIME EAST HD": [
   "US2",
@@ -13302,12 +13302,12 @@
   "TBS.HD.us2"
  ],
  "USA| TBS HD": [
-  "US2",
-  "TBS.HD.us2"
+  "CO1",
+  "TNT.Novelas.co"
  ],
  "USA| TBS PACIFICO": [
   "US2",
-  "TBS.HD.(Pacific).us2"
+  "TBS.HD.us2"
  ],
  "USA| TBS PACIFICO HD": [
   "US2",
@@ -13411,7 +13411,7 @@
  ],
  "USA| USA NETWORKT  HD**": [
   "US2",
-  "and.TV.us2"
+  "Big.Ten.Network.HD.us2"
  ],
  "USA| VICELAND HD": [
   "US2",
@@ -13447,7 +13447,7 @@
  ],
  "USA| VIP MOVIE HBO 2 WEST": [
   "US2",
-  "HBO2.HD.(Pacific).us2"
+  "HBO2.HD.us2"
  ],
  "USA| VIP MOVIE HBO 2 WEST HD": [
   "US2",
@@ -13775,11 +13775,11 @@
  ],
  "US| STARZ CINEMA EAST HD": [
   "US2",
-  "Starz.Cinema.HD.us2"
+  "Starz.Encore.HD.us2"
  ],
  "US| STARZ CINEMA HD": [
   "US2",
-  "Starz.Cinema.HD.us2"
+  "Starz.Encore.HD.us2"
  ],
  "US| STARZ COMEDY HD": [
   "US2",
