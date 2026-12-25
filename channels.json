@@ -9785,7 +9785,7 @@
  ],
  "US LAT | GALAVISION": [
   "US2",
-  "Galavision.Cable.Network.HD.us2"
+  "Galavision.Cable.Network.HD.(Pacific).us2"
  ],
  "US LAT | GALAVISION ATLANTA": [
   "US2",
@@ -9793,7 +9793,7 @@
  ],
  "US LAT | GALAVISION CLEVELAND": [
   "US2",
-  "Galavision.Cable.Network.HD.us2"
+  "Galavision.Cable.Network.HD.(Pacific).us2"
  ],
  "US LAT | GALAVISION EAST": [
   "US2",
@@ -9801,7 +9801,7 @@
  ],
  "US LAT | GALAVISION HOUSTON": [
   "US2",
-  "Galavision.Cable.Network.HD.us2"
+  "Galavision.Cable.Network.HD.(Pacific).us2"
  ],
  "US LAT | GALAVISION LAS VEGAS": [
   "US2",
@@ -9809,7 +9809,7 @@
  ],
  "US LAT | GALAVISION MIAMI": [
   "US2",
-  "Galavision.Cable.Network.HD.us2"
+  "Galavision.Cable.Network.HD.(Pacific).us2"
  ],
  "US LAT | GALAVISION NY": [
   "US2",
@@ -9817,7 +9817,7 @@
  ],
  "US LAT | GALAVISION PHILADELPHIA": [
   "US2",
-  "Galavision.Cable.Network.HD.us2"
+  "Galavision.Cable.Network.HD.(Pacific).us2"
  ],
  "US LAT | GALAVISION SAN FRANCISCO": [
   "US2",
@@ -9977,9 +9977,9 @@
  ],
  "US LAT | Telemundo Kansas City": [
   "IPTVORG",
-  "TelemundoKGKC.us",
+  "TelemundoKVEA.us",
   "US2",
-  "Telemundo.Satellite.Feed.us2"
+  "Telemundo.Satellite.Feed.Pacific.us2"
  ],
  "US LAT | Telemundo Lincoln": [
   "IPTVORG",
@@ -10211,7 +10211,7 @@
  ],
  "US LAT | Univision 61 Cleveland": [
   "US2",
-  "Univision.Network.HD.us2"
+  "Univision.Network.(Pacific).us2"
  ],
  "US LAT | Univision 62 Austin": [
   "US2",
@@ -10219,7 +10219,7 @@
  ],
  "US LAT | Univision Albuquerque": [
   "US2",
-  "Univision.Network.HD.us2"
+  "Univision.Network.(Pacific).us2"
  ],
  "US LAT | Univision Chicago": [
   "US2",
@@ -10231,7 +10231,7 @@
  ],
  "US LAT | Univision Network": [
   "US2",
-  "Univision.Network.HD.us2"
+  "Univision.Network.(Pacific).us2"
  ],
  "US LAT | Univision Now: Univision Noticias": [
   "IPTVORG",
