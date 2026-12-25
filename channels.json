@@ -1340,8 +1340,8 @@
   "Canal.Cinecanal.(México).mx"
  ],
  "CINE Y SERIES HD | CINEMAX": [
-  "MX1",
-  "Canal.Cinemax.(México).mx"
+  "CL1",
+  "Canal.Cinemax.(Chile).cl"
  ],
  "CINE Y SERIES HD | DHE": [
   "CO1",
@@ -1504,8 +1504,8 @@
   "Canal.Cinema.+.sv"
  ],
  "CINE Y SERIES | CINEMAX FHD": [
-  "MX1",
-  "Canal.Cinemax.(México).mx"
+  "CL1",
+  "Canal.Cinemax.(Chile).cl"
  ],
  "CINE Y SERIES | DE PELICULA PLUS FHD": [
   "CL1",
@@ -1748,8 +1748,8 @@
   "CNN.International.us2"
  ],
  "CNN Internacional": [
-  "MX1",
-  "Canal.CNN.Internacional.mx"
+  "ES1",
+  "CNN.Internacional.es"
  ],
  "CO |  RCN Novelas HD": [
   "CO1",
@@ -2700,8 +2700,8 @@
   "DISCOVERY.H.and.H.HD.uy"
  ],
  "Discovery ID": [
-  "US2",
-  "Investigation.Discovery.HD.us2"
+  "MX1",
+  "Canal.Investigation.Discovery.(México).mx"
  ],
  "Discovery Kids Channel": [
   "MX1",
@@ -6115,7 +6115,7 @@
  ],
  "LAT |  Galavision San Antonio HD": [
   "US2",
-  "Galavision.Cable.Network.HD.us2"
+  "Galavision.Cable.Network.HD.(Pacific).us2"
  ],
  "LAT |  Galavision West": [
   "US2",
@@ -6484,8 +6484,8 @@
   "Canal.Cinemax.(México).mx"
  ],
  "Latinos | CNN INTERNACIONAL HD": [
-  "MX1",
-  "Canal.CNN.Internacional.mx"
+  "ES1",
+  "CNN.Internacional.es"
  ],
  "Latinos | CNN USA HD": [
   "US2",
@@ -8968,8 +8968,8 @@
   "Canal.A&E.(México).mx"
  ],
  "UHD | AMC ®": [
-  "CO1",
-  "AMC.HD.co"
+  "MX1",
+  "Canal.Film.and.Arts.mx"
  ],
  "UHD | ANIMAL PLANET": [
   "MX1",
@@ -9537,7 +9537,7 @@
  ],
  "UK | Boomerang": [
   "UK1",
-  "Boomerang.HD.uk"
+  "Bloomberg.HD.uk"
  ],
  "UK | Cartoon Network": [
   "UK1",
