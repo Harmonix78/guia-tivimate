@@ -153,7 +153,7 @@
  ],
  "AR | Jonesboro | NBC KAIT": [
   "US_LOCALS1",
-  "KAIT-DT2.us_locals1"
+  "KAIT-DT.us_locals1"
  ],
  "AR | LITTLE ROCK-PINE BLUFF | CBS - KTHV": [
   "US_LOCALS1",
@@ -405,11 +405,11 @@
  ],
  "CA CBC Montreal": [
   "CA2",
-  "CBFT.Montréal.ca2"
+  "CBC.Ottawa.HD.ca2"
  ],
  "CA CBC Montreal HD": [
   "CA2",
-  "CBFT.Montréal.ca2"
+  "CBMT-DT.ca2"
  ],
  "CA CBC News Network": [
   "CA2",
@@ -6845,7 +6845,7 @@
  ],
  "MN | DULUTH-SUPERIOR | NBC - KBJR": [
   "US_LOCALS1",
-  "KBJR-DT.us_locals1"
+  "KBJR-DT2.us_locals1"
  ],
  "MN | Duluth | ABC WDIO": [
   "US_LOCALS1",
@@ -6857,7 +6857,7 @@
  ],
  "MN | Duluth | NBC 6 KBJR": [
   "US_LOCALS1",
-  "KBJR-DT.us_locals1"
+  "KBJR-DT2.us_locals1"
  ],
  "MN | MINNEAPOLIS-ST. PAUL | CBS - WCCO": [
   "US_LOCALS1",
@@ -11527,7 +11527,7 @@
  ],
  "USA CBS SPORTS HQ": [
   "US2",
-  "CBS.Sports.HQ.us2"
+  "CBS.Sports.Network.HD.us2"
  ],
  "USA CBS Sports Golazo Network (PC)": [
   "US2",
@@ -11943,7 +11943,7 @@
  ],
  "USA NBC Sports Bay Area Plus": [
   "US2",
-  "NBC.Sports.Bay.Area.Plus.us2"
+  "NBC.Sports.Bay.Area.HD.us2"
  ],
  "USA NBC Sports Boston": [
   "US2",
